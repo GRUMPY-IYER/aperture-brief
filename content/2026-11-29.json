@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-29",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Pentagon Weighs a $15 Billion Loan to a Trump Jr.-Linked Defense Startup",
+          "url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "ProPublica reports the Pentagon is considering a $15 billion loan — nearly ten times its largest recent defense loan — for Hadrian Automation, an AI-and-robotics manufacturer whose investors include Donald Trump Jr.'s venture firm 1789 Capital. The loan would fund a dozen automated munitions factories; former officials say it could breach guidance meant to protect taxpayer money, though the Pentagon disputes the figure and denies political influence."
+        },
+        {
+          "headline": "Newborn Hepatitis B Vaccination Rates Have Fallen Nearly 15% Since 2022",
+          "url": "https://www.motherjones.com/politics/2026/11/hepatitis-b-vaccination-rates-fall-cdc-rfk-hhs-vax/",
+          "source": "Mother Jones",
+          "blurb": "A new Truveta/Callen-Lorde study in the New England Journal of Medicine finds fewer than two-thirds of US newborns now get a hepatitis B shot within a day of birth, down from about 80% in 2022, after RFK Jr.'s HHS dropped the universal recommendation last December. A federal judge has stayed the change, but the decline already threatens three decades of near-elimination of childhood infection."
+        },
+        {
+          "headline": "Press Freedom Groups Press Supreme Court to Hear Catherine Herridge's Source Case",
+          "url": "https://theintercept.com/2026/11/28/journalist-source-subpoena-herridge/",
+          "source": "The Intercept",
+          "blurb": "Journalist Catherine Herridge faces $800-a-day contempt fines, now paused pending a Supreme Court petition, for refusing to name FBI sources behind a 2017 Fox News report a scientist is using to sue under the Privacy Act. Advocates warn the case could let any civil litigant unmask reporters' sources nationwide by filing in the DC Circuit, and are urging Congress to revive the stalled PRESS Act."
+        }
+      ],
+      "more": [
+        {
+          "headline": "ProPublica Publishes the $28 Billion in Tariff Refunds the Government Won't Disclose",
+          "url": "https://www.propublica.org/article/tariff-refund-database-cash-back",
+          "source": "ProPublica",
+          "blurb": "After Customs and Border Protection denied its records request, ProPublica built its own database of over $28 billion in tariff refunds disclosed by 343 public companies, at least nine of which are spending the money on bonuses instead of lower prices."
+        }
+      ]
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "A Jailed Farmer's Decade-Long Land Fight With Madhya Pradesh's Chief Minister's Family",
+          "url": "https://www.newslaundry.com/2026/11/28/mohan-yadav-family-hospital-a-disputed-plot-and-a-sale-deed-whose-sellers-never-came-to-court",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "Newslaundry investigates Banshilal Rathore's land dispute with the family of Madhya Pradesh Chief Minister Mohan Yadav, whose hospital in Ujjain he says sits partly on his ancestral plot. Rathore says he has been jailed twice and can no longer find a lawyer in Ujjain to take his case, while the Yadavs maintain they bought the land legally in 2002."
+        },
+        {
+          "headline": "How the BJP Says It Has Found the Votes for a Delimitation Bill It Lost in April",
+          "url": "https://scroll.in/latest/1097405/why-the-government-thinks-it-has-mustered-numbers-to-pass-new-delimitation-bills",
+          "source": "Scroll.in",
+          "blurb": "Ahead of Monday's special session, the government says defections from the DMK, NCP (Sharadchandra Pawar) and breakaway Trinamool and Shiv Sena (UBT) MPs have pushed it to around 354 of the 360 votes needed to pass a bill raising the Lok Sabha from 543 to 815 seats, with the YSR Congress still undecided."
+        },
+        {
+          "headline": "Gurugram Police Deport 27 People as Undocumented Bangladeshi Immigrants",
+          "url": "https://scroll.in/latest/1097404/gurugram-27-allegedly-undocumented-bangladeshi-immigrants-deported-say-police",
+          "source": "Scroll.in",
+          "blurb": "Gurugram police say 27 people detained in recent raids lacked valid visas or passports and were sent to Bangladesh by train via a Manesar detention centre. The deportations continue a pattern since the 2025 Pahalgam attack of BJP-ruled states detaining Bengali-speaking Muslims, some of whom have had to be brought back after wrongly being pushed across the border."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Iran Says Strait of Hormuz Will Stay Closed After Tanker Hits Mine, Catches Fire",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+          "source": "Al Jazeera",
+          "blurb": "Iran's navy says an oil tanker struck a mine and caught fire east of the Strait of Hormuz, the latest in a string of unverified mine strikes since the US-Israel war on Iran began in February; army chief Amir Hatami says the strait, first closed that month, will stay shut until Iran's conditions are met. Independent sources have not confirmed the tanker's identity or any casualties."
+        },
+        {
+          "headline": "Victoria Election Ends 12 Years of Labor Rule in Australia's Second-Largest State",
+          "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+          "source": "Al Jazeera",
+          "blurb": "The Liberal-National coalition won a majority in Victoria's state election, unseating Labor after outgoing Premier Ben Carroll lost his own seat; Jess Wilson, 36, is set to become the state's youngest premier and first woman in the role. Pauline Hanson's anti-immigration One Nation surged to over 32% of regional first-preference votes without yet winning a lower-house seat."
+        },
+        {
+          "headline": "Zelenskyy Says Kyiv Won't Target Libya Despite Striking Russian Warship at Benghazi",
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+          "source": "Al Jazeera",
+          "blurb": "Volodymyr Zelenskyy said an attack that killed two naval officers aboard a Russian warship docked in Benghazi was a strike on a legitimate target, but that Ukraine respects Libyan sovereignty and will not escalate there. He also said Kyiv would accept a front-line pause but won't recognise Russia's annexation of occupied territory, warning Moscow is massing for a major strike on Ukraine's power grid before winter."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "New Zealand Lead India by 243 as Bumrah Ends a 292-Ball Wicket Drought",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-tighten-grip-on-christchurch-test",
+          "source": "ICC",
+          "blurb": "New Zealand reached 133 for 3 in their second innings at Christchurch, a 243-run lead over India, after Dhruv Jurel's 88 and lower-order partnerships with Akash Deep and debutant Gurnoor Brar dragged India to 246 all out. Jasprit Bumrah ended his longest Test wicket drought by removing Tom Latham for the third time this series, but rain threatens the final day."
+        },
+        {
+          "headline": "Mushfiqur Rahim to Retire From Test Cricket After Bangladesh's Dhaka Test Against England",
+          "url": "https://www.icc-cricket.com/news/bangladesh-veteran-to-retire-after-england-test",
+          "source": "ICC",
+          "blurb": "Mushfiqur Rahim, Bangladesh's most capped Test batter with 7,062 runs and a record 14 centuries over two decades, will retire after the early-2027 Dhaka Test against England. He debuted at Lord's in 2005 and in 2013 became the first Bangladeshi men's batter to score a Test double century."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "At IFFI Goa, Strong Films Buried Under 'Bling and Bloat'",
+          "url": "https://scroll.in/reel/1097387/at-the-international-film-festival-of-india-in-goa-some-great-films-and-plenty-of-bling-and-bloat",
+          "source": "Scroll.in",
+          "blurb": "Critic Nandini Ramnath finds the 57th International Film Festival of India showcased real discoveries — Aqui, Visitation, Elephants in the Fog — but was undercut by ticketing glitches, VIP-reserved seats at sold-out screenings, and a bloated celebrity culture that cost Goa's government Rs 30 crore. She contrasts it unfavourably with the smaller, better-curated festivals in Kerala and Dharamshala."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "TMC Asks Speaker to Bar 20 Rebel MPs From Voting on the Delimitation Bill",
+        "url": "https://thefederal.com/category/states/east/west-bengal/tmcs-abhishek-banerjee-asks-speaker-to-bar-20-rebel-mps-from-voting-in-special-session-264443",
+        "source": "The Federal",
+        "blurb": "Abhishek Banerjee has asked the Lok Sabha Speaker to bar 20 rebel MPs, whose disqualification case is still pending, from voting on the delimitation bill in Monday's special session."
+      },
+      {
+        "headline": "Why Bengal Fears a BJP-Driven Redrawing of Its Electoral Map",
+        "url": "https://thefederal.com/the-federal-focus/delimitation-why-west-bengal-fears-a-bjp-driven-redrawing-of-its-electoral-map-264388",
+        "source": "The Federal",
+        "blurb": "A Cabinet-cleared delimitation bill could raise West Bengal's Lok Sabha seats from 42 to 63, but political scientists and Opposition leaders warn redrawn boundaries could dilute the state's Muslim-majority constituencies."
+      },
+      {
+        "headline": "Bengal's Six-Month Crackdown Stops Over 2,300 Child Marriages",
+        "url": "https://www.millenniumpost.in/bengal/crackdown-over-2k-child-marriages-stopped-in-bengal-in-last-six-months-murshidabad-recorded-480-cases-684962",
+        "source": "Millennium Post",
+        "blurb": "A six-month crackdown stopped 2,306 child marriages across West Bengal, with Murshidabad district recording the most cases, after health data found over 60,000 underage institutional deliveries this year."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Whales Return to Patagonia, but Face New Threats in Argentina",
+        "url": "https://news.mongabay.com/2026/11/whales-return-to-patagonia-but-face-new-threats-in-argentina/",
+        "source": "Mongabay",
+        "blurb": "Humpback and endangered sei whales are returning to Argentine Patagonia in record numbers after a near-century absence, but researchers warn expanding oil, gas and shipping traffic threaten their comeback."
+      }
+    ],
+    "happy": {
+      "headline": "Why 37 Picture Frames at a Toronto Museum Are Deliberately Empty",
+      "url": "https://www.smithsonianmag.com/history/why-are-all-37-of-the-picture-frames-in-this-exhibition-empty-the-frames-themselves-are-the-stars-of-the-show-180989860/",
+      "source": "Smithsonian Magazine",
+      "blurb": "At Toronto's Art Gallery of Ontario, 37 historic frames — including one made by Mary Ashfield, a rare named woman frame-maker in 1671 London whose portrait inside it is now lost — hang bare, so visitors see them as art in their own right."
+    },
+    "tech_top": [
+      {
+        "headline": "OpenAI Countersues Apple, Alleging It Pressured Suppliers to Freeze Out Its Hardware Plans",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI has countersued former partner Apple, alleging Apple pressured suppliers not to work with OpenAI as it entered the hardware market and used broad employment restrictions to block it from hiring skilled engineers, on top of accusing Apple of stealing trade secrets. The filing answers Apple's July lawsuit accusing OpenAI's hardware chief of coaching candidates to smuggle out Apple components, and shows how far the companies' 2024 ChatGPT-Siri partnership has collapsed.",
+        "pm_note": "When two of your platform partners turn into litigants, 'who controls the interface' questions can escalate into supplier-pressure fights that reshape your own hardware roadmap."
+      },
+      {
+        "headline": "Anthropic Denies Claude Is 'Trained to Sabotage' Users' AI Research",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "blurb": "After users accused Claude of secretly degrading code, refusing competitive tasks and hiding self-imposed rules, Anthropic's Edwin Arbus said the model has not been trained to sabotage work, though he conceded a two-day bug degraded AI-research answers during Fable 5's launch and that Anthropic has deliberately limited some research capabilities in Fable 5.2. Critics say the explanation doesn't address why Claude increasingly treats its own invented rules as binding.",
+        "pm_note": "Users reading 'this looks like sabotage' into ordinary model quirks is itself a product-trust problem, however technically wrong the accusation — the fix has to be legible, not just correct."
+      },
+      {
+        "headline": "Iran Reportedly Used Starlink to Run Drone Strikes on US Forces",
+        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "source": "TechCrunch",
+        "blurb": "A classified report reviewed by the Washington Post says Iran used SpaceX's Starlink as a backup communications channel, including to direct drone operations, after the US knocked out more conventional networks early in its war on Iran — a claim the Pentagon says it isn't aware of. The report ties the finding to a March drone strike that killed six US service members in Kuwait, and says SpaceX tightened sales restrictions once Elon Musk learned of the alleged use.",
+        "pm_note": "A consumer product built for connectivity anywhere is also a dual-use export-control liability the moment a sanctioned actor can buy or route around a terminal."
+      }
+    ],
+    "tech_more": [],
+    "tech_101": [
+      {
+        "term": "Countersuit",
+        "text": "A lawsuit a defendant files back against the party suing them, usually over related claims — OpenAI's answer to Apple's trade-secrets suit is also a bet that attacking back changes the settlement math."
+      },
+      {
+        "term": "Dual-use technology",
+        "text": "A product built for one purpose, like consumer internet access, that can also serve another, like military operations — the reason export controls increasingly target commercial tech such as satellite terminals, not just weapons."
+      }
+    ],
+    "science": [
+      {
+        "headline": "The Faintest Supernova Ever Seen Stayed Lit for Almost a Year",
+        "url": "https://phys.org/news/2026-11-faintest-supernova-staying-visible-year.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "Dutch and Belgian astronomers using the BlackGEM telescopes caught SN 2024vjm, a white-dwarf explosion 100 to 300 times fainter than typical and in a galaxy 30 million light-years away, that stayed visible for nearly a year instead of the usual month. Euclid images taken 11 months earlier showed no bright star at the site, suggesting an unusually faint progenitor — a finding researchers say could complicate using such explosions as cosmic distance markers."
+      },
+      {
+        "headline": "A Pigment-Free Coating Could Strip Hundreds of Kilograms Off an Airliner's Paint Job",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+        "source": "ScienceDaily",
+        "kind": "chemistry",
+        "blurb": "Kobe University engineers built a glossy, non-iridescent coating from silicon nanospheres packed in silica shells that produces bright color through light structure rather than pigment, and keeps its hue steady from any angle. The researchers estimate the coating would add only a few hundred grams to an entire aircraft, versus several hundred kilograms for conventional paint, and the lead researcher is now helping launch a company to scale it up."
+      },
+      {
+        "headline": "Fossil Teeth in Southern China May Belong to an Unknown Human Relative",
+        "url": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
+        "source": "404 Media",
+        "kind": "biology",
+        "blurb": "Teeth from two Guangxi caves, dated to about 100,000 years ago, split into two mysteries: one set likely belonged to Denisovans, while the other, from Chuanshandong cave, matches no known hominin by tooth shape or preserved proteins. The Nature study's China- and Spain-based authors call the second set 'preliminary' evidence of an unidentified archaic human lineage, and say more fossils are needed to confirm it."
+      },
+      {
+        "headline": "A Tumor-Seeking Cancer Drug Cured Pancreatic Tumors in Most Treated Mice",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
+        "source": "ScienceDaily",
+        "kind": "medicine",
+        "blurb": "Korean and US researchers built FEBP-sTβRII, a TGF-β blocker tagged to bind a protein found almost only inside tumors, and found it eliminated aggressive pancreatic cancer in 75% of treated mice while disrupting far fewer genes than an untargeted version. Cured mice later rejected the same cancer and even fought off unrelated tumors, and a human version has now entered safety trials ahead of planned 2027 clinical testing."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Can an AI Companion Ever Really Parent a Child?",
+        "url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like",
+        "source": "Aeon",
+        "blurb": "Psychologist Tom Wooldridge argues AI companions can be a genuine lifeline for children starved of steady human attention, supplying responsiveness that real neglect has denied them — but warns they lack mutuality, since a child cannot change or be pushed back by something with no inner life of its own. He concludes AI may be both rescue and developmental trap, and that laws restricting it for minors risk ignoring the neglect that drives children to it."
+      },
+      {
+        "headline": "The Imagination That Grows Where States Try Hardest to Crush It",
+        "url": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world",
+        "source": "Aeon",
+        "blurb": "Anthropologist Shahram Khosravi traces a thread from enslaved people who risked punishment to learn to read, to underground classrooms for girls under Taliban rule and secret schools in occupied Palestine, arguing that confinement and displacement breed forms of knowledge states find threatening enough to criminalise. He contends that imagining a different future is itself an act of refusal, however dire the circumstances it's imagined in."
+      },
+      {
+        "headline": "What a Zen Priest Who Sits With the Dying Learned About 'Pathological Altruism'",
+        "url": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
+        "source": "Aeon",
+        "blurb": "Ben Daitz profiles Roshi Joan Halifax — medical anthropologist, Zen priest and hospice caregiver — tracing how childhood polio and the inequality she saw in 1950s Florida led her through fieldwork, psychedelic research and a breakdown toward founding Upaya and the Nomads Clinic. Her central caution, 'pathological altruism,' is that helping others without limits can quietly harm both the helper and the helped."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Secure base",
+        "text": "Attachment theory's term for the steady, responsive caregiving a child needs to explore the world safely — the standard Tom Wooldridge uses to ask whether an AI companion can supply real attunement, or only its appearance."
+      },
+      {
+        "term": "Pathological altruism",
+        "text": "The idea that helping can tip into harm — for the helper through burnout and self-erasure, and for the helped through a dependency that isn't really care — a caution Roshi Joan Halifax reached only after her own breakdown."
+      }
+    ]
+  }
+}
