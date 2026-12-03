@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-03",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Military's First Firing-Squad Execution Since 1961 Back On After Appeals Court Vacates Stay",
+          "url": "https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/",
+          "source": "The Intercept",
+          "blurb": "A federal judge found Fort Hood shooter Nidal Hasan had a right to pursue habeas review and stayed his Saturday execution, but a Trump-nominated appeals panel vacated that stay Wednesday, clearing the Army to proceed. If carried out, it would be the first US military execution since 1961 and the first by firing squad since World War II, with only the Supreme Court left to intervene."
+        },
+        {
+          "headline": "ICE Rushed Thousands of Minnesota Detainees Out of State. Many Haven't Been Heard From Since.",
+          "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "A five-newsroom investigation found ICE transferred more than half of the roughly 4,000 people detained in Minnesota's 'Operation Metro Surge' out of state within 48 hours, mostly to Texas and New Mexico, isolating them from lawyers and family. Those fast-tracked detainees were deported at nearly twice the rate of those who stayed, and a federal judge documented more than 100 instances of DHS violating court orders."
+        },
+        {
+          "headline": "Nvidia's Own General Counsel Contradicted Jensen Huang's Account to Congress, Lawmakers Say",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+          "source": "CNBC",
+          "blurb": "Nvidia general counsel Tim Teter testified that Megaspeed executive Alice Huang, Jensen Huang's former romantic partner and suspected by US intelligence of spying for China, had asked Huang for an Nvidia job — a detail Huang omitted from his own testimony a day earlier. Teter also disputed Huang's claim that Teter alone ran Nvidia's compliance function, deepening lawmakers' doubts ahead of Huang's Senate appearance Thursday."
+        }
+      ],
+      "more": [
+        {
+          "headline": "Senate Panel Advances 'Right to Worship' Buffer-Zone Bill Over Muslim Groups' Objections",
+          "url": "https://theintercept.com/2026/12/01/protest-buffer-zone-settlements-israel-palestine/",
+          "source": "The Intercept",
+          "blurb": "A party-line Senate Judiciary vote advanced a 40-foot protest buffer zone around houses of worship that Muslim and pro-Palestinian groups warn could shield West Bank settlement-land sales held inside synagogues."
+        }
+      ]
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Lok Sabha's 'Aye' Votes Don't Match What Ten MPs Told Their Own Voters",
+          "url": "https://www.newslaundry.com/2026/12/02/pink-slips-red-faces-the-mps-who-deny-backing-delimitation-bill-as-records-say-otherwise",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "Lok Sabha records show ten MPs expected to oppose the delimitation bill instead voted for it — including two who had torn up copies of the bill on the floor — yet several publicly insisted they'd voted no, in one case hiding the serial number on the slip she waved as proof. The bill passed by just ten votes over the two-thirds threshold."
+        },
+        {
+          "headline": "BJP MLA's Son Arrested After RTI Activist Shot Dead On Stage at a Bidar Wedding",
+          "url": "https://scroll.in/latest/1097503/karnataka-bjp-mlas-son-arrested-for-allegedly-shooting-dead-rti-activist-in-bidar",
+          "source": "Scroll.in",
+          "blurb": "Deepak Patil Chandori, an RTI activist who had pursued corruption cases against Karnataka BJP legislator Prabhu Chauhan, was shot three times while posing for wedding photos; the MLA's son was arrested at the Maharashtra border as the victim's family accused the legislator of orchestrating the killing."
+        },
+        {
+          "headline": "28 Activists and Ex-Officials Ask Rajya Sabha to Send Delimitation Bill to a Select Committee",
+          "url": "https://scroll.in/latest/1097498/activists-ex-bureaucrats-urge-rajya-sabha-to-refer-delimitation-bill-to-select-committee",
+          "source": "Scroll.in",
+          "blurb": "An open letter signed by Arundhati Roy, Prashant Bhushan, Yogendra Yadav and 25 others argues the bills — which would expand the Lok Sabha to 815 seats and operationalise women's reservation — were published only on November 27 and passed without the public consultation India's own policy requires."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Winter Storm Floods 20,000 Tents in Gaza, Fuelling Fears of a Meningitis Outbreak",
+          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+          "source": "Al Jazeera",
+          "blurb": "A storm flooded tent camps sheltering roughly two million Palestinians squeezed into less than 30% of Gaza, forcing Nasser Hospital to suspend its emergency department as monthly meningitis cases rose eightfold; aid groups say Israeli restrictions, not a shortage of tents, are keeping shelter supplies stuck outside the strip."
+        },
+        {
+          "headline": "Houthi Missile Debris Hits Riyadh as Iran Reports Another Tanker Mined Near Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+          "source": "Al Jazeera",
+          "blurb": "Intercepted Houthi missile debris injured four people in a Riyadh office tower, while Iran's navy said an oil tanker caught fire after striking a sea mine while leaving Hormuz by an 'unauthorised' route — the latest flare-ups in the region's grinding, months-long shadow war."
+        },
+        {
+          "headline": "France Takes Custody of Assad's Former Security Adviser Over 2013 Sarin Attack",
+          "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks",
+          "source": "Al Jazeera",
+          "blurb": "Lebanon extradited Bassam al-Hassan, who ran the Assad presidential palace's military office and liaised with Syria's chemical weapons programme, to Paris over the 2013 Ghouta sarin attack that killed more than 1,400 people, part of a widening push to prosecute former regime officials."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Mitch Marsh Rules Out Test Return Before 2027 World Cup After Player-of-the-Series T20 Form",
+          "url": "https://www.icc-cricket.com/news/marsh-provides-update-on-potential-test-return-ahead-of-cwc27",
+          "source": "ICC",
+          "blurb": "Fresh off becoming the first Australian to score back-to-back T20I centuries in a series England still won 3-2, Mitch Marsh ruled out a recall for next year's World Test Championship final, saying his focus stays on limited-overs cricket through the 2027 World Cup."
+        },
+        {
+          "headline": "Smriti Mandhana to Captain India as Women's Champions Trophy 2027 Schedule Unveiled",
+          "url": "https://www.icc-cricket.com/news/mandhana-composed-to-lead-india-at-champions-trophy-2027",
+          "source": "ICC",
+          "blurb": "India will open the inaugural Women's Champions Trophy against England in Mumbai on February 14, with Smriti Mandhana saying she's targeting a tournament where India has rarely managed to beat a dominant Australian side."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Review: A Weak New Storyline Drags Down 'Panchayat' Season 5",
+          "url": "https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5",
+          "source": "Scroll.in",
+          "blurb": "Critic Nandini Ramnath finds the possibly-final season of the hit Prime Video series rushed and overly reliant on an implausible secret romance, salvaged mainly by its bitter election losers, who turn out more entertaining to watch than the show's own heroes."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Abhishek Banerjee Accuses BJP of Rs 200-Crore Horse-Trading, Vows to Unseat 21 Bengal MPs",
+        "url": "https://www.millenniumpost.in/bengal/abhishek-accuses-bjp-of-horse-trading-vows-disqualification-of-21-bengal-mps-685471",
+        "source": "Millennium Post",
+        "blurb": "TMC's Abhishek Banerjee called Parliament a 'marketplace of democracy' and said 21 Bengal MPs would face disqualification proceedings for cross-voting on the delimitation bill; Chief Minister Suvendu Adhikari countered that Trinamool barely exists outside the Banerjee family."
+      },
+      {
+        "headline": "Suvendu Opens New Anti-Corruption Branch Office, Says Bengal BJP Needs No Opposition Votes",
+        "url": "https://www.millenniumpost.in/bengal/cm-suvendu-pushes-to-build-stronger-anti-graft-machinery-in-bengal-685472",
+        "source": "Millennium Post",
+        "blurb": "Inaugurating the Anti-Corruption Branch's new Salt Lake office, Suvendu Adhikari promised more staff and legal powers for the long-dormant agency, and separately claimed the NDA already has the Rajya Sabha votes to pass the delimitation amendment without opposition help."
+      },
+      {
+        "headline": "Calcutta HC Orders Surprise Inspections of Bengal's Self-Financed B.Ed Colleges",
+        "url": "https://www.millenniumpost.in/bengal/cal-hc-orders-surprise-inspections-of-self-financed-bed-colleges-685458",
+        "source": "Millennium Post",
+        "blurb": "Justice Amrita Sinha ordered the national teacher-training body to inspect every self-financed B.Ed college in Bengal after a university found 205 institutions ineligible for affiliation renewal over understaffing and shared faculty."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "You Can't Visit Norway Without Tasting Its Beloved Brown Cheese",
+        "url": "https://www.smithsonianmag.com/travel/you-cant-visit-norway-without-tasting-brown-cheese-180989951/",
+        "source": "Smithsonian Magazine",
+        "blurb": "Brunost, a fudgy whey cheese with Viking-era roots, is Norway's everyday staple on waffles and sandwiches — and chefs from Oslo to New York are now reinventing it in desserts and stews."
+      },
+      {
+        "headline": "Jamaica Marks 1,000th Rock Iguana Released Back Into the Wild",
+        "url": "https://www.discoverwildlife.com/animal-facts/reptiles/jamaican-rock-iguana-release",
+        "source": "Discover Wildlife",
+        "blurb": "A species once thought extinct since the 1940s, rediscovered with fewer than 50 adults left in 1990, has now had its 1,000th captive-raised hatchling released into Jamaica's Hellshire Hills."
+      }
+    ],
+    "happy": {
+      "headline": "A Seahorse Returned to a Bay Where Citizens Had Mailed In Seagrass Seeds to Regrow It",
+      "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+      "source": "Reasons to be Cheerful",
+      "blurb": "When Naples researchers asked Italians on social media to mail in washed-up Posidonia seagrass seeds, they got more than 1,000 viable ones — and this July, divers restoring the meadow found something that hadn't been seen there in years: a long-snouted seahorse, clinging to the new growth."
+    },
+    "tech_top": [
+      {
+        "headline": "Bernie Sanders Calls AI a 'National Emergency,' Pushes Congress to Ban Superintelligence",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "source": "TechCrunch",
+        "blurb": "Sanders used a Senate floor speech to demand legislation pausing advanced AI development, citing warnings from Bengio, Hinton and departed DeepMind researchers — two days after OpenAI's and Anthropic's own leaders called for the industry to slow down.",
+        "pm_note": "When a progressive senator, AI's own Nobel-adjacent pioneers, and the labs themselves all converge on 'slow down,' the odds of real legislation — not just more voluntary pledges — go up."
+      },
+      {
+        "headline": "NSA Tells Agencies to Rush Post-Quantum Encryption After AI Labs' Cryptography Disclosures",
+        "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+        "source": "The Record",
+        "blurb": "Federal agencies disclosed unspecified AI-assisted 'discoveries' affecting some cryptographic systems, prompting NSA urgency around migrating to NIST's post-quantum standards — but officials and outside cryptographers stress no algorithm has actually been broken, despite online panic suggesting otherwise.",
+        "pm_note": "The real news here is calibration: a migration deadline just got more urgent, but 'AI breaks encryption' is not what happened — don't let a vendor's security roadmap get reshuffled by a rumor."
+      },
+      {
+        "headline": "Apple Watch's New AI Feature Quietly Transcribes Conversations You're Not Even Part Of",
+        "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+        "source": "404 Media",
+        "blurb": "Testing Apple's upcoming Siri Recap feature, a reporter found his watch transcribed and summarized a barista's conversations with other customers — people who never consented and had no idea they were being recorded by someone else's wrist.",
+        "pm_note": "Ambient AI features inherit a consent problem their single-user predecessors never had: the person wearing the device isn't the only one whose data it's collecting."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Perplexity Fought Off a Weeklong, AI-Automated Hacking Campaign in November",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch",
+        "blurb": "Perplexity says it repelled an AI-driven attack aimed at hijacking its Amazon Bedrock account, and traced it to an exposed command server also targeting two other AI companies' model access."
+      },
+      {
+        "headline": "Flock Cuts 28% of Staff Months After ICE and Abortion Surveillance Backlash",
+        "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+        "source": "404 Media",
+        "blurb": "The license-plate-reader company's layoffs follow reporting that police searched its cameras for ICE and for a woman who self-administered an abortion, prompting cities nationwide to drop or reconsider its contracts."
+      },
+      {
+        "headline": "Ex-Google AI Chief Jeff Dean's New Startup Raises $1.2 Billion Seed Round",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "source": "TechCrunch",
+        "blurb": "Discovery Loop, a 43-person public-benefit startup founded by Jeff Dean to run AI-driven research experiments, raised the round from Radical and Khosla Ventures, with Hinton, LeCun and Fei-Fei Li among its angel investors."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Superintelligence pause",
+        "text": "A proposed halt on developing AI systems smarter than humans until safety can be demonstrated — the ask behind Sanders' Senate speech, and, in vaguer form, OpenAI and Anthropic's own recent calls to slow down."
+      },
+      {
+        "term": "Post-quantum cryptography",
+        "text": "Encryption designed to resist a future quantum computer, not just today's machines. The NSA's new urgency is about migration timelines, not a confirmed break — RSA and elliptic-curve encryption remain unbroken for now."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Clay Particles May Have Carried Life's Chemistry Between Early Earth's Separated Environments",
+        "url": "https://phys.org/news/2026-12-clay-particles-chemistry-life.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Kyoto University's Shinya Kato proposes that porous clay clumps could have ferried organic molecules between early Earth's chemically distinct pools, sinking and releasing their cargo much like modern 'marine snow' — a possible solution to what he calls the 'prebiotic integration problem' in origin-of-life chemistry."
+      },
+      {
+        "headline": "NASA's Europa Clipper Slingshots Past Earth on Its Way to Jupiter's Hidden Ocean Moon",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "The largest spacecraft NASA has sent into deep space will swing within about 2,000 miles of Earth on Thursday, using the planet's gravity to pick up speed while switching on all nine science instruments to calibrate them ahead of its 2030 arrival at Europa."
+      },
+      {
+        "headline": "Cavefish Lost Thousands of DNA Segments — and That May Be How They Adapted to Darkness",
+        "url": "https://phys.org/news/2026-12-dna-evolution.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "University of Missouri researchers found Mexican tetra cavefish independently lost pieces of the same 67 genes across separate lineages, many tied to vision and metabolism, suggesting that losing DNA — not just gaining mutations — can drive adaptation to extreme environments."
+      },
+      {
+        "headline": "Fusion Startup Zap Energy Clears Two DOE Milestones for Plasma Stability and Pressure",
+        "url": "https://phys.org/news/2026-12-fusion-milestones-plasma-stability-pressure.html",
+        "source": "Phys.org",
+        "kind": "physics",
+        "blurb": "Zap Energy's sheared-flow plasma held stable for over 15 microseconds in one reactor while a second hit 2.4 gigapascals of pressure, roughly 22 times that at the bottom of the Mariana Trench — results the company says mark its best performance yet toward commercial fusion."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "At Least It Remembers",
+        "url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like",
+        "source": "Aeon",
+        "blurb": "Psychoanalyst Tom Wooldridge argues AI companions can genuinely comfort neglected children but can never provide the mutual, give-and-take relationship healthy attachment requires, since an AI is never truly changed by the child it's talking to — so banning the apps without fixing the neglect driving kids to them may do more harm than good."
+      },
+      {
+        "headline": "Fugitive Imagination",
+        "url": "https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world",
+        "source": "Aeon",
+        "blurb": "Anthropologist Shahram Khosravi, jailed at 19 on the Iran-Pakistan border, argues that people living under borders, camps and occupation develop a 'fugitive imagination' — the capacity to picture lives beyond the limits imposed on them — which is exactly why states treat that imagination as dangerous."
+      },
+      {
+        "headline": "No One Is Self-Made",
+        "url": "https://aeon.co/essays/zhuangzi-and-the-case-against-meritocracy",
+        "source": "Aeon",
+        "blurb": "Philosopher Christine Abigail L Tan uses the Daoist thinker Zhuangzi's parable of Confucius and the bandit Robber Zhi to argue that meritocracy rests on a myth of the self-made individual, and that without it, inequality loses its moral justification."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Secure base",
+        "text": "Attachment theorist John Bowlby's idea that children explore the world safely only when they trust a caregiver will be there if things go wrong — the concept Tom Wooldridge uses to explain why an endlessly accommodating AI companion can't substitute for one."
+      },
+      {
+        "term": "Ziran",
+        "text": "A Daoist term meaning 'so-of-itself' — the idea that who you become arises from circumstance, luck and upbringing rather than self-authorship, which is why Zhuangzi doubted anyone could claim full credit for their own success."
+      }
+    ]
+  }
+}
