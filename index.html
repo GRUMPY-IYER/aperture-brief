@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Aperture — Thursday, December 3, 2026</title>
+<title>The Aperture — Friday, December 4, 2026</title>
 <style>
   body {
     font-family: 'Georgia', 'Times New Roman', serif;
@@ -268,7 +268,7 @@
   <img class="header-logo" src="icons/icon-192.png" alt="Grumpy Iyer logo">
   <h1 class="masthead">The Aperture</h1>
   <div class="dateline-row">
-    <span>Thursday, December 3, 2026</span>
+    <span>Friday, December 4, 2026</span>
     <span class="saved-open-wrap"><button type="button" id="saved-open" aria-expanded="false" aria-controls="saved-panel">
       <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
       Read Later <span id="saved-count">0</span></button></span>
@@ -276,30 +276,27 @@
       <button type="button" data-reader-set="ganges">Ganges</button>
       <button type="button" data-reader-set="apu">Apu</button>
     </span>
-    <span class="archive-nav">Browse editions: <input type="date" id="archive-date" min="2026-08-01" max="2026-12-03" value="2026-12-03" onchange="if(this.value) location.href = 'archive/' + this.value + '.html'"></span>
+    <span class="archive-nav">Browse editions: <input type="date" id="archive-date" min="2026-08-01" max="2026-12-04" value="2026-12-04" onchange="if(this.value) location.href = 'archive/' + this.value + '.html'"></span>
   </div>
 </header>
 <div class="page">
   <div class="main-col">
     <section class="featured">
       <h2>Featured Flick <span class="tag">from the archive</span></h2>
-      <div class="featured-body">
+      <div class="featured-body bare">
         <figure class="frame-block">
           <a href="https://grumpyiyer.com" target="_blank" rel="noopener">
-            <img src="wildlife/20260103-Cohoes Falls-6293.jpg" width="2459" height="1967"
-                 alt="Bald eagle, immature, photographed by Ganges Bhardwaj">
+            <img src="wildlife/200725-Kawal-GBS_3328.jpeg" width="640" height="427"
+                 alt="Wildlife photograph, photographed by Ganges Bhardwaj">
           </a>
         </figure>
         <div class="featured-text">
-          <h3>Bald eagle, immature</h3>
-          <p class="featured-meta">Cohoes Falls, New York · 2026</p>
-          <p class="featured-note">test</p>
-          <p class="featured-research">A bald eagle needs about four years to trade this mottled brown and white for the white head and tail everyone recognises, and to finish turning its bill yellow — so a bird still marked like this one is a young adult that already hunts like a grown one. US Fish & Wildlife Service.</p>
-          <p class="exif">Nikon Z 8 · 570mm · f/9 · 1/2500 · ISO 3600</p>
-          <p class="featured-by">Photograph by <a href="https://grumpyiyer.com" target="_blank" rel="noopener">Ganges Bhardwaj</a> · 2026-01-03
-            <button type="button" id="flick-fill" data-file="20260103-Cohoes Falls-6293.jpg"
-              data-subject="Bald eagle, immature" data-where="Cohoes Falls, New York"
-              data-note="test" data-research="A bald eagle needs about four years to trade this mottled brown and white for the white head and tail everyone recognises, and to finish turning its bill yellow — so a bird still marked like this one is a young adult that already hunts like a grown one. US Fish & Wildlife Service."
+          <p class="featured-meta">2020</p>
+          <p class="exif">Nikon D7100 · 400mm · f/6.3 · 1/250 · ISO 400</p>
+          <p class="featured-by">Photograph by <a href="https://grumpyiyer.com" target="_blank" rel="noopener">Ganges Bhardwaj</a> · 2020-07-25
+            <button type="button" id="flick-fill" data-file="200725-Kawal-GBS_3328.jpeg"
+              data-subject="" data-where=""
+              data-note="" data-research=""
               aria-label="Describe this photograph">&#9998; Describe</button></p>
         </div>
       </div>
@@ -307,88 +304,71 @@
     <section class="politics">
       <h2>US Politics</h2>
       <div class="flow">
-        <div class="top-item lede">
-          <div class="source-row"><div class="source">The Intercept</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/" data-headline="Military's First Firing-Squad Execution Since 1961 Back On After Appeals Court Vacates Stay"
+        <div class="top-item">
+          <div class="source-row"><div class="source">Mother Jones</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.motherjones.com/politics/2026/12/jensen-huang-hearing-admissions-nvidia-senate/" data-headline="Jensen Huang Admits Nvidia Chips Reached China and That He Kept a Security Clearance Secret"
+            data-source="Mother Jones" data-section="US Politics"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+          <h3><a href="https://www.motherjones.com/politics/2026/12/jensen-huang-hearing-admissions-nvidia-senate/" target="_blank">Jensen Huang Admits Nvidia Chips Reached China and That He Kept a Security Clearance Secret</a></h3>
+          <p class="blurb">Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged for the first time that company chips have reached China through supply-chain leakage, and said he held a federal security clearance but, on his lawyers' advice, never disclosed his relationship with Megaspeed executive Alice Huang, whom intelligence officials suspect of ties to Chinese intelligence. Senators from both parties said they didn't believe him.</p>
+        </div>
+        <div class="top-item">
+          <div class="source-row"><div class="source">Mother Jones <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours/" data-headline="DHS Watchdog: ICE Cut Recruit Training Nearly in Half During Trump's Hiring Surge"
+            data-source="Mother Jones" data-section="US Politics"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+          <h3><a href="https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours/" target="_blank">DHS Watchdog: ICE Cut Recruit Training Nearly in Half During Trump's Hiring Surge</a></h3>
+          <p class="blurb">A DHS inspector general report found ICE slashed in-person training for inexperienced recruits during its post-2025 hiring surge, graduating 2,253 officers with 34 to 45 percent less instruction than earlier classes and no documented analysis of the risk. One ICE instructor called the result a 'catastrophic failure'; DHS reversed the policy in June but hasn't retrained those already hired.</p>
+        </div>
+        <div class="top-item">
+          <div class="source-row"><div class="source">The Intercept <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
+            data-url="https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/" data-headline="Trump's EEOC Pick Won't Say Whether Firing a Worker Over an IUD or Abortion Is Illegal"
             data-source="The Intercept" data-section="US Politics"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/" target="_blank">Military's First Firing-Squad Execution Since 1961 Back On After Appeals Court Vacates Stay</a></h3>
-          <p class="blurb">A federal judge found Fort Hood shooter Nidal Hasan had a right to pursue habeas review and stayed his Saturday execution, but a Trump-nominated appeals panel vacated that stay Wednesday, clearing the Army to proceed. If carried out, it would be the first US military execution since 1961 and the first by firing squad since World War II, with only the Supreme Court left to intervene.</p>
-        </div>
-        <div class="top-item">
-          <div class="source-row"><div class="source">ProPublica <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared" data-headline="ICE Rushed Thousands of Minnesota Detainees Out of State. Many Haven't Been Heard From Since."
-            data-source="ProPublica" data-section="US Politics"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.propublica.org/article/operation-metro-surge-minnesota-immigrants-disappeared" target="_blank">ICE Rushed Thousands of Minnesota Detainees Out of State. Many Haven't Been Heard From Since.</a></h3>
-          <p class="blurb">A five-newsroom investigation found ICE transferred more than half of the roughly 4,000 people detained in Minnesota's 'Operation Metro Surge' out of state within 48 hours, mostly to Texas and New Mexico, isolating them from lawyers and family. Those fast-tracked detainees were deported at nearly twice the rate of those who stayed, and a federal judge documented more than 100 instances of DHS violating court orders.</p>
-        </div>
-        <div class="top-item">
-          <div class="source-row"><div class="source">CNBC</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" data-headline="Nvidia's Own General Counsel Contradicted Jensen Huang's Account to Congress, Lawmakers Say"
-            data-source="CNBC" data-section="US Politics"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" target="_blank">Nvidia's Own General Counsel Contradicted Jensen Huang's Account to Congress, Lawmakers Say</a></h3>
-          <p class="blurb">Nvidia general counsel Tim Teter testified that Megaspeed executive Alice Huang, Jensen Huang's former romantic partner and suspected by US intelligence of spying for China, had asked Huang for an Nvidia job — a detail Huang omitted from his own testimony a day earlier. Teter also disputed Huang's claim that Teter alone ran Nvidia's compliance function, deepening lawmakers' doubts ahead of Huang's Senate appearance Thursday.</p>
+          <h3><a href="https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/" target="_blank">Trump's EEOC Pick Won't Say Whether Firing a Worker Over an IUD or Abortion Is Illegal</a></h3>
+          <p class="blurb">At his confirmation hearing, EEOC nominee Matthew Zandi repeatedly declined to say whether federal law protects workers fired over abortion or IUD use, or requiring IVF and breastfeeding accommodations, citing an unspecified 'active' Justice Department case. A workplace-law expert testified she knows of no such case, and called his refusal alone disqualifying for the role.</p>
         </div>
       </div>
-      <details class="fold">
-        <summary>1 more in US Politics</summary>
-        <div class="flow">
-        <div class="more-item">
-          <div class="more-text">
-            <div class="source-row"><div class="source">The Intercept</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://theintercept.com/2026/12/01/protest-buffer-zone-settlements-israel-palestine/" data-headline="Senate Panel Advances 'Right to Worship' Buffer-Zone Bill Over Muslim Groups' Objections"
-            data-source="The Intercept" data-section="US Politics"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-            <h4><a href="https://theintercept.com/2026/12/01/protest-buffer-zone-settlements-israel-palestine/" target="_blank">Senate Panel Advances 'Right to Worship' Buffer-Zone Bill Over Muslim Groups' Objections</a></h4>
-            <p>A party-line Senate Judiciary vote advanced a 40-foot protest buffer zone around houses of worship that Muslim and pro-Palestinian groups warn could shield West Bank settlement-land sales held inside synagogues.</p>
-          </div>
-        </div>
-        </div>
-      </details>
     </section>
     <section class="apu-corner-section">
       <h2>Apu's Corner</h2>
       <div class="apu-sub">India</div>
       <div class="flow">
         <div class="top-item lede">
-          <div class="source-row"><div class="source">Newslaundry <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.newslaundry.com/2026/12/02/pink-slips-red-faces-the-mps-who-deny-backing-delimitation-bill-as-records-say-otherwise" data-headline="Lok Sabha's 'Aye' Votes Don't Match What Ten MPs Told Their Own Voters"
-            data-source="Newslaundry" data-section="India"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.newslaundry.com/2026/12/02/pink-slips-red-faces-the-mps-who-deny-backing-delimitation-bill-as-records-say-otherwise" target="_blank">Lok Sabha's 'Aye' Votes Don't Match What Ten MPs Told Their Own Voters</a></h3>
-          <p class="blurb">Lok Sabha records show ten MPs expected to oppose the delimitation bill instead voted for it — including two who had torn up copies of the bill on the floor — yet several publicly insisted they'd voted no, in one case hiding the serial number on the slip she waved as proof. The bill passed by just ten votes over the two-thirds threshold.</p>
-        </div>
-        <div class="top-item">
           <div class="source-row"><div class="source">Scroll.in</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://scroll.in/latest/1097503/karnataka-bjp-mlas-son-arrested-for-allegedly-shooting-dead-rti-activist-in-bidar" data-headline="BJP MLA's Son Arrested After RTI Activist Shot Dead On Stage at a Bidar Wedding"
+            data-url="https://scroll.in/latest/1097514/delimitation-sc-refuses-to-restrain-7-rajya-sabha-mps-who-switched-from-aap-to-bjp-from-voting" data-headline="Supreme Court Refuses to Stop Seven Defected MPs From Voting on Delimitation Bill"
             data-source="Scroll.in" data-section="India"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://scroll.in/latest/1097503/karnataka-bjp-mlas-son-arrested-for-allegedly-shooting-dead-rti-activist-in-bidar" target="_blank">BJP MLA's Son Arrested After RTI Activist Shot Dead On Stage at a Bidar Wedding</a></h3>
-          <p class="blurb">Deepak Patil Chandori, an RTI activist who had pursued corruption cases against Karnataka BJP legislator Prabhu Chauhan, was shot three times while posing for wedding photos; the MLA's son was arrested at the Maharashtra border as the victim's family accused the legislator of orchestrating the killing.</p>
+          <h3><a href="https://scroll.in/latest/1097514/delimitation-sc-refuses-to-restrain-7-rajya-sabha-mps-who-switched-from-aap-to-bjp-from-voting" target="_blank">Supreme Court Refuses to Stop Seven Defected MPs From Voting on Delimitation Bill</a></h3>
+          <p class="blurb">The Supreme Court declined AAP leader Sanjay Singh's urgent plea to bar seven Rajya Sabha MPs who defected to the BJP in April from voting on the delimitation bills, with a judge asking why he'd waited six months to object. A disqualification petition over the defection remains pending with no ruling, even as the bills need a two-thirds majority to pass.</p>
         </div>
         <div class="top-item">
-          <div class="source-row"><div class="source">Scroll.in</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://scroll.in/latest/1097498/activists-ex-bureaucrats-urge-rajya-sabha-to-refer-delimitation-bill-to-select-committee" data-headline="28 Activists and Ex-Officials Ask Rajya Sabha to Send Delimitation Bill to a Select Committee"
+          <div class="source-row"><div class="source">Scroll.in <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
+            data-url="https://scroll.in/article/1097460/voters-didnt-even-give-bjp-a-majority-but-institutional-capture-means-it-controls-2-3rd-mps" data-headline="The BJP Never Won a Majority of Votes. Here's How It Still Controls Two-Thirds of the Lok Sabha."
             data-source="Scroll.in" data-section="India"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://scroll.in/latest/1097498/activists-ex-bureaucrats-urge-rajya-sabha-to-refer-delimitation-bill-to-select-committee" target="_blank">28 Activists and Ex-Officials Ask Rajya Sabha to Send Delimitation Bill to a Select Committee</a></h3>
-          <p class="blurb">An open letter signed by Arundhati Roy, Prashant Bhushan, Yogendra Yadav and 25 others argues the bills — which would expand the Lok Sabha to 815 seats and operationalise women's reservation — were published only on November 27 and passed without the public consultation India's own policy requires.</p>
+          <h3><a href="https://scroll.in/article/1097460/voters-didnt-even-give-bjp-a-majority-but-institutional-capture-means-it-controls-2-3rd-mps" target="_blank">The BJP Never Won a Majority of Votes. Here's How It Still Controls Two-Thirds of the Lok Sabha.</a></h3>
+          <p class="blurb">Scroll's India Fix argues the BJP's 2024 win of just 36% of the vote and 44% of seats translated into 68% support for the delimitation bill through courts, an Election Commission accused of mass voter-roll deletions, and concentrated media ownership — citing a Reuters finding that India's content-restriction requests to Meta rose 130-fold in a year.</p>
+        </div>
+        <div class="top-item">
+          <div class="source-row"><div class="source">Alt News <span class="investigative-flag">Investigative</span></div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.altnews.in/amit-shah-uses-anti-muslim-slur-kathmullah-in-rajya-sabha-speech-bjp-mps-cheer/" data-headline="Amit Shah Uses Slur for Muslim Clerics in Rajya Sabha Speech as BJP MPs Cheer"
+            data-source="Alt News" data-section="India"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+          <h3><a href="https://www.altnews.in/amit-shah-uses-anti-muslim-slur-kathmullah-in-rajya-sabha-speech-bjp-mps-cheer/" target="_blank">Amit Shah Uses Slur for Muslim Clerics in Rajya Sabha Speech as BJP MPs Cheer</a></h3>
+          <p class="blurb">Citing the Shah Bano case, Home Minister Amit Shah called Muslim clerics 'Kathmullas' during a 73-minute Rajya Sabha speech defending the delimitation bills, drawing cheers from BJP benches and no rebuke from the chair. Congress MP Gaurav Gogoi called him a 'repeat offender' on unparliamentary language.</p>
         </div>
         <div class="apu-corner">
           <div>
@@ -396,37 +376,25 @@
           <div class="apu-item">
             <div class="apu-text">
               <div class="source-row"><div class="source">Millennium Post</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.millenniumpost.in/bengal/abhishek-accuses-bjp-of-horse-trading-vows-disqualification-of-21-bengal-mps-685471" data-headline="Abhishek Banerjee Accuses BJP of Rs 200-Crore Horse-Trading, Vows to Unseat 21 Bengal MPs"
+            data-url="https://www.millenniumpost.in/bengal/madan-mitra-tmc-mla-and-former-west-bengal-minister-passes-away-in-kolkata-685662" data-headline="Madan Mitra, Veteran TMC MLA and Former Bengal Minister, Dies of Cardiac Arrest"
             data-source="Millennium Post" data-section="Bengal"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://www.millenniumpost.in/bengal/abhishek-accuses-bjp-of-horse-trading-vows-disqualification-of-21-bengal-mps-685471" target="_blank">Abhishek Banerjee Accuses BJP of Rs 200-Crore Horse-Trading, Vows to Unseat 21 Bengal MPs</a></h4>
-              <p>TMC's Abhishek Banerjee called Parliament a 'marketplace of democracy' and said 21 Bengal MPs would face disqualification proceedings for cross-voting on the delimitation bill; Chief Minister Suvendu Adhikari countered that Trinamool barely exists outside the Banerjee family.</p>
+              <h4><a href="https://www.millenniumpost.in/bengal/madan-mitra-tmc-mla-and-former-west-bengal-minister-passes-away-in-kolkata-685662" target="_blank">Madan Mitra, Veteran TMC MLA and Former Bengal Minister, Dies of Cardiac Arrest</a></h4>
+              <p>Madan Mitra, the Kamarhati MLA who served as transport and sports minister in Mamata Banerjee's cabinet from 2011 to 2015, died in a Kolkata hospital Friday after complaining of chest pain.</p>
             </div>
           </div>
           <div class="apu-item">
             <div class="apu-text">
               <div class="source-row"><div class="source">Millennium Post</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.millenniumpost.in/bengal/cm-suvendu-pushes-to-build-stronger-anti-graft-machinery-in-bengal-685472" data-headline="Suvendu Opens New Anti-Corruption Branch Office, Says Bengal BJP Needs No Opposition Votes"
+            data-url="https://www.millenniumpost.in/bengal/west-bengal-assembly-speaker-reappoints-rebel-tmc-mla-ritabrata-banerjee-as-lop-685665" data-headline="Bengal Speaker Reappoints Rebel TMC MLA Ritabrata Banerjee as Leader of the Opposition"
             data-source="Millennium Post" data-section="Bengal"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://www.millenniumpost.in/bengal/cm-suvendu-pushes-to-build-stronger-anti-graft-machinery-in-bengal-685472" target="_blank">Suvendu Opens New Anti-Corruption Branch Office, Says Bengal BJP Needs No Opposition Votes</a></h4>
-              <p>Inaugurating the Anti-Corruption Branch's new Salt Lake office, Suvendu Adhikari promised more staff and legal powers for the long-dormant agency, and separately claimed the NDA already has the Rajya Sabha votes to pass the delimitation amendment without opposition help.</p>
-            </div>
-          </div>
-          <div class="apu-item">
-            <div class="apu-text">
-              <div class="source-row"><div class="source">Millennium Post</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.millenniumpost.in/bengal/cal-hc-orders-surprise-inspections-of-self-financed-bed-colleges-685458" data-headline="Calcutta HC Orders Surprise Inspections of Bengal's Self-Financed B.Ed Colleges"
-            data-source="Millennium Post" data-section="Bengal"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://www.millenniumpost.in/bengal/cal-hc-orders-surprise-inspections-of-self-financed-bed-colleges-685458" target="_blank">Calcutta HC Orders Surprise Inspections of Bengal's Self-Financed B.Ed Colleges</a></h4>
-              <p>Justice Amrita Sinha ordered the national teacher-training body to inspect every self-financed B.Ed college in Bengal after a university found 205 institutions ineligible for affiliation renewal over understaffing and shared faculty.</p>
+              <h4><a href="https://www.millenniumpost.in/bengal/west-bengal-assembly-speaker-reappoints-rebel-tmc-mla-ritabrata-banerjee-as-lop-685665" target="_blank">Bengal Speaker Reappoints Rebel TMC MLA Ritabrata Banerjee as Leader of the Opposition</a></h4>
+              <p>Acting on a Calcutta High Court order that found fault with how the post was filled, Speaker Rathindra Bose reappointed breakaway MLA Ritabrata Banerjee as Leader of the Opposition and recognised Akhruzzaman as Opposition Chief Whip, ending a week-long vacancy.</p>
             </div>
           </div>
           </div>
@@ -434,26 +402,26 @@
             <div class="apu-sub">Travel</div>
           <div class="apu-item">
             <div class="apu-text">
-              <div class="source-row"><div class="source">Smithsonian Magazine</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.smithsonianmag.com/travel/you-cant-visit-norway-without-tasting-brown-cheese-180989951/" data-headline="You Can't Visit Norway Without Tasting Its Beloved Brown Cheese"
-            data-source="Smithsonian Magazine" data-section="Travel"
+              <div class="source-row"><div class="source">Lonely Planet</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.lonelyplanet.com/articles/where-to-go-in-december" data-headline="Lonely Planet's December Picks Lead With Puerto Rico's Two-Month Christmas Season"
+            data-source="Lonely Planet" data-section="Travel"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://www.smithsonianmag.com/travel/you-cant-visit-norway-without-tasting-brown-cheese-180989951/" target="_blank">You Can't Visit Norway Without Tasting Its Beloved Brown Cheese</a></h4>
-              <p>Brunost, a fudgy whey cheese with Viking-era roots, is Norway's everyday staple on waffles and sandwiches — and chefs from Oslo to New York are now reinventing it in desserts and stews.</p>
+              <h4><a href="https://www.lonelyplanet.com/articles/where-to-go-in-december" target="_blank">Lonely Planet's December Picks Lead With Puerto Rico's Two-Month Christmas Season</a></h4>
+              <p>Lonely Planet's December travel picks include Puerto Rico's nearly 60-day holiday celebrations, Martinique's Chanté Nwel carol tradition, and the Swedish Arctic village of Jukkasjärvi for snow and the northern lights.</p>
             </div>
           </div>
           <div class="apu-item">
             <div class="apu-text">
-              <div class="source-row"><div class="source">Discover Wildlife</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.discoverwildlife.com/animal-facts/reptiles/jamaican-rock-iguana-release" data-headline="Jamaica Marks 1,000th Rock Iguana Released Back Into the Wild"
-            data-source="Discover Wildlife" data-section="Travel"
+              <div class="source-row"><div class="source">Mongabay</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/" data-headline="World's Rarest Big Cat Clings On: Just 27 Asiatic Cheetahs Left, All in Iran"
+            data-source="Mongabay" data-section="Travel"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://www.discoverwildlife.com/animal-facts/reptiles/jamaican-rock-iguana-release" target="_blank">Jamaica Marks 1,000th Rock Iguana Released Back Into the Wild</a></h4>
-              <p>A species once thought extinct since the 1940s, rediscovered with fewer than 50 adults left in 1990, has now had its 1,000th captive-raised hatchling released into Jamaica's Hellshire Hills.</p>
+              <h4><a href="https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/" target="_blank">World's Rarest Big Cat Clings On: Just 27 Asiatic Cheetahs Left, All in Iran</a></h4>
+              <p>International Cheetah Day coverage finds South Africa's free-roaming cheetah population down 70% to just 119 animals, while conservationists in Zambia reintroduced six cheetahs to a park empty of them since 1998 — a cautious sign amid the species' broader collapse.</p>
             </div>
           </div>
           </div>
@@ -462,14 +430,14 @@
             <div class="apu-happy">
           <div class="apu-item">
             <div class="apu-text">
-              <div class="source-row"><div class="source">Reasons to be Cheerful</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/" data-headline="A Seahorse Returned to a Bay Where Citizens Had Mailed In Seagrass Seeds to Regrow It"
-            data-source="Reasons to be Cheerful" data-section="A Happy Story"
+              <div class="source-row"><div class="source">Smithsonian Magazine</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/" data-headline="A Teenage Sailor's 1885 Diary Reveals a Daring Rescue at Sea"
+            data-source="Smithsonian Magazine" data-section="A Happy Story"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-              <h4><a href="https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/" target="_blank">A Seahorse Returned to a Bay Where Citizens Had Mailed In Seagrass Seeds to Regrow It</a></h4>
-              <p>When Naples researchers asked Italians on social media to mail in washed-up Posidonia seagrass seeds, they got more than 1,000 viable ones — and this July, divers restoring the meadow found something that hadn't been seen there in years: a long-snouted seahorse, clinging to the new growth.</p>
+              <h4><a href="https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/" target="_blank">A Teenage Sailor's 1885 Diary Reveals a Daring Rescue at Sea</a></h4>
+              <p>Colin Nicholson, a teenage merchant sailor, kept a leatherbound diary of his 1880s voyages — mostly routine notes on weather and shipboard chores, until April 1885, when his ship found three men 2,500 miles into the Indian Ocean. They had fled a pearling captain in Singapore who beat them, withheld their wages, and forced them to buy clothes at inflated prices: 40 days adrift, three without food, one reduced to drinking seawater and chewing boot leather to survive. The crew nicknamed them Boatswain, Friday and Saturday; Nicholson's last diary entry on them notes Boatswain giving away pearls and Saturday slowly recovering. The diary, never published, surfaces now as a London bookseller offers it for sale — a small, overlooked record of the human cost behind the Victorian mother-of-pearl trade.</p>
             </div>
           </div>
             </div>
@@ -482,33 +450,33 @@
       <div class="flow">
         <div class="top-item">
           <div class="source-row"><div class="source">Al Jazeera</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak" data-headline="Winter Storm Floods 20,000 Tents in Gaza, Fuelling Fears of a Meningitis Outbreak"
+            data-url="https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war" data-headline="A Data Map of Nine Months of War in the Strait of Hormuz Finds 150 Ship Attacks and 26 Dead"
             data-source="Al Jazeera" data-section="Geopolitics"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak" target="_blank">Winter Storm Floods 20,000 Tents in Gaza, Fuelling Fears of a Meningitis Outbreak</a></h3>
-          <p class="blurb">A storm flooded tent camps sheltering roughly two million Palestinians squeezed into less than 30% of Gaza, forcing Nasser Hospital to suspend its emergency department as monthly meningitis cases rose eightfold; aid groups say Israeli restrictions, not a shortage of tents, are keeping shelter supplies stuck outside the strip.</p>
+          <h3><a href="https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war" target="_blank">A Data Map of Nine Months of War in the Strait of Hormuz Finds 150 Ship Attacks and 26 Dead</a></h3>
+          <p class="blurb">An Al Jazeera analysis of IMO-confirmed incidents maps 150 attacks on commercial vessels across the Gulf since February's US-Israel war on Iran, with October the worst month at 35 incidents and weekly crossings now down 18%. Researchers also found oil-spill coverage has roughly quadrupled, threatening Iran's Hara Mangrove Reserve as leaking, abandoned ships pile up.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Al Jazeera</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked" data-headline="Houthi Missile Debris Hits Riyadh as Iran Reports Another Tanker Mined Near Hormuz"
+            data-url="https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot" data-headline="Six MPs Abandon Naftali Bennett as His Bid to Block an Eisenkot Government Falters"
             data-source="Al Jazeera" data-section="Geopolitics"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked" target="_blank">Houthi Missile Debris Hits Riyadh as Iran Reports Another Tanker Mined Near Hormuz</a></h3>
-          <p class="blurb">Intercepted Houthi missile debris injured four people in a Riyadh office tower, while Iran's navy said an oil tanker caught fire after striking a sea mine while leaving Hormuz by an 'unauthorised' route — the latest flare-ups in the region's grinding, months-long shadow war.</p>
+          <h3><a href="https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot" target="_blank">Six MPs Abandon Naftali Bennett as His Bid to Block an Eisenkot Government Falters</a></h3>
+          <p class="blurb">Six lawmakers quit Bennett's party to negotiate directly with Gadi Eisenkot after Bennett said he wouldn't back a government relying on Arab-led parties, a stance critics call an attempt to sink the coalition. Eisenkot's bloc holds 48 of 120 seats to Netanyahu's 46, leaving a December 6 deadline riding on a razor-thin majority.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Al Jazeera</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks" data-headline="France Takes Custody of Assad's Former Security Adviser Over 2013 Sarin Attack"
+            data-url="https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest" data-headline="Papua Unrest Death Toll Hits 62 After Dormitory Arson and a Student Crackdown"
             data-source="Al Jazeera" data-section="Geopolitics"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks" target="_blank">France Takes Custody of Assad's Former Security Adviser Over 2013 Sarin Attack</a></h3>
-          <p class="blurb">Lebanon extradited Bassam al-Hassan, who ran the Assad presidential palace's military office and liaised with Syria's chemical weapons programme, to Paris over the 2013 Ghouta sarin attack that killed more than 1,400 people, part of a widening push to prosecute former regime officials.</p>
+          <h3><a href="https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest" target="_blank">Papua Unrest Death Toll Hits 62 After Dormitory Arson and a Student Crackdown</a></h3>
+          <p class="blurb">Indonesian police say at least 62 people, including 54 civilians, have died in two days of rioting across Papua, after police broke up a student protest marking the region's 1961 independence declaration and a separate arson attack killed a student. Authorities have deployed nearly 1,900 extra personnel and evacuated more than 11,000 people.</p>
         </div>
       </div>
     </section>
@@ -517,43 +485,50 @@
       <div class="flow">
         <div class="top-item">
           <div class="source-row"><div class="source">ICC</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.icc-cricket.com/news/marsh-provides-update-on-potential-test-return-ahead-of-cwc27" data-headline="Mitch Marsh Rules Out Test Return Before 2027 World Cup After Player-of-the-Series T20 Form"
+            data-url="https://www.icc-cricket.com/tournaments/world-test-championship/news/black-caps-x-factor-primed-for-injury-return-in-australia" data-headline="Will O'Rourke Set to Return for New Zealand's Toughest Assignment: A Series Win in Australia"
             data-source="ICC" data-section="Cricket"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.icc-cricket.com/news/marsh-provides-update-on-potential-test-return-ahead-of-cwc27" target="_blank">Mitch Marsh Rules Out Test Return Before 2027 World Cup After Player-of-the-Series T20 Form</a></h3>
-          <p class="blurb">Fresh off becoming the first Australian to score back-to-back T20I centuries in a series England still won 3-2, Mitch Marsh ruled out a recall for next year's World Test Championship final, saying his focus stays on limited-overs cricket through the 2027 World Cup.</p>
-        </div>
-        <div class="top-item">
-          <div class="source-row"><div class="source">ICC</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.icc-cricket.com/news/mandhana-composed-to-lead-india-at-champions-trophy-2027" data-headline="Smriti Mandhana to Captain India as Women's Champions Trophy 2027 Schedule Unveiled"
-            data-source="ICC" data-section="Cricket"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.icc-cricket.com/news/mandhana-composed-to-lead-india-at-champions-trophy-2027" target="_blank">Smriti Mandhana to Captain India as Women's Champions Trophy 2027 Schedule Unveiled</a></h3>
-          <p class="blurb">India will open the inaugural Women's Champions Trophy against England in Mumbai on February 14, with Smriti Mandhana saying she's targeting a tournament where India has rarely managed to beat a dominant Australian side.</p>
+          <h3><a href="https://www.icc-cricket.com/tournaments/world-test-championship/news/black-caps-x-factor-primed-for-injury-return-in-australia" target="_blank">Will O'Rourke Set to Return for New Zealand's Toughest Assignment: A Series Win in Australia</a></h3>
+          <p class="blurb">Fast bowler Will O'Rourke is in line to play New Zealand's first Test against Australia in Perth on December 9 after recovering from a calf strain, having taken five wickets in a Plunket Shield warm-up. New Zealand haven't won a Test series in Australia since 1985-86 and sit third in the World Test Championship table behind the hosts.</p>
         </div>
       </div>
+      <details class="fold">
+        <summary>1 more in Cricket</summary>
+        <div class="flow">
+        <div class="more-item">
+          <div class="more-text">
+            <div class="source-row"><div class="source">ICC</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.icc-cricket.com/tournaments/world-test-championship/news/england-step-up-ashes-preparation-with-bangalore-training-camp" data-headline="England Women Name Squad for Bangalore Camp Ahead of One-Off Ashes Test"
+            data-source="ICC" data-section="Cricket"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+            <h4><a href="https://www.icc-cricket.com/tournaments/world-test-championship/news/england-step-up-ashes-preparation-with-bangalore-training-camp" target="_blank">England Women Name Squad for Bangalore Camp Ahead of One-Off Ashes Test</a></h4>
+            <p>England's women have called up 20 players for a January training camp in Bangalore to sharpen their red-ball game before a one-off Ashes Test at Headingley in June, the opener of a multi-format series against Australia.</p>
+          </div>
+        </div>
+        </div>
+      </details>
     </section>
     <section class="showcase">
       <h2>From the Field <span class="tag">photographs by Ganges Bhardwaj</span></h2>
       <div class="frames">
         <a href="https://grumpyiyer.com" target="_blank" rel="noopener">
-          <img src="wildlife/20260103-Cohoes Falls-6052.jpg" width="3292" height="1852"
+          <img src="wildlife/20260103-Cohoes Falls-5887.jpg" width="5581" height="4465"
                alt="Wildlife photograph by Ganges Bhardwaj" loading="lazy">
         </a>
         <a href="https://grumpyiyer.com" target="_blank" rel="noopener">
-          <img src="wildlife/20260103-Cohoes Falls-6111.jpg" width="1777" height="1422"
+          <img src="wildlife/20260102-Cohoes Falls-5750.jpg" width="1467" height="1174"
                alt="Wildlife photograph by Ganges Bhardwaj" loading="lazy">
         </a>
         <a href="https://grumpyiyer.com" target="_blank" rel="noopener">
-          <img src="wildlife/20260103-Cohoes Falls-6245.jpg" width="4032" height="2268"
+          <img src="wildlife/20260103-Cohoes Falls-6136.jpg" width="2532" height="2026"
                alt="Wildlife photograph by Ganges Bhardwaj" loading="lazy">
         </a>
         <a href="https://grumpyiyer.com" target="_blank" rel="noopener">
-          <img src="wildlife/20260103-Cohoes Falls-6117.jpg" width="3362" height="2690"
+          <img src="wildlife/20260103-Cohoes Falls-6124.jpg" width="2352" height="1882"
                alt="Wildlife photograph by Ganges Bhardwaj" loading="lazy">
         </a>
       </div>
@@ -565,75 +540,51 @@
     <section class="tech">
       <h2>Top Tech</h2>
         <div class="top-item">
+          <div class="source-row"><div class="source">The Intercept</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/" data-headline="An NSA Press Release Triggered an Encryption Panic. The Real News Was a Routine Upgrade Reminder."
+            data-source="The Intercept" data-section="Top Tech"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+          <h3><a href="https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/" target="_blank">An NSA Press Release Triggered an Encryption Panic. The Real News Was a Routine Upgrade Reminder.</a></h3>
+          <p class="blurb">After the NSA urged agencies to modernize aging cryptographic protocols, citing unspecified AI-assisted discoveries, Cloudflare's CEO claimed RSA and elliptic-curve encryption were broadly compromised and the company's stock jumped 10%. A follow-up joint statement from the NSA, CISA and the White House said the AI findings pose no 'immediate and widespread threat' — the real story is a migration deadline, not a broken internet.</p>
+          <p class="pm-note"><b>Why it matters for you:</b> When a security advisory goes viral before its caveats do, markets move on the rumor — read the sober joint follow-up, not the loudest tweet, before you let it reshuffle a roadmap.</p>
+        </div>
+        <div class="top-item">
           <div class="source-row"><div class="source">TechCrunch</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" data-headline="Bernie Sanders Calls AI a 'National Emergency,' Pushes Congress to Ban Superintelligence"
+            data-url="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" data-headline="AI Coding Startup Cognition Triples Its Valuation to $78 Billion in Six Months"
             data-source="TechCrunch" data-section="Top Tech"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank">Bernie Sanders Calls AI a 'National Emergency,' Pushes Congress to Ban Superintelligence</a></h3>
-          <p class="blurb">Sanders used a Senate floor speech to demand legislation pausing advanced AI development, citing warnings from Bengio, Hinton and departed DeepMind researchers — two days after OpenAI's and Anthropic's own leaders called for the industry to slow down.</p>
-          <p class="pm-note"><b>Why it matters for you:</b> When a progressive senator, AI's own Nobel-adjacent pioneers, and the labs themselves all converge on 'slow down,' the odds of real legislation — not just more voluntary pledges — go up.</p>
-        </div>
-        <div class="top-item">
-          <div class="source-row"><div class="source">The Record</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance" data-headline="NSA Tells Agencies to Rush Post-Quantum Encryption After AI Labs' Cryptography Disclosures"
-            data-source="The Record" data-section="Top Tech"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance" target="_blank">NSA Tells Agencies to Rush Post-Quantum Encryption After AI Labs' Cryptography Disclosures</a></h3>
-          <p class="blurb">Federal agencies disclosed unspecified AI-assisted 'discoveries' affecting some cryptographic systems, prompting NSA urgency around migrating to NIST's post-quantum standards — but officials and outside cryptographers stress no algorithm has actually been broken, despite online panic suggesting otherwise.</p>
-          <p class="pm-note"><b>Why it matters for you:</b> The real news here is calibration: a migration deadline just got more urgent, but 'AI breaks encryption' is not what happened — don't let a vendor's security roadmap get reshuffled by a rumor.</p>
+          <h3><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank">AI Coding Startup Cognition Triples Its Valuation to $78 Billion in Six Months</a></h3>
+          <p class="blurb">Cognition, maker of the AI coding agent Devin, raised over $3 billion at a $78 billion valuation, up from $48 billion in September and $26 billion in May, as its revenue run rate grew from roughly $900 million to over $1.4 billion in three months.</p>
+          <p class="pm-note"><b>Why it matters for you:</b> A valuation tripling in six months is a reminder that in AI coding tools right now, revenue growth — not a defensible moat — is what's actually being priced.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">404 Media</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/" data-headline="Apple Watch's New AI Feature Quietly Transcribes Conversations You're Not Even Part Of"
+            data-url="https://www.404media.co/dataset-farmers-market-bushwick/" data-headline="As AI Scrapes the Internet Dry, Brooklyn Artists Sell Datasets at a Literal Market"
             data-source="404 Media" data-section="Top Tech"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/" target="_blank">Apple Watch's New AI Feature Quietly Transcribes Conversations You're Not Even Part Of</a></h3>
-          <p class="blurb">Testing Apple's upcoming Siri Recap feature, a reporter found his watch transcribed and summarized a barista's conversations with other customers — people who never consented and had no idea they were being recorded by someone else's wrist.</p>
-          <p class="pm-note"><b>Why it matters for you:</b> Ambient AI features inherit a consent problem their single-user predecessors never had: the person wearing the device isn't the only one whose data it's collecting.</p>
+          <h3><a href="https://www.404media.co/dataset-farmers-market-bushwick/" target="_blank">As AI Scrapes the Internet Dry, Brooklyn Artists Sell Datasets at a Literal Market</a></h3>
+          <p class="blurb">At Bushwick's recurring 'Dataset Farmers' Market,' vendors sell personal, human-curated data — years of text messages, misdirected emails, an ICE-sighting database — as a playful rebuttal to an AI-scraped internet, on the theory that once machines have taken everything public, offline personal collections become what's actually valuable.</p>
+          <p class="pm-note"><b>Why it matters for you:</b> If your product's moat is 'data nobody else has,' this market is a preview of where that scarcity is heading: personal, small-batch, and explicitly not for sale to a crawler.</p>
         </div>
     </section>
     <section class="tech">
       <h2>More Tech</h2>
         <div class="more-item">
           <div class="more-text">
-            <div class="source-row"><div class="source">TechCrunch</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" data-headline="Perplexity Fought Off a Weeklong, AI-Automated Hacking Campaign in November"
-            data-source="TechCrunch" data-section="More Tech"
+            <div class="source-row"><div class="source">StockAnalysis.com</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/" data-headline="Anthropic Set to Join the Nasdaq-100 on December 21"
+            data-source="StockAnalysis.com" data-section="More Tech"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-            <h4><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank">Perplexity Fought Off a Weeklong, AI-Automated Hacking Campaign in November</a></h4>
-            <p>Perplexity says it repelled an AI-driven attack aimed at hijacking its Amazon Bedrock account, and traced it to an exposed command server also targeting two other AI companies' model access.</p>
-          </div>
-        </div>
-        <div class="more-item">
-          <div class="more-text">
-            <div class="source-row"><div class="source">404 Media</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/" data-headline="Flock Cuts 28% of Staff Months After ICE and Abortion Surveillance Backlash"
-            data-source="404 Media" data-section="More Tech"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-            <h4><a href="https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/" target="_blank">Flock Cuts 28% of Staff Months After ICE and Abortion Surveillance Backlash</a></h4>
-            <p>The license-plate-reader company's layoffs follow reporting that police searched its cameras for ICE and for a woman who self-administered an abortion, prompting cities nationwide to drop or reconsider its contracts.</p>
-          </div>
-        </div>
-        <div class="more-item">
-          <div class="more-text">
-            <div class="source-row"><div class="source">TechCrunch</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" data-headline="Ex-Google AI Chief Jeff Dean's New Startup Raises $1.2 Billion Seed Round"
-            data-source="TechCrunch" data-section="More Tech"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-            <h4><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank">Ex-Google AI Chief Jeff Dean's New Startup Raises $1.2 Billion Seed Round</a></h4>
-            <p>Discovery Loop, a 43-person public-benefit startup founded by Jeff Dean to run AI-driven research experiments, raised the round from Radical and Khosla Ventures, with Hinton, LeCun and Fei-Fei Li among its angel investors.</p>
+            <h4><a href="https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/" target="_blank">Anthropic Set to Join the Nasdaq-100 on December 21</a></h4>
+            <p>Anthropic qualifies for Nasdaq's fast-entry rule after its IPO, meaning index funds like the Invesco QQQ Trust will have to buy shares regardless of their own view of the stock.</p>
           </div>
         </div>
     </section>
@@ -642,12 +593,12 @@
       <div class="primer-box">
         <h5>Today's Concept, Explained Simply</h5>
         <div class="primer-item">
-          <div class="term">Superintelligence pause</div>
-          <p>A proposed halt on developing AI systems smarter than humans until safety can be demonstrated — the ask behind Sanders' Senate speech, and, in vaguer form, OpenAI and Anthropic's own recent calls to slow down.</p>
+          <div class="term">Fast-entry rule</div>
+          <p>Nasdaq's exception letting a huge new listing skip the usual three-month wait and join the Nasdaq-100 after just 15 trading days, if it ranks among the index's 40 largest companies — the mechanism forcing index funds to buy Anthropic stock this month.</p>
         </div>
         <div class="primer-item">
-          <div class="term">Post-quantum cryptography</div>
-          <p>Encryption designed to resist a future quantum computer, not just today's machines. The NSA's new urgency is about migration timelines, not a confirmed break — RSA and elliptic-curve encryption remain unbroken for now.</p>
+          <div class="term">Human-curated dataset</div>
+          <p>A collection of information gathered and organized by a person for its own sake, not scraped automatically — the opposite of how most AI training data is collected, and the whole point of Bushwick's 'Dataset Farmers' Market.'</p>
         </div>
       </div>
     </section>
@@ -656,44 +607,44 @@
     <section class="science">
       <h2>Science</h2>
         <div class="top-item">
-          <div class="source-row"><div class="source">Phys.org</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://phys.org/news/2026-12-clay-particles-chemistry-life.html" data-headline="Clay Particles May Have Carried Life's Chemistry Between Early Earth's Separated Environments"
-            data-source="Phys.org" data-section="Science"
-            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
-            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://phys.org/news/2026-12-clay-particles-chemistry-life.html" target="_blank">Clay Particles May Have Carried Life's Chemistry Between Early Earth's Separated Environments</a></h3>
-          <p class="blurb">Kyoto University's Shinya Kato proposes that porous clay clumps could have ferried organic molecules between early Earth's chemically distinct pools, sinking and releasing their cargo much like modern 'marine snow' — a possible solution to what he calls the 'prebiotic integration problem' in origin-of-life chemistry.</p>
-        </div>
-        <div class="top-item">
           <div class="source-row"><div class="source">ScienceDaily</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://www.sciencedaily.com/releases/2026/11/261129061048.htm" data-headline="NASA's Europa Clipper Slingshots Past Earth on Its Way to Jupiter's Hidden Ocean Moon"
+            data-url="https://www.sciencedaily.com/releases/2026/11/261129014730.htm" data-headline="Scientists Solve a 50-Year Mystery About a Hidden Form of Solid Nitrogen"
             data-source="ScienceDaily" data-section="Science"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://www.sciencedaily.com/releases/2026/11/261129061048.htm" target="_blank">NASA's Europa Clipper Slingshots Past Earth on Its Way to Jupiter's Hidden Ocean Moon</a></h3>
-          <p class="blurb">The largest spacecraft NASA has sent into deep space will swing within about 2,000 miles of Earth on Thursday, using the planet's gravity to pick up speed while switching on all nine science instruments to calibrate them ahead of its 2030 arrival at Europa.</p>
+          <h3><a href="https://www.sciencedaily.com/releases/2026/11/261129014730.htm" target="_blank">Scientists Solve a 50-Year Mystery About a Hidden Form of Solid Nitrogen</a></h3>
+          <p class="blurb">Using high-pressure X-ray diffraction and spectroscopy, researchers at the Hefei Institute of Solid State Physics finally mapped the atomic structure of gamma nitrogen, a solid phase whose arrangement had been debated for decades, finding it stable across a wider range of conditions than thought and closely related to a second disputed phase, theta nitrogen.</p>
+        </div>
+        <div class="top-item">
+          <div class="source-row"><div class="source">ScienceDaily</div><button type="button" class="save" aria-pressed="false"
+            data-url="https://www.sciencedaily.com/releases/2026/11/261130075004.htm" data-headline="Astronomers Find a Triple-Star System That 'Should Not Exist'"
+            data-source="ScienceDaily" data-section="Science"
+            aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
+            ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
+          <h3><a href="https://www.sciencedaily.com/releases/2026/11/261130075004.htm" target="_blank">Astronomers Find a Triple-Star System That 'Should Not Exist'</a></h3>
+          <p class="blurb">Welopōʻai, a system 28 light-years away pairing two white dwarfs with a red dwarf, appears to have let its red dwarf survive a close stellar interaction that should have destroyed or absorbed it. No similar system is known within 100 light-years, and researchers say it challenges current models of how binary and triple stars evolve together.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Phys.org</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://phys.org/news/2026-12-dna-evolution.html" data-headline="Cavefish Lost Thousands of DNA Segments — and That May Be How They Adapted to Darkness"
+            data-url="https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html" data-headline="A Bath of Moving Particles Could Push Superconductors to Work at Higher Temperatures"
             data-source="Phys.org" data-section="Science"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://phys.org/news/2026-12-dna-evolution.html" target="_blank">Cavefish Lost Thousands of DNA Segments — and That May Be How They Adapted to Darkness</a></h3>
-          <p class="blurb">University of Missouri researchers found Mexican tetra cavefish independently lost pieces of the same 67 genes across separate lineages, many tied to vision and metabolism, suggesting that losing DNA — not just gaining mutations — can drive adaptation to extreme environments.</p>
+          <h3><a href="https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html" target="_blank">A Bath of Moving Particles Could Push Superconductors to Work at Higher Temperatures</a></h3>
+          <p class="blurb">Physicists at Heidelberg University and ETH Zurich modeled coupling a superconductor to a gas of thermally moving bosons and found the arrangement can strengthen electron pairing more than heat weakens it, raising the critical temperature. The approach identifies a theoretical ceiling on the effect and could be tested using ultracold atomic gases or stacked atom-thin materials.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Phys.org</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://phys.org/news/2026-12-fusion-milestones-plasma-stability-pressure.html" data-headline="Fusion Startup Zap Energy Clears Two DOE Milestones for Plasma Stability and Pressure"
+            data-url="https://phys.org/news/2026-12-gold-arthritis-drug-compound-cancer.html" data-headline="An Old Arthritis Drug's Gold Isn't What Kills Cancer Cells — Its Other Half Is"
             data-source="Phys.org" data-section="Science"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://phys.org/news/2026-12-fusion-milestones-plasma-stability-pressure.html" target="_blank">Fusion Startup Zap Energy Clears Two DOE Milestones for Plasma Stability and Pressure</a></h3>
-          <p class="blurb">Zap Energy's sheared-flow plasma held stable for over 15 microseconds in one reactor while a second hit 2.4 gigapascals of pressure, roughly 22 times that at the bottom of the Mariana Trench — results the company says mark its best performance yet toward commercial fusion.</p>
+          <h3><a href="https://phys.org/news/2026-12-gold-arthritis-drug-compound-cancer.html" target="_blank">An Old Arthritis Drug's Gold Isn't What Kills Cancer Cells — Its Other Half Is</a></h3>
+          <p class="blurb">German researchers found that thiomalate, not the gold in the decades-old arthritis drug aurothiomalate, triggers a form of cell death called ferroptosis in cancer cells by blocking a protective enzyme. Paired with an iron salt, it significantly slowed tumor growth in mouse models of neuroblastoma and leukemia, though it remains untested in humans.</p>
         </div>
     </section>
     </div>
@@ -702,33 +653,33 @@
       <h2>Philosophy</h2>
         <div class="top-item">
           <div class="source-row"><div class="source">Aeon</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://aeon.co/essays/what-would-parenting-by-ai-look-like" data-headline="At Least It Remembers"
+            data-url="https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing" data-headline="Why Anything Exists"
             data-source="Aeon" data-section="Philosophy"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://aeon.co/essays/what-would-parenting-by-ai-look-like" target="_blank">At Least It Remembers</a></h3>
-          <p class="blurb">Psychoanalyst Tom Wooldridge argues AI companions can genuinely comfort neglected children but can never provide the mutual, give-and-take relationship healthy attachment requires, since an AI is never truly changed by the child it's talking to — so banning the apps without fixing the neglect driving kids to them may do more harm than good.</p>
+          <h3><a href="https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing" target="_blank">Why Anything Exists</a></h3>
+          <p class="blurb">Philosopher Andrew T Brenner revisits Leibniz's puzzle of why there's something rather than nothing, arguing it may dissolve: an empty world would still contain logical, mathematical and moral truths, so it isn't obviously simpler than one with something in it. If a minimal foundation can explain those truths, a populated universe could be the simplest possible one after all.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Aeon</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world" data-headline="Fugitive Imagination"
+            data-url="https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life" data-headline="The Wholehearted Life"
             data-source="Aeon" data-section="Philosophy"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://aeon.co/essays/those-forced-to-cross-borders-are-imagining-a-radical-new-world" target="_blank">Fugitive Imagination</a></h3>
-          <p class="blurb">Anthropologist Shahram Khosravi, jailed at 19 on the Iran-Pakistan border, argues that people living under borders, camps and occupation develop a 'fugitive imagination' — the capacity to picture lives beyond the limits imposed on them — which is exactly why states treat that imagination as dangerous.</p>
+          <h3><a href="https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life" target="_blank">The Wholehearted Life</a></h3>
+          <p class="blurb">A profile of Buddhist teacher and medical anthropologist Roshi Joan Halifax traces her path from childhood polio through civil-rights work, LSD research with dying patients, and decades as a caregiver to the dying. Her central insight, 'pathological altruism,' holds that compassion curdles into harm unless it's balanced by humility about the limits of what help is possible.</p>
         </div>
         <div class="top-item">
           <div class="source-row"><div class="source">Aeon</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://aeon.co/essays/zhuangzi-and-the-case-against-meritocracy" data-headline="No One Is Self-Made"
+            data-url="https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something" data-headline="The Energy of Thought"
             data-source="Aeon" data-section="Philosophy"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://aeon.co/essays/zhuangzi-and-the-case-against-meritocracy" target="_blank">No One Is Self-Made</a></h3>
-          <p class="blurb">Philosopher Christine Abigail L Tan uses the Daoist thinker Zhuangzi's parable of Confucius and the bandit Robber Zhi to argue that meritocracy rests on a myth of the self-made individual, and that without it, inequality loses its moral justification.</p>
+          <h3><a href="https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something" target="_blank">The Energy of Thought</a></h3>
+          <p class="blurb">Philosophers David Colaço and Philipp Haueis argue that models of the mind ignore a basic constraint: metabolism. A memory model that settles into stable equilibrium is biologically a model of death, they argue, while energy-hungry, cyclical models fit the brain's real constraints — and they say the same scrutiny should apply to how much energy an AI system burns to do 'the same' computation.</p>
         </div>
     </section>
     <section class="consciousness">
@@ -736,12 +687,12 @@
       <div class="primer-box">
         <h5>Today's Concept, Explained Simply</h5>
         <div class="primer-item">
-          <div class="term">Secure base</div>
-          <p>Attachment theorist John Bowlby's idea that children explore the world safely only when they trust a caregiver will be there if things go wrong — the concept Tom Wooldridge uses to explain why an endlessly accommodating AI companion can't substitute for one.</p>
+          <div class="term">Pathological altruism</div>
+          <p>Compassion that ends up causing harm because it isn't balanced by humility or a caregiver's sense of their own limits — the concept Roshi Joan Halifax uses to explain why good intentions in medicine and caregiving can backfire.</p>
         </div>
         <div class="primer-item">
-          <div class="term">Ziran</div>
-          <p>A Daoist term meaning 'so-of-itself' — the idea that who you become arises from circumstance, luck and upbringing rather than self-authorship, which is why Zhuangzi doubted anyone could claim full credit for their own success.</p>
+          <div class="term">Multiple realizability</div>
+          <p>The idea that the same mental state or computation could, in principle, run on very different physical substrates — a brain or a silicon chip. Philosophers Colaço and Haueis argue it should be treated as a testable hypothesis, not an assumption, once energy costs are accounted for.</p>
         </div>
       </div>
     </section>
@@ -749,13 +700,13 @@
       <h2>Entertainment &amp; Culture</h2>
         <div class="top-item">
           <div class="source-row"><div class="source">Scroll.in</div><button type="button" class="save" aria-pressed="false"
-            data-url="https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5" data-headline="Review: A Weak New Storyline Drags Down 'Panchayat' Season 5"
+            data-url="https://scroll.in/reel/1097512/o-saathi-re-review-a-lot-is-said-and-little-is-clear-as-a-marriage-is-tested-by-infidelity" data-headline="'O Saathi Re' Review: A Marriage Drama With More Questions Than Answers"
             data-source="Scroll.in" data-section="Entertainment"
             aria-label="Add to read later"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"
             ><path d="M3.5 1.5h9v13l-4.5-3.5-4.5 3.5z" fill="none" stroke="currentColor"
             stroke-width="1.6" stroke-linejoin="round"/></svg></button></div>
-          <h3><a href="https://scroll.in/reel/1097440/review-the-weakest-arc-dominates-panchayat-season-5" target="_blank">Review: A Weak New Storyline Drags Down 'Panchayat' Season 5</a></h3>
-          <p class="blurb">Critic Nandini Ramnath finds the possibly-final season of the hit Prime Video series rushed and overly reliant on an implausible secret romance, salvaged mainly by its bitter election losers, who turn out more entertaining to watch than the show's own heroes.</p>
+          <h3><a href="https://scroll.in/reel/1097512/o-saathi-re-review-a-lot-is-said-and-little-is-clear-as-a-marriage-is-tested-by-infidelity" target="_blank">'O Saathi Re' Review: A Marriage Drama With More Questions Than Answers</a></h3>
+          <p class="blurb">Imtiaz Ali's six-episode Netflix series follows a couple's divorce hearing and the affair that led to it, but Scroll's review finds it never explains what draws its heroine to the other man or keeps her tied to her husband. The critic calls it 'remarkably inert' — characters discuss love and freedom at length without ever truly understanding each other.</p>
         </div>
     </section>
   </div>
@@ -821,7 +772,7 @@
 // Every entry carries savedAt: the field is unused today, and is what a future
 // sync will need to settle two devices disagreeing. Adding it now costs nothing.
 (function () {
-  var KEY = "aperture-saves", CAP = 10, EDITION = "2026-12-03";
+  var KEY = "aperture-saves", CAP = 10, EDITION = "2026-12-04";
   var NAMES = { ganges: "Ganges", apu: "Apu" };
 
   function reader() { return document.body.getAttribute("data-reader") || "ganges"; }
