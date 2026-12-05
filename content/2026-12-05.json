@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-05",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "John Bolton Sentenced to Six Months in Prison Over Classified Documents",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "source": "NPR",
+          "blurb": "A federal judge sentenced former Trump national security adviser John Bolton to six months in prison for illegally retaining classified information he later used for a book, far below the five years prosecutors sought. Judge Theodore Chuang rejected probation, saying Bolton's decades in government made the offense worse, not better, and that there couldn't be 'two sets of rules' for senior officials and everyone else."
+        },
+        {
+          "headline": "Commerce Dept. Paid a Trump Jr.-Backed Startup in Full Despite a Missed Spending Target",
+          "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "The Commerce Department paid rare-earth magnet startup Vulcan Elements the full $35 million due under a CHIPS Act grant after waiving a requirement it had missed, spending about $42 million of a required $50 million. Donald Trump Jr.'s venture firm invested in Vulcan last year; the company has since also landed a $620 million Pentagon loan that a White House aide reportedly pushed for."
+        },
+        {
+          "headline": "Kushner Sues Journalist and Publisher Over Book Alleging Secret Gulf Accounts",
+          "url": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
+          "source": "The Intercept",
+          "blurb": "Jared Kushner filed a defamation suit against journalist Matthew Cole and Simon & Schuster over 'Princes and Thieves,' which alleges he held secret Gulf-linked accounts, seeking 'hundreds of millions' in damages and a court order forcing outlets to retract the claims. Press-freedom advocates call it a SLAPP-style suit with a weak legal footing, and note the case landed with a judge they say has shown partisan deference to Trump before."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Assam Accord Panel Recommends 'Shoot-at-Sight' Orders at the Bangladesh Border",
+          "url": "https://scroll.in/latest/1097535/assam-accord-panel-recommends-shoot-at-sight-orders-to-stop-infiltration",
+          "source": "Scroll.in",
+          "blurb": "A sub-committee reviewing the Assam Accord has recommended 'shoot-at-sight' orders against suspected infiltrators from Bangladesh, along with floating police posts and intensified eviction drives on government land. The report, submitted November 22, surfaced this week amid an ongoing wave of evictions activists say have disproportionately targeted Muslim families."
+        },
+        {
+          "headline": "Eight Years On, India Still Has No Law to Compensate the Wrongfully Jailed",
+          "url": "https://www.isignal.in/investigations/who-pays-for-wrongful-incarceration-992309",
+          "source": "ISignal",
+          "investigative": true,
+          "blurb": "An investigation finds India has no uniform law compensating people wrongfully convicted or imprisoned, despite a 2018 Law Commission recommendation for a formal framework and special courts. One man acquitted after six years on death row in a case the Supreme Court called 'flawed and tainted' has received nothing, while awards elsewhere have run as low as Rs 98 a day of incarceration."
+        },
+        {
+          "headline": "TVS Family Feud: Promoters Quietly Raised Their Stake Before a Partition Suit",
+          "url": "https://www.thenewsminute.com/tamil-nadu/tvs-dispute-venu-srinivasan-son-recently-increased-stake-in-tvs-holdings-filings-reveal",
+          "source": "The News Minute",
+          "investigative": true,
+          "blurb": "Regulatory filings show Venu Srinivasan and son Sudarshan Venu raised their family trusts' stake in TVS Holdings from 66.87% to 73.35% in November, days before Lakshmi Venu filed a Madras High Court suit seeking partition of the family's joint TVS assets. The court has pushed both sides toward mediation, with the next hearing on December 10."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Gunmen Storm Pakistan Mine, Killing Five and Taking Dozens Hostage",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+          "source": "Al Jazeera",
+          "blurb": "Separatist Balochistan Liberation Front fighters blew open a gate at Barrick Mining's Reko Diq copper-gold project, killing at least five people and taking roughly 30 hostages, including two Australians. Security forces say they've freed more than 950 people from the site, but an operation to rescue the remaining two dozen hostages was still underway."
+        },
+        {
+          "headline": "US F-16 Crashes Near Hormuz; Iran Claims It Was Downed by Friendly Fire",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+          "source": "Al Jazeera",
+          "blurb": "A US F-16 crashed near the Strait of Hormuz during the ongoing US-Israel war on Iran; the pilot ejected and was rescued off Oman's coast, and Trump said the cause is still unclear. Iran's military claims its air-defense data shows the jet was downed by a second US F-16 in a 'major operational error' — a claim CENTCOM has not confirmed."
+        },
+        {
+          "headline": "Russian Missile Strike Kills Two, Wounds at Least Eleven in Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+          "source": "Al Jazeera",
+          "blurb": "A Russian ballistic missile strike on Kyiv Friday evening killed at least two people and wounded eleven, including two teenagers, with officials fearing more residents trapped under rubble. It follows a deadly Thursday strike on a Kyiv shopping centre, part of an intensifying bombardment of Ukraine's capital and energy grid as US-led peace efforts remain stalled."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [],
+      "more": [
+        {
+          "headline": "Daryl Mitchell: New Zealand Will Play Its Own Game in Australia",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/mitchell-sets-sights-on-long-awaited-success-in-australia",
+          "source": "ICC",
+          "blurb": "New Zealand's Daryl Mitchell, who grew up playing grade cricket in Perth, says the Black Caps will stick to their own style rather than chase Australia's record as the WTC-stakes series opens there December 9."
+        },
+        {
+          "headline": "South Africa Recall Pretorius and Ngidi for Three-Test England Series",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-name-test-squad-for-england-series",
+          "source": "ICC",
+          "blurb": "South Africa recalled batter Lhuan-dré Pretorius and fast bowler Lungi Ngidi, with captain Temba Bavuma back from a calf injury, for a three-Test World Test Championship series against England starting December 17 in Johannesburg."
+        }
+      ]
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Review: Salman Khan's Galwan War Drama Has 'Visceral' Battles but an 'It's Done, Bro' Vibe",
+          "url": "https://scroll.in/reel/1097401/maatrubhumi-may-war-rest-in-peace-review-salman-khan-brings-an-its-done-bro-vibe-to-conflict",
+          "source": "Scroll.in",
+          "blurb": "Scroll's Nandini Ramnath reviews 'Maatrubhumi: May War Rest In Peace,' Apoorva Lakhia's dramatisation of the 2020 Galwan Valley clash starring Salman Khan as an army officer facing a Chinese advance in Ladakh. She credits the film's graphic battle sequences and an unexpectedly humane depiction of the Chinese soldiers, but says Khan's familiar mannerisms and overblown filmmaking undercut it."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "ED Arrests Businessman Linked to Ex-TMC MLA Sabyasachi Dutta in Extortion Probe",
+        "url": "https://www.millenniumpost.in/bengal/extortion-probe-ed-arrests-bizman-linked-to-sabyasachi-dutta-685747",
+        "source": "Millennium Post",
+        "blurb": "The Enforcement Directorate arrested Bikash Gupta, an associate of former TMC MLA Sabyasachi Dutta, in a multi-crore extortion and money-laundering probe centred on Rajarhat and New Town."
+      },
+      {
+        "headline": "Bengal Cabinet Renames Nabanna Secretariat 'Seva Bhavan'",
+        "url": "https://www.millenniumpost.in/bengal/name-change-spree-nabanna-rechristened-seva-bhavan-685756",
+        "source": "Millennium Post",
+        "blurb": "West Bengal's cabinet renamed the Nabanna state secretariat 'Seva Bhavan,' the latest in a broader purge of names associated with the previous government."
+      },
+      {
+        "headline": "WBSSC Releases Final Panel for 12,445 Teacher Posts",
+        "url": "https://www.millenniumpost.in/bengal/wbssc-publishes-panel-for-12445-xi-xii-teacher-vacancies-685750",
+        "source": "Millennium Post",
+        "blurb": "The West Bengal School Service Commission published its final panel for 12,445 Class XI-XII teaching posts, months after an earlier list was withdrawn over a reservation cut."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Lonely Planet Names Sweden's Quiet 'Riviera' to Its Best in Travel 2027 List",
+        "url": "https://www.lonelyplanet.com/articles/guide-to-swedish-riviera",
+        "source": "Lonely Planet",
+        "blurb": "Lonely Planet's Best in Travel 2027 list highlights Skanör-Falsterbo, a relaxed Swedish coastal peninsula known for its beaches, bird-watching, and colorful bathing huts."
+      },
+      {
+        "headline": "In Colombia's Former Coca Country, Ex-Fighters Now Guide Tourists to Jaguars and Rock Art",
+        "url": "https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/",
+        "source": "Mongabay",
+        "blurb": "In Colombia's Guaviare region, former coca growers and ex-FARC fighters now lead tourists past 12,000-year-old rock art and jaguar camera traps instead, part of an ecotourism push that has already documented over 2,000 species."
+      }
+    ],
+    "happy": {
+      "headline": "The Toy Monkey That Escaped Nazi Germany and Reunited a Family 70 Years Later",
+      "url": "https://www.nhpr.org/2021-12-24/encore-a-toy-monkey-that-escaped-nazi-germany-and-reunited-a-family",
+      "source": "NPR",
+      "blurb": "In 1939, 14-year-old Gert Berliner fled Nazi Germany on the Kindertransport with one small treasure: a frayed Steiff toy monkey that had hung from his bicycle handlebars in Berlin. His parents stayed behind and were murdered at Auschwitz; Gert rebuilt a life as a New York photographer, and decades later, in his 80s, reluctantly donated the worn-out monkey to the Jewish Museum Berlin for an exhibit on children's lives under the Nazis. In November 2015, a Swedish tourist named Erika Pettersson opened a display case there and found the monkey beside a photo of a boy sharing her own mother's maiden name. She tracked Gert down; her mother and aunt flew to meet him at a Berlin gallery show, and the families pieced together that they were cousins, separated 70 years earlier when children on both sides of the family were sent to Sweden to escape the Nazis. The following summer, Gert's son met the newfound Swedish relatives in person at a Midsummer gathering, with 94-year-old Gert joining by phone from New York and calling the discovery 'a gift.' He died in 2019."
+    },
+    "tech_top": [
+      {
+        "headline": "Nvidia Misses Earnings Deadline, Blames Its Own Bosses for Internal-Control Failures",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch",
+        "blurb": "Nvidia missed its 10-Q deadline for the first time since 2006 after disclosing 'material weaknesses' in financial controls tied to CEO Jensen Huang's undisclosed relationship with a Megaspeed executive and a former sales chief's ties to Super Micro. The filing says senior management failed to set the right 'tone at the top' and didn't escalate hotline reports about the matter.",
+        "pm_note": "When leadership doesn't model disclosure norms, the failure shows up in a filing as a material weakness, not just a PR problem — a reminder that escalation paths are infrastructure, not overhead."
+      },
+      {
+        "headline": "OpenAI's Revenue Growth Stalls Near $50 Billion Despite New Flagship Models",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI's annualized revenue held near $50 billion through November, roughly flat for two months even after launching flagship models GPT-6.2 Astra and Sol. A billing bug briefly under-charged usage of the new models; now fixed, many users will hit their limits noticeably faster.",
+        "pm_note": "A splashy model launch that doesn't move the revenue needle is a reminder to track usage and retention curves, not launch headlines, as the real signal of adoption."
+      },
+      {
+        "headline": "TSMC Pledges Another $100 Billion for Arizona, Pushing US Investment to $265 Billion",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "source": "TechCrunch",
+        "blurb": "At a groundbreaking for its fifth Arizona wafer fab, TSMC committed another $100 billion, lifting its total US investment from $12 billion in 2020 to $265 billion. Apple's, AMD's, Broadcom's and Qualcomm's CEOs attended; Nvidia's Jensen Huang was notably absent.",
+        "pm_note": "Leading-edge chip capacity is being built years ahead of demand it's betting on — any roadmap that depends on cutting-edge silicon should plan for continued tightness, not relief."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Jensen Huang's Government Security Clearance Was Quietly Revoked",
+        "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+        "source": "CBS News",
+        "blurb": "Jensen Huang's top-secret Energy Department clearance was revoked last month over his undisclosed relationship with a suspected Chinese intelligence asset, and still hasn't been reinstated even though Nvidia's board restored him as CEO weeks ago."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Material weakness",
+        "text": "In an SEC filing, a company admitting its own financial-control systems have a gap serious enough that a real accounting error could slip through undetected — one notch more serious than routine risk-factor boilerplate, and the phrase at the center of Nvidia's late filing."
+      },
+      {
+        "term": "Annualized run rate",
+        "text": "Taking a short, recent stretch of revenue — a month, even a single strong shopping day — and multiplying it out to estimate a full year's pace. Useful for fast-moving companies without full-year numbers yet, but easy to overstate, as OpenAI's own CFO cautioned about its ad-revenue figure."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Einstein's Relativity Just Upended a Basic Rule of Chemical Bonding",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
+        "source": "ScienceDaily",
+        "kind": "chemistry",
+        "blurb": "Brown University chemists found that relativistic effects — usually invoked only for the periodic table's heaviest elements — subtly reshape how carbon forms triple bonds with heavier elements like bismuth, blurring the textbook distinction between sigma and pi bonds. Using photoelectron spectroscopy on molecules cooled near absolute zero, the team found bonds 'smeared' between the two categories, confirming a decades-old prediction and suggesting bonding theory needs revision beyond the periodic table's heaviest edge."
+      },
+      {
+        "headline": "Scientists Grow Potatoes in Simulated Moon Soil, a Step Toward Feeding Future Astronauts",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "Oregon State researchers found potatoes grown in simulated lunar regolith mixed with 30% worm-compost matched the growth of plants in Earth soil and completed their full life cycle, with no meaningful rise in natural toxins. The compost likely binds to heavy metals in the lunar dust, suggesting astronauts could bring only a small starter supply and make the rest from food waste on the Moon."
+      },
+      {
+        "headline": "An 'Ordinary' Metal Is Hiding a Magnetism Nobody Expected",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
+        "source": "ScienceDaily",
+        "kind": "physics",
+        "blurb": "Physicists found evidence of 'p-wave magnetism' in europium silicide, a metal with zero net magnetization whose electrons still carry opposite spins depending on which direction they travel. The effect, tied to a magnetic spiral stable between 33 and 62 kelvin, hasn't been put to practical use yet but could open a new route to spintronic devices."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Assisted Dying Is About Freedom, Not Just Mercy",
+        "url": "https://aeon.co/essays/why-medically-assisted-dying-should-be-legalised",
+        "source": "Aeon",
+        "blurb": "Philosopher Michael Cholbi argues the core case for legalizing medically assisted dying isn't compassion but autonomy: people already shape how they die through treatment decisions and DNR orders, and choosing the timing of death can preserve a person's values better than having it imposed on them. He rebuts the main objections and concludes doctors who assist shouldn't face professional sanction."
+      },
+      {
+        "headline": "Why Rival Political Stories Aren't All Equally Credible",
+        "url": "https://philosophynow.org/issues/176/When_Truth_Loses_its_Witnesses",
+        "source": "Philosophy Now",
+        "blurb": "Drawing on Hannah Arendt and Miranda Fricker, Mohsen Askari argues that even when people share an experience, their competing accounts of it aren't all equally valid — truth depends on fragile conditions like credible witnesses and trust. He offers ways to judge rival political narratives without collapsing into either relativism or tribal partisanship."
+      },
+      {
+        "headline": "Can Rawlsian Liberalism Actually Deliver on Feminism's Demands?",
+        "url": "https://philosophynow.org/issues/176/Does_Feminism_Need_More_Than_Liberalism",
+        "source": "Philosophy Now",
+        "blurb": "Vanessa Yeung weighs feminist critiques of John Rawls, from Susan Moller Okin's objection that his theory ignores inequality inside the family to Catharine MacKinnon's claim that liberalism can't structurally address it. She finds Martha Nussbaum's reformed liberalism the most workable fix, while questioning whether it's still recognizably Rawlsian."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Testimonial injustice",
+        "text": "A concept from philosopher Miranda Fricker describing when someone's account of their own experience is given less credibility than it deserves — not because the account is weak, but because of who is speaking."
+      },
+      {
+        "term": "Autonomy (in medical ethics)",
+        "text": "The principle that a person has the right to control decisions about their own body and life, including, Michael Cholbi argues, the timing and manner of their death — the basis for his case for legalizing assisted dying."
+      }
+    ]
+  }
+}
