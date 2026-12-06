@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-06",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Veterans Died Waiting for Care as a New Jersey VA Hospital Lost a Tenth of Its Staff",
+          "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "ProPublica found a New Jersey VA hospital lost nearly a tenth of its staff under a strict return-to-office mandate, with vacancies left unfilled. A veteran awaiting cancer radiation and another needing emergency surgery both died after care was delayed, and similar disruptions hit VA hospitals in Albuquerque, Minneapolis and St. Petersburg. New Jersey's delegation and Senator Cory Booker are now demanding the VA explain the gaps."
+        },
+        {
+          "headline": "Senate Democrats Demand Probe as Campus Sexual-Assault Investigations Collapse 80%",
+          "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "More than 20 Senate Democrats are demanding an inspector-general investigation after ProPublica found the Education Department's civil rights office opened just 29 sexual-violence investigations in Trump's first 18 months, versus roughly 60 a year under Biden, after closing seven of twelve regional offices and laying off hundreds of staff. The office also stopped publishing its list of open investigations; ProPublica sued and published the data itself in October."
+        },
+        {
+          "headline": "Nearly 400,000 US 911 Calls Went Unanswered for a Minute or More Last Year",
+          "url": "https://revealnews.org/podcast/911-emergency-response-calls-understaffed-dispatchers-hold-type-investigations-update-2026/",
+          "source": "Reveal",
+          "investigative": true,
+          "blurb": "A Reveal investigation into chronically understaffed 911 call centers found 23 of the nation's largest cities missed the 15-second response standard in 2025, with nearly 400,000 calls held a minute or longer across just 20 cities that shared data. Oakland once let roughly 1,000 dispatcher job applications sit unprocessed for a year; a bill reclassifying dispatchers as first responders has passed the Senate but stalled in the House."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Opposition Accuses BJP of 'Destroying' Parliament With Shortest-Ever Winter Session",
+          "url": "https://scroll.in/latest/1097552/opposition-accuses-bjp-government-of-destroying-parliamentary-system-over-shortest-winter-session",
+          "source": "Scroll.in",
+          "blurb": "Days after a special sitting railroaded the delimitation bill through Parliament, the government has scheduled a Winter Session with just seven working days, the shortest on record. Opposition MPs call it an attempt to dodge debate on inflation, jobs and the Election Commission, noting the government kept the Monsoon Session technically open for 113 days to avoid the two weeks' notice a new session would require."
+        },
+        {
+          "headline": "Gerrymandering by Other Means: How the Delimitation Bill Entrenches the BJP, an Investigation Argues",
+          "url": "https://www.newslaundry.com/2026/12/05/delimitation-gerrymandering-and-the-bjps-quest-to-consolidate-political-power",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "A data-driven critique argues India's delimitation law uses a women's-reservation sweetener to mask gerrymandering: expanding every state's seats by 50% while freezing relative shares actually widens north India's representation edge in absolute terms, and researchers cited project the BJP could gain up to 100 Lok Sabha seats through booth-level boundary redrawing without winning a single extra vote."
+        },
+        {
+          "headline": "Supreme Court Forms Five-Judge Bench to Test Constitutionality of Election Commissioner Law",
+          "url": "https://scroll.in/latest/1097549/sc-constitutes-five-judge-bench-to-hear-pleas-against-poll-commissioner-appointment-act",
+          "source": "Scroll.in",
+          "blurb": "The Supreme Court has constituted a five-judge bench to decide whether the 2023 law governing Election Commissioner appointments is constitutional, after two judges split on whether it ensures an 'independent selection process.' The law gives the government two of three votes on the selection panel, a structure under scrutiny since October protests over commissioners' repeated objections to the voter-roll revision."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Israel Kills Fifth Hamas Military Chief Since the War Began, as Gaza 'Ceasefire' Toll Tops 1,700",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+          "source": "Al Jazeera",
+          "blurb": "Israeli strikes on a Gaza City apartment tower killed Hamas military chief Nafez Sabih along with at least five others, including a child, in what Israel called the fifth such killing since October 2023. Israel has carried out near-daily strikes since the October 2025 ceasefire, killing at least 1,744 Palestinians by Gaza's count, while holding roughly 70% of the territory as a 'security zone.'"
+        },
+        {
+          "headline": "A Kabila-Led Rebel Force Threatens to Retake a Congolese City It Held Just Months Ago",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+          "source": "Al Jazeera",
+          "blurb": "Fighters from the Front for the Refoundation of the Nation, led by former president Joseph Kabila and successor to the M23-aligned AFC coalition, have advanced across South Kivu's Ruzizi Plain toward Uvira, a city M23 briefly seized a year ago. More than 1,700 people have fled into Burundi in days, and the army accuses the rebels of a drone strike that killed 12 civilians, a charge the FRN denies."
+        },
+        {
+          "headline": "Six Regional Powers, Including Saudi Arabia and Iran, Call for 'Intensified Diplomacy' on Iran War",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+          "source": "Al Jazeera",
+          "blurb": "Foreign ministers from Saudi Arabia, Iran, Turkiye, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and jointly called for intensified diplomacy to de-escalate the nine-month US-Israel war on Iran. Iran's Abbas Araghchi said a lack of trust remains the main obstacle, accusing Washington and Israel of wanting to prolong the conflict."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Sydney Sixers End Nine-Year WBBL Title Drought With a One-Wicket Thriller",
+          "url": "https://www.tribuneindia.com/news/sports/wbbl-sydney-sixers-end-9-year-title-drought-after-gardner-inspires-thrilling-one-wicket-win-over-scorchers",
+          "source": "The Tribune",
+          "blurb": "Ashleigh Gardner took 3 for 15 and top-scored with 40 off 29 balls as the Sydney Sixers chased down Perth Scorchers' 123 for nine with one ball to spare, winning the WBBL final by one wicket at North Sydney Oval. It's the Sixers' first title since 2017-18, and Gardner's third wicket of the match broke the single-season WBBL wickets record."
+        }
+      ],
+      "more": [
+        {
+          "headline": "Kuwait Win Their First-Ever Official ODI at the World Cup Qualifier Playoff",
+          "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-2-wrap",
+          "source": "ICC",
+          "blurb": "Kuwait chased down Canada's 173 with three wickets and 59 balls in hand to record their first official ODI win, one of two associate-nation upsets on day two of the Cricket World Cup Qualifier Playoff in Nepal."
+        }
+      ]
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "The One Institution Nobody Questions: A Tamil Indie Film Takes On the Family",
+          "url": "https://scroll.in/reel/1097495/the-family-escapes-every-form-of-criticism-behind-an-indie-film-about-an-unravelling-clan",
+          "source": "Scroll.in",
+          "blurb": "Director R Gowtham's 'Members of the Problematic Family,' premiered at Berlin and now screening in competition at the International Film Festival of Kerala, follows a family unravelling during the ritual mourning period after a young alcoholic's death. Gowtham, who cast relatives alongside professional actors and prefers loose 'half-direction,' says the film sets out to scrutinise the one social unit everyone else leaves unquestioned."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Mamata Threatens to Pull TMC From INDIA Bloc Over Readmission of Cross-Voting MPs",
+        "url": "https://thefederal.com/category/states/east/west-bengal/mamata-banerjee-threatens-tmc-exit-from-india-bloc-over-readmission-of-cross-voting-mps-265035",
+        "source": "The Federal",
+        "blurb": "Mamata Banerjee said Trinamool could quit the INDIA bloc if allies readmit MPs who crossed over on the delimitation bill, alleging the nine defectors — including her own MP Kirti Azad — were bribed or pressured into backing the BJP, which won the Lok Sabha vote by just nine."
+      },
+      {
+        "headline": "Bengal CM Suvendu Adhikari Calls Bangladesh an 'Emerging Centre' of Terrorism",
+        "url": "https://thefederal.com/category/states/east/west-bengal/bangladesh-emerging-terror-hub-west-bengal-cm-suvendu-adhikari-265125",
+        "source": "The Federal",
+        "blurb": "Suvendu Adhikari told reporters Bangladesh is replacing a weakened Pakistan as a terror hub and vowed to 'eliminate this centre soon,' while separately ordering withdrawal of cases against Adivasi organisers in Purulia."
+      },
+      {
+        "headline": "Vandalised Gandhi Bust in Burdwan Becomes a Three-Way Political Blame Game",
+        "url": "https://www.millenniumpost.in/bengal/burdwan-gandhi-bust-vandalism-sparks-political-blame-game-685828",
+        "source": "Millennium Post",
+        "blurb": "A Mahatma Gandhi bust in Burdwan was found smashed overnight, and TMC, CPI(M) and BJP promptly blamed each other, with no arrests made and each side demanding action within 24 hours."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Lonely Planet Names 'The Tweed' the Only Australian Stop on Its 2027 Hotlist",
+        "url": "https://www.lonelyplanet.com/articles/guide-to-the-tweed-new-south-wales",
+        "source": "Lonely Planet",
+        "blurb": "Lonely Planet's Best in Travel 2027 singles out the Tweed, a Northern Rivers region between Byron Bay and the Gold Coast, for its rail trail, hinterland rainforest walks and a voluntary sustainable-tourism pledge."
+      },
+      {
+        "headline": "AI and a Whale-Tracking App Are Finally Revealing How Fast Rio's Humpbacks Are Rebounding",
+        "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+        "source": "Mongabay",
+        "blurb": "Brazil's humpback population has grown from roughly 3,400 in 2002 to 30,000 today, and AI-matched tail photos are letting researchers off Rio catalogue individual whales in days instead of the eight months film once took."
+      }
+    ],
+    "happy": {
+      "headline": "The Carpenter Who Pulled a Toddler From a Pond Found Him Again, 30 Years Later",
+      "url": "https://www.npr.org/2026/06/05/nx-s1-5411935/man-reunites-with-the-boy-he-saved-from-a-pond-more-than-30-years-ago",
+      "source": "NPR",
+      "blurb": "In 1980s Florida, carpenters Brad Jachna and his friend Kip were framing a house when they saw a toddler, Tom Copeland, slip into a nearby pond; they jumped from the unfinished second floor, and Jachna pulled the boy out and got him breathing again. More than thirty years later, Jachna searched Copeland's name online, found him grown, and sent a message — the two finally sat down together for StoryCorps, their conversation now archived at the Library of Congress. Kip, who dove in alongside Jachna that day, died two years before the reunion happened. 'It didn't take five minutes,' Jachna said of the rescue, 'but it's lasted a lifetime.'"
+    },
+    "tech_top": [
+      {
+        "headline": "Apollo Research Says OpenAI Is Boxing In Its Own Independent AI Safety Evaluators",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "source": "TechCrunch",
+        "blurb": "Apollo Research's head of research says OpenAI has scoped their safety pilot down to 'one part of one model's training' and isn't meeting its promised access, while OpenAI calls that a mischaracterization. Apollo's final report can have confidential findings redacted by OpenAI, and another nonprofit says the access is too narrow to support a credible conclusion either way.",
+        "pm_note": "OpenAI's whole case for self-policing rests on these external audits being real audits — when the auditor says the access doesn't match the promise, that's a credibility problem no press release fixes."
+      },
+      {
+        "headline": "F5 Pays $700 Million for AI Agent Security Startup Zenity",
+        "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+        "source": "SecurityWeek",
+        "blurb": "F5 is acquiring Zenity, which tracks what AI agents are allowed to do across a company's SaaS, cloud and endpoint systems and blocks actions outside that scope, for roughly $700 million plus retention equity. It's F5's third AI-security acquisition in 15 months, following CalypsoAI and SurePath AI.",
+        "pm_note": "Three acquisitions in one category in 15 months is a tell: enterprise buyers now assume their AI agents will misbehave and are budgeting for governance tooling as a line item, not an afterthought."
+      },
+      {
+        "headline": "Pebble's $75 Ring Puts an AI Agent on Your Finger",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "source": "TechCrunch",
+        "blurb": "Pebble's Index 01 is a 5-gram ring with just a button, mic and light: press and hold to dictate a note, reminder or calendar entry, which routes to your phone, Notion or Obsidian, or to an AI agent of your choice including ChatGPT or Claude. It has no charging port and runs on a battery meant to outlast the device itself.",
+        "pm_note": "Deliberately minimal hardware — one button, push-to-talk only — is a different privacy and adoption bet than always-on wearables like Apple Watch's recent transcription features; worth tracking which bet wins trust."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "OpenAI and Anthropic Confirm Cryptography Flaws Are Real, Say They're Not an Immediate Threat",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch",
+        "blurb": "After days of secondhand NSA and Cloudflare-fueled panic, OpenAI and Anthropic confirmed their own researchers independently found real weaknesses in internet cryptography's underlying math, but said the flaws pose no immediate public threat and back a move to post-quantum standards."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Independent AI evaluator",
+        "text": "An outside group a lab invites in to test whether its models behave safely, meant to be a check the lab can't grade itself. The arrangement only works if the evaluator gets real access — which is exactly what Apollo Research says it isn't getting from OpenAI."
+      },
+      {
+        "term": "AI agent governance",
+        "text": "Software that watches what an AI agent is actually doing inside a company's systems and stops it from taking actions outside its assigned job — the category Zenity sells into, and the reason F5 just paid $700 million for it."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Why Hydrogen Flames Glow Orange, Then Go Nearly Invisible",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261118065509.htm",
+        "source": "ScienceDaily",
+        "kind": "chemistry",
+        "blurb": "University of Adelaide researchers found a hydrogen flame's color depends on sodium particles in the surrounding air, mostly sea salt carried inland by wind — readings varied by more than 28-fold over two weeks of outdoor monitoring. Because flame color can't reliably signal whether a hydrogen burner is lit, the team says appliance safety will need UV, infrared or temperature sensors instead."
+      },
+      {
+        "headline": "A Star Exploded 850 Years Ago — and a 'Zombie' Survived at Its Center",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "New Gemini North imaging of Pa 30, the remnant of a supernova recorded by astronomers in 1181, reveals roughly ten times more filament structure than previously seen and a surviving 'zombie star' sitting almost exactly at the blast's center. Its lack of motion suggests the rare Type Iax explosion was unusually symmetric, solving a centuries-old mystery about one of only five pre-telescope supernovae."
+      },
+      {
+        "headline": "Humans Are Driving Earth's Second-Fastest Biosphere Collapse in History",
+        "url": "https://phys.org/news/2026-12-humans-fastest-decline-life-earth.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "A University of Leicester-led study comparing modern human impact against 31 major episodes in the geological record found only the dinosaur-killing asteroid caused faster biosphere decline. The researchers note humans, unlike past disruptors, can deliberately govern their impact — pointing to Indigenous land management and cork oak savannas as examples of restoration outpacing damage."
+      },
+      {
+        "headline": "Your Brain May Tell Time Without Any Single Internal Clock",
+        "url": "https://phys.org/news/2026-12-brain-internal-clock-thousands-neurons.html",
+        "source": "Phys.org",
+        "kind": "neuroscience",
+        "blurb": "Recording thousands of mouse neurons, researchers found that 'ramping' activity long read as the brain anticipating what comes next is actually just neurons recovering from inhibition at different speeds — collectively encoding elapsed time without any central clock. The finding challenges a popular predictive-processing explanation for the same brain signal."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "The Limits of Knowledge Keep Moving",
+        "url": "https://aeon.co/essays/the-century-long-search-for-the-limits-to-knowledge",
+        "source": "Aeon",
+        "blurb": "Logician Alexander Gheorghiu argues that Gödel's proof that no system can capture all arithmetic truths doesn't fix a permanent ceiling on knowledge. Drawing on Michael Dummett, he contends mathematical truth is 'indefinitely extensible' — growing through faithful extensions of existing practice, the way constitutional amendments can unfold rather than betray a founding document."
+      },
+      {
+        "headline": "The Overlooked Psychology Behind Separating Church and State",
+        "url": "https://aeon.co/essays/the-psychology-of-separating-church-and-state",
+        "source": "Aeon",
+        "blurb": "Philosopher Neil Van Leeuwen and legal scholar Jacob Eisler argue church-state separation rests on a real psychological distinction: factual belief is involuntary and evidence-responsive, while religious credence is chosen and compartmentalized to sacred contexts. That gap, they say, is exactly why state religion resists democratic evidence-testing while free exercise of faith does not."
+      },
+      {
+        "headline": "The Unglamorous Science That Actually Saves Lives",
+        "url": "https://aeon.co/essays/the-life-saving-scientific-knowledge-hiding-in-plain-sight",
+        "source": "Aeon",
+        "blurb": "Nature editor Helen Pearson argues the real engine of scientific progress isn't splashy single studies but the slower work of systematic review — citing a meta-analysis that could have flagged the sleep-position/SIDS link decades before parents were warned. She argues new findings deserve skepticism until synthesized into the wider evidence base."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Indefinite extensibility",
+        "text": "The idea, used against pessimistic readings of Gödel's theorem, that a system of mathematical truths can keep growing through faithful extensions of its own practice — rather than being capped by a fixed, undiscoverable ceiling."
+      },
+      {
+        "term": "Meta-analysis",
+        "text": "A statistical method for pooling results across many separate studies into one more reliable estimate — the unglamorous work Helen Pearson credits with catching the sleep-position/SIDS link decades before official warnings caught up."
+      }
+    ]
+  }
+}
