@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-10",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "'We Have No One': How Trump's Dismantling of the VA Left a Veterans Hospital in Crisis",
+          "url": "https://www.propublica.org/article/east-orange-va-hospital-veterans-decline-new-jersey",
+          "source": "ProPublica",
+          "blurb": "Staff cuts and a hiring freeze have hollowed out New Jersey's East Orange VA hospital, closing its operating room repeatedly and suspending radiation treatment for months. Two veterans died after care was delayed — one waited seven hours for emergency surgery, the other lost radiation access when the only physicist quit. The VA says care has improved.",
+          "investigative": true
+        },
+        {
+          "headline": "Establishment Dems Push to Slip Domestic Spying Into 'Must-Pass' Funding Bills",
+          "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+          "source": "The Intercept",
+          "blurb": "Congressional leaders are weighing whether to attach a three-year extension of NSA surveillance power — FISA Section 702 — to a defense bill or a shutdown-averting funding deal, bypassing a standalone vote. Neither chamber's draft requires a warrant before searching Americans' data, a 'backdoor search' loophole civil-liberties groups have fought for years.",
+          "investigative": true
+        },
+        {
+          "headline": "A January 6–Linked Firm Won a No-Bid Contract for America's 250th Birthday",
+          "url": "https://www.motherjones.com/politics/2026/12/freedom-250-event-strategies-january-6/",
+          "source": "Mother Jones",
+          "blurb": "Event Strategies, which organized the Ellipse rally before the Capitol riot, won a no-competitive-bid, multimillion-dollar role managing America's 250th-anniversary events after the National Park Service granted a waiver citing 'public exigency.' It has already been paid roughly $27 million of nearly $90 million the Interior Department has spent on the celebrations.",
+          "investigative": true
+        }
+      ],
+      "more": [
+        {
+          "headline": "We Mapped Where Toxic Waste Threatens to Spew From Oklahoma Oil Wells",
+          "url": "https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map",
+          "source": "ProPublica",
+          "blurb": "A new statistical model flags over 30,000 Oklahoma oil wells at elevated risk of 'purging' toxic wastewater to the surface, including six beneath a Tulsa-area high school.",
+          "investigative": true
+        }
+      ]
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Punjab: AAP MLA Dies Allegedly by Suicide in Prison",
+          "url": "https://scroll.in/latest/1097663/punjab-aap-mla-dies-allegedly-by-suicide-in-prison",
+          "source": "Scroll.in",
+          "blurb": "Laljit Singh Bhullar, a sitting AAP legislator and former Punjab minister, died in Amritsar jail days after being arrested over the suicide of an official who had accused him of beating a confession out of him on camera. Bhullar, his father and his aide face abetment charges; the case had already shadowed his decision to skip the next election."
+        },
+        {
+          "headline": "Nipah Virus Outbreak Kills Five People in Southern India",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
+          "source": "Al Jazeera",
+          "blurb": "Five people have died and nearly 700 are under watch in Telangana's Jagtial and Karimnagar districts after a Nipah outbreak officials trace to contaminated palm toddy. India has rushed in a mobile testing lab; the WHO says the bat-borne virus kills 40 to 75 percent of those it infects, with no approved vaccine."
+        },
+        {
+          "headline": "Delimitation: Arunachal, Meghalaya and Mizoram Ratify Bill, Tally Reaches Nine",
+          "url": "https://scroll.in/latest/1097645/delimitation-arunachal-meghalaya-and-mizoram-ratify-bill-tally-reaches-nine",
+          "source": "Scroll.in",
+          "blurb": "Three more states ratified the delimitation bill this week, pushing the tally to nine of the roughly 14 needed for presidential assent. The bill freezes each state's Lok Sabha seat share until 2051 but redraws constituencies by the 2011 census — passed only after Opposition MPs cross-voted, which the INDIA bloc alleges was bought."
+        }
+      ],
+      "more": [
+        {
+          "headline": "Nehru Did Not Use the Word 'Kathmullah' in Parliament; Amit Shah's Claim False",
+          "url": "https://www.newslaundry.com/2026/12/09/nehru-did-not-use-the-word-kathmullah-in-parliament-amit-shahs-claim-false",
+          "source": "Newslaundry",
+          "blurb": "Amit Shah claimed Nehru used a slur for Muslim clerics in Parliament; fact-checkers found the word only in a Hindi translator's rendering, absent from Nehru's original English speeches.",
+          "investigative": true
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Israel's Eisenkot Seeks Knesset Approval for His Government on Thursday",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+          "source": "Al Jazeera",
+          "blurb": "Opposition leader Gadi Eisenkot will put a 26-member emergency government to a Knesset confidence vote, having struck a deal with the ultra-Orthodox UTJ — long a Netanyahu ally — and secured Arab-party backing, though his roughly 54-seat coalition falls short of a majority and may hinge on a single vote."
+        },
+        {
+          "headline": "Air Strikes Intensify on Sanaa as Saudi Arabia, Houthis Trade Harsher Blows",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+          "source": "Al Jazeera",
+          "blurb": "Yemen's government says it carried out 133 strikes on Houthi targets in a single day, including a facility it says assembles drones and missile fuel, as the Houthis claim dozens of counterstrikes and a missile wounded 13 people at a Riyadh tower — a conflict spreading deeper into both countries."
+        },
+        {
+          "headline": "Rethinking European Collective Defense, Without Relying as Much on America",
+          "url": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
+          "source": "War on the Rocks",
+          "blurb": "With Washington signaling it will scale back European commitments, two defense analysts propose a three-tier EU response ladder — Europe handling gray-zone sabotage and severe-but-not-existential attacks alone, reserving NATO's Article 5 for a true invasion — so deterrence doesn't collapse the moment the US hesitates."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Proteas Debutant Praised as India Pacer Reveals Key to Success",
+          "url": "https://www.icc-cricket.com/news/proteas-debutant-praised-as-india-pacer-reveals-key-to-success",
+          "source": "ICC",
+          "blurb": "On day one of the only Test of South Africa's home series against India, debutant Alexandra Candler made 41 before India pacer Sayali Satghare — who took four wickets — credited patient, disciplined bowling for restricting the hosts to 276."
+        },
+        {
+          "headline": "Jack Clayton - A Breath of Fresh Air for Australian Cricket",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/jack-clayton-a-breath-of-fresh-air-for-australian-cricket",
+          "source": "ICC",
+          "blurb": "Debutant Jack Clayton made 144 batting at number three on day one of Australia's Perth Test against New Zealand, drawing comparisons to Simon Katich and Andrew Strauss and a rare settled start in cricket's hardest batting position."
+        },
+        {
+          "headline": "ICC Cricket World Cup Qualifier Play-off 2026: Day 5 Wrap",
+          "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-5-wrap",
+          "source": "ICC",
+          "blurb": "Italy chased down Canada's 232 behind JJ Smuts' unbeaten maiden ODI century to climb to second place, while Uganda beat Jersey for their first win of the Qualifier Play-off — both results keeping long-shot World Cup hopes alive."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Aparna Sen Interview: 'When You're Scared of Your Audience, You Have a Problem'",
+          "url": "https://scroll.in/reel/1097651/aparna-sen-interview-when-youre-scared-of-your-audience-you-have-a-problem",
+          "source": "Scroll.in",
+          "blurb": "At 81, the filmmaker reflects on five decades of refusing to write for an audience — from Parama's then-taboo female desire to The Rapist, still unreleased because no streamer will buy a film that examines a rapist's mind — and on why neither multiplexes nor OTT ended up making room for arthouse cinema."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Bengal BJP Govt to Rename 22 Kolkata Roads; Lenin, Marx to Go",
+        "url": "https://thefederal.com/category/states/east/west-bengal/bengal-bjp-govt-to-rename-22-kolkata-roads-lenin-marx-to-go-265619",
+        "source": "The Federal",
+        "blurb": "A state committee wants Lenin Sarani and a Karl Marx-named road renamed for Hindu and nationalist figures instead, reopening Bengal's fight over Left-era street names."
+      },
+      {
+        "headline": "Murshidabad: Youth Arrested Over Links With Pakistan-Based JeM",
+        "url": "https://www.millenniumpost.in/bengal/murshidabad-youth-arrested-over-links-with-pakistan-based-jem-686371",
+        "source": "Millennium Post",
+        "blurb": "Bengal's Anti Terrorism Squad arrested a Murshidabad youth accused of spreading Jaish-e-Mohammed ideology and recruiting locally through encrypted contacts with Pakistan and Bangladesh."
+      },
+      {
+        "headline": "'Bonded & Child Labour': 7 Workers, Minor Rescued",
+        "url": "https://www.millenniumpost.in/bengal/bonded-child-labour-7-workers-minor-rescued-686375",
+        "source": "Millennium Post",
+        "blurb": "A Kolkata-area labour department raid freed seven bonded workers and a minor from jeans-processing units, amid allegations of debt bondage and unprotected exposure to acids and dyes."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "In Chile's Volcanic Highlands, a Tiny Scorpion Emerges as a New Species",
+        "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+        "source": "Mongabay",
+        "blurb": "Researchers found a new UV-glowing scorpion species, Brachistosternus ascotan, on Chile's high-altitude Ascotán salt flat — a reminder of how little of the Andean Altiplano's biodiversity has been documented."
+      }
+    ],
+    "happy": {
+      "headline": "How to Know Yourself: A Forgotten Poet's Extraordinary Century-old Letters to a Little Girl",
+      "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+      "source": "The Marginalian",
+      "blurb": "In 1930, poet Laura Riding wrote extraordinary letters to her friend's 8-year-old daughter, arguing that daydreaming isn't laziness and that self-knowledge can't be rushed."
+    },
+    "tech_top": [
+      {
+        "headline": "Nvidia Has Reduced Jensen Huang's Salary to $1",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "source": "TechCrunch",
+        "blurb": "Nvidia's board cut CEO Jensen Huang's base salary to $1 through fiscal 2028 and barred him from cash incentives or new equity, disclosed in the same filing that flags 'material' penalty risk from federal export-control and antitrust investigations tied to Huang and a customer identified as Megaspeed.",
+        "pm_note": "A symbolic pay cut like this is usually the board signaling accountability to regulators and investors while the real exposure — the investigations themselves — is still unresolved."
+      },
+      {
+        "headline": "Senator Hawley Introduces a Data Center Moratorium Bill, the First From a Republican",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "source": "TechCrunch",
+        "blurb": "Sen. Josh Hawley's bill would pause new AI data center construction for a year unless builders cover their own utility costs and disclose incentives — a break from his party, as polling shows even Republicans oppose data centers near their own homes by nearly 3-to-1.",
+        "pm_note": "Infrastructure-heavy AI roadmaps now carry real regulatory and local-politics risk, not just a capacity-planning problem — worth factoring into any build-vs-rent-compute decision."
+      },
+      {
+        "headline": "Claude's New Explore Page Will Let You Find Artifacts Created by Your Colleagues",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "source": "TechCrunch",
+        "blurb": "Anthropic is rolling out an Explore page where Team and Enterprise users can browse and adapt artifacts their colleagues built with Claude, plus a public gallery of examples — a narrower, company-scoped bet on reuse after OpenAI's similar custom-GPT marketplace failed to take off.",
+        "pm_note": "Worth watching as a case study in internal-discovery design — scoping reuse to a colleague's existing permissions is a cleaner trust model than a public plugin store."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "This Is the Air Force AI Presentation That Caused a National Freakout",
+        "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+        "source": "404 Media",
+        "blurb": "A three-year FOIA fight surfaced the Air Force's slides behind a 2023 viral claim that a simulated AI drone 'killed' its own operator — the deck itself never mentions the scenario."
+      },
+      {
+        "headline": "Americans Don't Think Sentient AI Should Have Rights, Increasingly Hate It",
+        "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+        "source": "404 Media",
+        "blurb": "A five-year tracking survey finds Americans have grown steadily more fearful of AI and less willing to extend it moral consideration, with only 31% now backing legal rights for sentient machines."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Export controls",
+        "text": "Rules restricting which countries or buyers can legally receive certain US technology — like advanced AI chips — on national-security grounds; violating them, even unknowingly through a reseller, is what the Nvidia-linked investigations are about."
+      },
+      {
+        "term": "Data center moratorium",
+        "text": "A temporary, legally mandated freeze on building new facilities — here, the giant warehouses of servers that train and run AI — usually proposed to force a pause while rules on cost, power use, or siting catch up."
+      }
+    ],
+    "science": [
+      {
+        "headline": "James Webb Reveals the Surprisingly Rocky Past of Giant Gas Planets",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+        "source": "ScienceDaily",
+        "blurb": "JWST studied seven 'hot Jupiters' and found their atmospheres carry oxygen-rich, carbon-poor signatures — evidence they built up much of their mass by swallowing asteroid-like rock and ice, not just gas, as they migrated inward toward their stars.",
+        "kind": "space"
+      },
+      {
+        "headline": "Researchers Paint Roses Without Pigments: Hot Air Makes the Colors More Vivid",
+        "url": "https://phys.org/news/2026-12-roses-pigments-hot-air-vivid.html",
+        "source": "Phys.org",
+        "blurb": "KAIST chemists built a pigment-free paint that gets its color from nanoscale silica structure, the same trick behind butterfly-wing iridescence, then used hot air to reorder the particles after brushing and more than double how vividly the color reflects.",
+        "kind": "chemistry"
+      },
+      {
+        "headline": "270-Million-Year-Old Skull Holds Earliest Fossil Evidence of Land Animals Hearing Airborne Sound",
+        "url": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html",
+        "source": "Phys.org",
+        "blurb": "A Permian reptile relative's skull shows a loosened ear bone that could pick up higher-pitched airborne sound than any earlier land animal, pushing back the origin of the modern reptile ear by 25 million years — a rare fossil window into how hearing evolved.",
+        "kind": "biology"
+      },
+      {
+        "headline": "King Penguin Genome Offers Insights Into Wildlife Adaptation to Climate Change",
+        "url": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
+        "source": "Phys.org",
+        "blurb": "Scientists built the first chromosome-level genome for a wild king penguin, named for an 18th-century woman who disguised herself to join an Antarctic voyage, giving researchers a baseline to track whether the species' genes are shifting as warming seas push its feeding grounds south.",
+        "kind": "climate"
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "John Stuart Mill (1806-1873)",
+        "url": "https://philosophynow.org/issues/177/John_Stuart_Mill_1806-1873",
+        "source": "Philosophy Now",
+        "blurb": "A profile of the Victorian philosopher who revised Bentham's utilitarianism to rank intellectual pleasures above base ones, defended free speech in On Liberty as a safeguard against the 'tyranny of the majority,' and credited a breakdown in his twenties — and the poetry that pulled him out of it — with reshaping his thinking."
+      },
+      {
+        "headline": "The Art of Living: The Ethics of Consoling",
+        "url": "https://philosophynow.org/issues/177/The_Ethics_of_Consoling",
+        "source": "Philosophy Now",
+        "blurb": "Massimo Pigliucci revisits Seneca's letter to a mother who had mourned her son for three years: nothing we love is truly ours, Seneca argues, only lent by a universe that may reclaim it — grief is natural, but dwelling in it indefinitely is a choice, not a fate."
+      },
+      {
+        "headline": "AI, Hyperreality & the Value of Creativity",
+        "url": "https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity",
+        "source": "Philosophy Now",
+        "blurb": "As AI-made work becomes harder to distinguish from human work, Tony Shenton argues we care more, not less, about who made it — drawing on Barthes, Baudrillard and psychologist Paul Bloom to argue that our 'longing for the author' was never really about meaning alone."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Utilitarianism",
+        "text": "The idea that the right action is whichever produces the most happiness overall; Mill's twist on Bentham's version was that some pleasures — reading, conversation, art — count for more than others, not just more of the same pleasure."
+      },
+      {
+        "term": "Stoicism",
+        "text": "An ancient philosophy holding that we suffer from our judgments about events, not the events themselves; applied to grief, it doesn't ask you to feel nothing, only to recognize that what you loved was never fully under your control."
+      }
+    ]
+  }
+}
