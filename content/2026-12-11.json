@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-11",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "CBP Was Asked to Build an App for Hunting Down US Citizens",
+          "url": "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
+          "source": "The Intercept",
+          "investigative": true,
+          "blurb": "A FOIA-obtained timeline shows Customs and Border Protection was asked in September 2025 to build software to 'systematically identify and locate' US citizens with outstanding felony warrants, under an executive order nominally about DC beautification. CBP's authority already reaches 100 miles inland, covering two-thirds of the population; Sen. Ron Wyden calls the plan an escalation that 'raises serious questions.'"
+        },
+        {
+          "headline": "13 Stillbirths: Standard Medical Care Could've Saved These Babies. Their Parents Prayed Instead.",
+          "url": "https://www.propublica.org/article/stillbirths-idaho-faith-healing-sect",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "ProPublica reviewed stillbirths among Idaho's Followers of Christ, a faith-healing sect that avoids medical care in childbirth, and found experts judged 13 of them preventable with standard care between 2015 and 2025. In counties where the sect is concentrated, its members account for 8% of recorded stillbirths despite being under 1% of the population; Idaho's midwifery law exempts faith healers from licensing entirely."
+        },
+        {
+          "headline": "She Was Cleared to Stay in the US. ICE Deported Her to Ghana Anyway, Then Sierra Leone.",
+          "url": "https://www.motherjones.com/politics/2026/12/ice-dhs-third-country-deportations-scotus-detention-sierra-leone-ghana-kuyateh/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "An immigration judge barred Rabbiatu Kuyateh's removal to Sierra Leone, finding she'd likely face persecution there over her father's politics — so ICE flew her to Ghana instead, where officers dragged her onto a flight back to Sierra Leone anyway. The administration has sent more than 29,000 people to third countries since January 2025; the Supreme Court is now weighing whether the practice is legal."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "On Human Rights Day, Kashmir Offers a Grim Lesson in Press Freedom",
+          "url": "https://www.newslaundry.com/2026/12/10/on-human-rights-day-kashmir-offers-a-grim-lesson-in-press-freedom",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "Kalpana Sharma traces how Kashmir Times, founded in 1954, was slowly dismantled after 2019 — its Srinagar office sealed, its Jammu office raided, and its YouTube channel finally blocked for Indian viewers this month over a podcast the government called a security risk. The Internet Freedom Foundation logged 105 such takedowns in November alone; Sharma calls Kashmir's media treatment 'a template' for the rest of India."
+        },
+        {
+          "headline": "FIR Against AISA's Neha Bora, Others Over Delimitation Bill, SIR Protest in Delhi",
+          "url": "https://scroll.in/latest/1097686/fir-against-aisas-neha-bora-others-over-delimitation-bill-sir-protest-in-delhi",
+          "source": "Scroll.in",
+          "blurb": "Delhi Police detained about 50 protesters, including student leader Neha Bora and activists Anjali Bhardwaj and Shabnam Hashmi, at a march against the newly passed delimitation bill and the voter-roll revision, then filed an FIR against all of them for demonstrating without permission. At least 10 were told to appear for questioning or face arrest."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Israel's Knesset Confirms Gadi Eisenkot as PM, Ending Netanyahu's Record 19-Year Run",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "source": "Al Jazeera",
+          "blurb": "The Knesset voted 58-50 to install former military chief Gadi Eisenkot as prime minister, ending the most far-right government in Israel's history and Netanyahu's record tenure. Eisenkot, who takes office as Netanyahu faces three corruption trials, named Avigdor Lieberman defence minister and Yair Lapid foreign minister, and pledged a commission on the October 7, 2023 attacks."
+        },
+        {
+          "headline": "Saudi-Led Coalition Pounds Yemen's Houthi-Held Cities After Riyadh Tower Strike",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+          "source": "Al Jazeera",
+          "blurb": "A day after a Houthi missile struck Riyadh's Kingdom Tower, Yemeni government forces launched 'Operation Dawn of Yemen' with Saudi-led air support, claiming over 1,100 strikes and 249 Houthi fighters 'neutralised.' Houthi officials said strikes on Sanaa alone killed or wounded 59 people. Both sides' casualty figures are unverified, in a war that had quieted for years before reigniting this month."
+        },
+        {
+          "headline": "South Korea's Parliament Impeaches Supreme Court Chief Justice, a First",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+          "source": "Al Jazeera",
+          "blurb": "Lawmakers voted 169-4 to impeach Chief Justice Jo Hee-de over his handling of cases tied to ex-President Yoon Suk-yeol's 2024 martial-law declaration — the first impeachment of a sitting chief justice in South Korea's history. Jo is suspended pending a Constitutional Court ruling within 180 days; 46 chief judges and a UN rapporteur have warned the move threatens judicial independence."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Clayton's 144 and a Record Starc Over Put Australia in Control in Perth",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/conway-nicholls-mount-new-zealand-resistance-in-perth",
+          "source": "ICC",
+          "blurb": "Jack Clayton's 144 carried Australia to 379 in the first Test against New Zealand, and Mitchell Starc struck in the first over to equal James Anderson's Test record for opening-over wickets. New Zealand fought back through Devon Conway and Henry Nicholls, unbeaten on 74, but still trail by 231 with the Perth Test two days old."
+        },
+        {
+          "headline": "Harmanpreet's Maiden Test Century Puts India in Command Against South Africa",
+          "url": "https://www.icc-cricket.com/news/india-significantly-ahead-after-batting-brilliance-in-gqeberha",
+          "source": "ICC",
+          "blurb": "Harmanpreet Kaur made an unbeaten 122 — her first Test century — and shared a 160-run stand with Richa Ghosh, India's best-ever sixth-wicket partnership in Women's Tests, to put India 112 runs ahead of South Africa's 276 with four wickets in hand. New captain Smriti Mandhana fell just short of a century in her first Test in charge, for 95."
+        },
+        {
+          "headline": "How Cricket Gave Uganda's 'Cricket Grannies' a Second Innings",
+          "url": "https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings",
+          "source": "ICC",
+          "blurb": "A Jinja coach started a cricket programme for older women after yoga and walking failed to hold their interest; it has grown from 10 participants to more than 100 a year. One 69-year-old member says the game eased joint pain she'd treated with painkillers for years: 'the moment we are here, we find that we are healed.'"
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "'Dalimb' Review: An Unconvincing Thriller About a Missing Child and a Fugitive Madman",
+          "url": "https://scroll.in/reel/1097402/dalimb-review-an-unconvincing-thriller-about-a-missing-child-and-a-fugitive-madman",
+          "source": "Scroll.in",
+          "blurb": "Jitendra Kumar and Priya Bapat anchor this Hindi thriller about a widower's son who vanishes after a dangerous asylum escapee turns up in their Mumbai complex. Scroll's review says the leads lend credibility the script lacks: tension holds for roughly half the runtime before the finale curdles into a predictable string of twists missing the psychology to explain them."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Bengal Assembly Unanimously Backs Renaming State 'Paschimbanga' in All Languages",
+        "url": "https://thefederal.com/category/states/east/west-bengal/bengal-assembly-backs-renaming-state-paschimbanga-all-languages-265718",
+        "source": "The Federal",
+        "blurb": "West Bengal's assembly passed a resolution to rename the state 'Paschimbanga' in every language; it now goes to the Centre, where four earlier renaming bids have stalled since 2011."
+      },
+      {
+        "headline": "Bengal Engineering Student Arrested Over Alleged Links With Jaish-e-Mohammed",
+        "url": "https://thefederal.com/category/states/east/west-bengal/bengal-engineering-student-arrested-over-alleged-links-with-jaish-e-mohammed-265799",
+        "source": "The Federal",
+        "blurb": "Police arrested a 23-year-old Murshidabad engineering student, alleging he ran online groups spreading Jaish-e-Mohammed propaganda and was in encrypted contact with handlers in Pakistan and Bangladesh; his family denies it."
+      },
+      {
+        "headline": "Historian Faisal Devji Cancels Kolkata Lectures Amid Backlash From Hindutva Groups",
+        "url": "https://thefederal.com/category/states/east/west-bengal/historian-faisal-devji-cancels-kolkata-lectures-amid-backlash-hindutva-groups-265697",
+        "source": "The Federal",
+        "blurb": "Oxford historian Faisal Devji cancelled two Kolkata lectures on poet Muhammad Iqbal after hate campaigns from Hindutva groups; a rights group called the cancellation 'deeply shameful' for academic freedom."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Costa Rica's Tapirs Are Reclaiming a Wildlife Corridor Where They Once Vanished",
+        "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+        "source": "Mongabay",
+        "blurb": "Baird's tapirs are breeding again in a corridor linking two Costa Rican national parks where they were extinct as of 1999; 90% of surveyed farmers and ranchers welcome them crossing their land."
+      }
+    ],
+    "happy": {
+      "headline": "How Himalayan Homes Stay Toasty Without Heaters",
+      "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+      "source": "Reasons to be Cheerful",
+      "blurb": "In Ladakh, where winters drop below 10°F, architects are reviving a passive solar design — glazed south walls, insulated roofs, bottle-filled walls — that keeps homes near 68°F with no heater at all."
+    },
+    "tech_top": [
+      {
+        "headline": "AI Fintech Rogo Hits $3.75B Valuation 8 Months After Its Last Mega-Raise",
+        "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+        "source": "TechCrunch",
+        "blurb": "Rogo, which sells AI financial-analysis tools to investment banks, raised a $400M Series E at a $3.75B valuation — up from $2B just eight months ago. It says annual recurring revenue topped $100M, grown nearly sixfold since January, with customers at 29 of the world's 30 biggest banks.",
+        "pm_note": "A reminder that 'AI wrapper' skepticism doesn't apply once a vertical product embeds deep enough in a workflow — contracted revenue, not hype, is funding this valuation."
+      },
+      {
+        "headline": "Cognition Reaches $78B Valuation Just 3 Months After Hitting $48B",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "source": "TechCrunch",
+        "blurb": "The maker of AI coding agent Devin has raised more than $6B in six months, with its valuation roughly tripling — from $26B in May to $48B in September to $78B now. The company says its annualized revenue run rate grew from nearly $900M to over $1.4B over that same stretch.",
+        "pm_note": "Revenue is scaling fast here too, but the pace of these raises is itself a signal: in a market this hot, a 'wait and see' build plan on coding agents gets expensive quickly."
+      }
+    ],
+    "tech_more": [],
+    "tech_101": [
+      {
+        "term": "Vertical AI",
+        "text": "AI products built for one specific industry's workflow — like Rogo's tools for investment banks — rather than a general-purpose chatbot; deep fit to a narrow job is what's funding valuations like this one."
+      },
+      {
+        "term": "Annualized revenue run rate",
+        "text": "A company's most recent month (or quarter) of revenue multiplied out to a full year — a fast but noisy way to show growth, since it assumes the current pace holds steady."
+      }
+    ],
+    "science": [
+      {
+        "headline": "After Eight Years in Space, Two Spacecraft Make History at Mercury",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+        "source": "ScienceDaily",
+        "blurb": "ESA's Mercury Planetary Orbiter and JAXA's Mio successfully separated in orbit around Mercury, eight years after BepiColombo launched — the first mission ever to place two spacecraft around the planet. A software glitch complicated the final approach last month, but both orbiters are now on track to begin science operations in April 2027.",
+        "kind": "space"
+      },
+      {
+        "headline": "An AI Model Can Now Guess How Unknown Molecules Will Break Apart",
+        "url": "https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html",
+        "source": "Phys.org",
+        "blurb": "MIT's ICEBERG 2.0 model predicts how candidate molecules fragment in mass spectrometry, correctly ranking the right structure among its top 10 guesses up to 92% of the time. Researchers used it to flag potential biomarkers for depression and tuberculous meningitis, and to trace a pesticide's breakdown products in water.",
+        "kind": "chemistry"
+      },
+      {
+        "headline": "A New Drug Kills Cancer Cells by Forcing Them to Binge on Sugar",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+        "source": "ScienceDaily",
+        "blurb": "University of Texas researchers built a two-part drug that speeds up sugar breakdown in cancer cells while blocking their ability to burn fat, a combined stress that proved lethal to melanoma, leukemia, and breast, lung and liver cancer cells in lab tests. In mice with aggressive melanoma, it killed most tumor cells while largely sparing healthy ones.",
+        "kind": "medicine"
+      },
+      {
+        "headline": "A Light-Tweaked Superfood Could Help Fight Vitamin B12 Deficiency",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+        "source": "ScienceDaily",
+        "blurb": "By adjusting the light spirulina grows under in Icelandic photobioreactors, researchers got the algae to produce vitamin B12 that's over 98% biologically active, rivalling beef, instead of the inert form ordinary spirulina makes. Over a billion people have low B12; the researchers caution human trials are still needed before anyone treats it as a substitute.",
+        "kind": "biology"
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "We Need to Rethink Global Capitalism to See Asia's Role",
+        "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+        "source": "Aeon",
+        "blurb": "Historian Sven Beckert argues capitalism was never a uniquely European invention: Asian merchant networks in Aden, Gujarat and Malacca built credit instruments and long-distance trade centuries before Lancashire's factories, and China, India, Indonesia and South Korea now out-produce the US and EU combined. 'To think about the world,' he writes, 'we need to think with the world.'"
+      },
+      {
+        "headline": "Why Do So Few Nations Know Which Ecosystems They Have?",
+        "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+        "source": "Aeon",
+        "blurb": "Ecologist Nathalie Pettorelli argues that decades of conservation built around charismatic species — tigers, whales, condors — has left most countries without any real map or inventory of the ecosystems their people actually depend on. She calls for treating ecosystems as critical infrastructure, counted and monitored the way a nation tracks roads or power grids, not an afterthought to saving individual animals."
+      },
+      {
+        "headline": "What Altered States Reveal About the Shape of the Mind",
+        "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+        "source": "Aeon",
+        "blurb": "After a seizure dissolved his sense of self at 18, Webb Wright turned to philosopher Thomas Metzinger's idea that the ego is a brain-built 'tunnel through reality,' not a fixed feature of the world. Metzinger argues altered states — meditation, psychedelics, epilepsy — can briefly reveal that tunnel's walls, and calls for taking first-person experience seriously rather than dismissing it as malfunction."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Longue durée",
+        "text": "A historian's approach that looks at change over centuries rather than single events — used to argue that capitalism's roots in Asian trade networks predate the Industrial Revolution by hundreds of years."
+      },
+      {
+        "term": "The ego tunnel",
+        "text": "Philosopher Thomas Metzinger's term for the self: not a fixed thing but a model the brain builds, shaped by evolution — one that altered states like meditation or seizures can briefly let you see past."
+      }
+    ]
+  }
+}
