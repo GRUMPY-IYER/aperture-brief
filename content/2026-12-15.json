@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-15",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "A California Firm Secretly Fed Exploits to the Predator Spyware Empire",
+          "url": "https://www.motherjones.com/politics/2026/12/kryptos-logic-intellexa-predator-spyware-zero-day-exploits-surveillance/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "A five-outlet investigation led by Lighthouse Reports and Amnesty International's Security Lab found that California's Kryptos Logic — founded by a man once celebrated for helping stop WannaCry — secretly supplied the zero-day exploits behind Intellexa's Predator spyware, continuing after US sanctions targeted Intellexa in 2023. Amnesty traced dozens of exploits used against journalists and dissidents back to the firm since 2021; Kryptos disputes the reporting."
+        },
+        {
+          "headline": "ICE Officials Say DHS Chief Gave False Testimony on Surge-Hire Training",
+          "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
+          "source": "The Intercept",
+          "investigative": true,
+          "blurb": "DHS Secretary Markwayne Mullin told Congress that all ICE officers hired through a shortened training program had been retrained or placed on leave, but six officials across a dozen states tell The Intercept that under-trained 'surge hires' are still making arrests alone. Democrats accuse Mullin of lying under oath; DHS has not responded."
+        },
+        {
+          "headline": "Pentagon Seeks Freer Hand on a $1.5 Trillion Budget as Congress Pushes Back",
+          "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/",
+          "source": "The Intercept",
+          "blurb": "A GAO report finds all five military services pursuing changes that would let them shift money between weapons programs with less congressional notice, just as the Pentagon seeks a record $1.5 trillion budget — a 42% jump that alone would exceed China's entire military spending. Watchdogs say the real driver of costly delays is bad contracting, not oversight, pointing to the Navy's troubled frigate program."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "India and US Announce Interim Trade Deal at G20",
+          "url": "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal",
+          "source": "Scroll.in",
+          "blurb": "India and the US signed an interim trade agreement on the sidelines of the Miami G20 summit, aiming for $500 billion in bilateral trade by 2030, though final tariff rates remain unannounced pending both countries' legal processes. India says it protected dairy, poultry and GM-food sensitivities while winning new openings for textiles, marine products and generic drugs."
+        },
+        {
+          "headline": "Rajasthan Becomes Fifth BJP State to Pass a Uniform Civil Code",
+          "url": "https://scroll.in/latest/1097740/rajasthan-passes-uniform-civil-code-bill",
+          "source": "Scroll.in",
+          "blurb": "The Rajasthan Assembly passed a Uniform Civil Code bill banning polygamy and mandating registration of marriages, divorces and live-in relationships within 60 days, while Congress MLAs walked out demanding a separate debate on law and order instead. Amit Shah has said BJP and NDA states plan to pass similar codes in 21 states before 2029."
+        },
+        {
+          "headline": "Chhattisgarh Spent Over Rs 1 Crore a Day on Government Publicity",
+          "url": "https://www.newslaundry.com/2026/12/15/over-rs-1-cr-a-day-chhattisgarh-allocated-rs-1240-crore-for-publicity-over-3-financial-years",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "Answering a Congress MLA's assembly question, Chhattisgarh's government disclosed spending Rs 1,005 crore on publicity since April 2024 — nearly Rs 1.05 crore a day — without naming which outlets or agencies received the money. Electronic media spending rose 25.6% year-on-year even as scheme-wise and agency-wise details stayed undisclosed."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Mines Hit Eight Tankers in Hormuz as Iran Vows to Strike US and Israeli Bases",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+          "source": "Al Jazeera",
+          "blurb": "Iran said naval mines struck eight tankers in the Strait of Hormuz in a single day, including a Qatari-flagged vessel, as security chief Mohsen Rezaei threatened to hit 'any location' the US or Israel use to strike Iran. Trump, speaking from the G20, said he wants to 'get Iran done,' as the war that began in February grinds on."
+        },
+        {
+          "headline": "Trump and Xi Meet as G20 Splits Over AI Rules, Ukraine and Trade",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
+          "source": "Al Jazeera",
+          "blurb": "Trump and Xi held a fourth private meeting at the Florida G20 as Trump pushed allies toward light-touch AI rules and more oil and coal drilling, splitting with Europe over energy policy. Putin, appearing by video, denied Russia's war was an 'invasion,' prompting Ursula von der Leyen to tell him directly: 'You chose to start this war.'"
+        },
+        {
+          "headline": "Sudan's Army Bombs RSF Headquarters in Darfur's Nyala",
+          "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+          "source": "Al Jazeera",
+          "blurb": "Sudan's army struck a Rapid Support Forces training site in Nyala where fighters were preparing to deploy to Kordofan, killing at least 150 by the army's own unverified count. The strike is the latest exchange in a civil war that has killed tens of thousands and displaced roughly 13 million people since April 2023."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "England Name World Cup-Ready ODI Squad for South Africa Series",
+          "url": "https://www.icc-cricket.com/news/cwc27-in-focus-as-england-name-squad-for-south-africa-odis",
+          "source": "ICC",
+          "blurb": "Harry Brook will captain an 18-man England squad for three ODIs in South Africa starting January 10, built around the group that won 2-1 in Australia, with uncapped seamer Naavya Sharma and Test-only batter Dan Lawrence drafted in. Jos Buttler and Jacob Bethell remain out recovering from surgery ahead of next year's World Cup in southern Africa."
+        },
+        {
+          "headline": "Zimbabwe Name Squad for First India ODI Series Since 2002",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/zimbabwe-name-squad-for-odi-series-in-india",
+          "source": "ICC",
+          "blurb": "Sikandar Raza will captain Zimbabwe in a three-match ODI series in India starting January 3 — the country's first visiting ODI series since 2002 — with Antum Naqvi handed a debut call-up. Both co-hosts of next year's World Cup are using the series, which runs through Kolkata, Hyderabad and Mumbai, as preparation."
+        },
+        {
+          "headline": "New Zealand's Kerr Reclaims Top T20I All-Rounder Ranking",
+          "url": "https://www.icc-cricket.com/news/new-zealand-skipper-regains-top-ranking-for-t20i-all-rounders",
+          "source": "ICC",
+          "blurb": "New Zealand captain Melie Kerr retook the No.1 T20I all-rounder ranking from West Indies' Hayley Matthews after a half-century and four wickets across New Zealand's series win over Bangladesh in Nelson. West Indies also closed out their own T20I series, beating Pakistan 2-1."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Review: 'Kabhi Khushi Kabhie Gham' Is a Throwback to Unabashed Cringe",
+          "url": "https://scroll.in/reel/1097626/review-kabhi-khushi-kabhie-gham-is-a-throwback-to-unabashed-cringe",
+          "source": "Scroll.in",
+          "blurb": "Nandini Ramnath revisits Karan Johar's 2001 family soap opera, whose operatic excess and unapologetic sentimentality still set the template for Bollywood's biggest joint-family sagas. The review argues its very shamelessness about money, loyalty and melodrama is exactly why the film has endured where subtler successors haven't."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Asansol Mine Death Toll Disputed as Scrutiny Turns to Safety Lapses",
+        "url": "https://thefederal.com/category/states/east/west-bengal/asansol-mine-missing-workers-safety-concerns-scrutiny-private-operations-266199",
+        "source": "The Federal",
+        "blurb": "A privately run Asansol colliery's trapped-worker count still ranges from 40 to 97 depending on the source, as rescuers battle toxic gas and police pursue the operator's owner."
+      },
+      {
+        "headline": "Election Commission Gives Rival TMC Factions Two Weeks in Symbol Dispute",
+        "url": "https://thefederal.com/category/states/east/west-bengal/election-commission-rival-tmc-factions-exchange-documents-symbol-dispute-266190",
+        "source": "The Federal",
+        "blurb": "The Election Commission gave the Mamata Banerjee and Arup Roy-led Trinamool Congress factions 14 days each to exchange evidence in their fight over the party's name and symbol."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Dutch Wolves Are Thriving — and Being Poached",
+        "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/",
+        "source": "Mongabay",
+        "blurb": "A century after wolves vanished from the Netherlands, DNA surveys now count 131 across 13 packs, even as investigators say dozens have likely been poached amid exaggerated farmer-wolf conflict."
+      }
+    ],
+    "happy": {
+      "headline": "What a Lost Bird Can Teach About Living With Uncertainty",
+      "url": "https://www.themarginalian.org/2026/12/14/when-women-were-birds/",
+      "source": "The Marginalian",
+      "blurb": "When naturalist Terry Tempest Williams found her late mother's journals blank, she turned to a painted bunting blown off course into Maine, settling into a stranger's yard — proof, she writes, 'there is no such thing as certainty.'"
+    },
+    "tech_top": [
+      {
+        "headline": "Oracle Says Its AI Build-Out Is 'Fully Funded' Through 2030 Despite Investor Jitters",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "source": "TechCrunch",
+        "blurb": "Oracle beat revenue expectations at $22.1 billion but posted negative $24.4 billion in free cash flow and a 19% profit drop, leaning on $115 billion in new backlog and complex vendor financing to insist its AI data-center spending through 2030 is covered. Its stock remains near a 52-week low.",
+        "pm_note": "When a company has to publicly insist its multi-year infrastructure spend is 'funded,' that's a sign the market is pricing in real doubt — useful context before betting a roadmap on continued AI capacity growth."
+      },
+      {
+        "headline": "OpenAI's Skydive Lets ChatGPT Control Your Computer by Voice, 17x Faster",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI's new desktop feature combines voice and computer-use models to click up to 300 times a minute, built on a two-stage safety system that screens the model's internal activity in real time. It's available to $100-$500/month Pro subscribers, with compute-limited weekly hours.",
+        "pm_note": "Agentic interfaces fast enough to beat a mouse change the UX calculus for any product with a GUI — worth tracking as a capability, not just a demo."
+      },
+      {
+        "headline": "Court Documents Detail Meta's Plan to Buy and Scan Millions of Books for AI",
+        "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+        "source": "404 Media",
+        "investigative": true,
+        "blurb": "Unsealed filings show Meta planned to scan at least 3 million physical books after a judge suggested piracy — unlike buying and scanning — could be illegal, with internal slides distinguishing training on pirated books as 'not okay' from buying and scanning one as 'fine.' Meta reportedly has far less training data than its rivals.",
+        "pm_note": "Data provenance is becoming a legal design constraint, not an afterthought — the same piracy-versus-purchase distinction could reshape how any product sources its training data."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "A Microsoft Server Flaw Lets Hackers Take Over Government Websites Without Credentials",
+        "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+        "source": "TechCrunch",
+        "blurb": "An AI-automated attack tool exploited an unpatched Microsoft server flaw to breach at least 80 US government systems, including NASA and the Patent Office, within hours of the flaw's disclosure."
+      },
+      {
+        "headline": "Apple Delays AI Listening Features on the Watch After Privacy Backlash",
+        "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+        "source": "404 Media",
+        "blurb": "Apple postponed its Siri Recap and Live Rewind features, which would have had the Apple Watch continuously listen to conversations, after a wave of criticism over always-on audio recording."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Vendor financing",
+        "text": "When a supplier lets a customer pay for hardware or services over time rather than upfront — the kind of arrangement Oracle is leaning on to fund its AI data centers without raising all the cash itself."
+      },
+      {
+        "term": "Agentic computer use",
+        "text": "An AI model that doesn't just chat but actually clicks, types and navigates a screen on your behalf — OpenAI's Skydive is built to do this fast enough to outpace a human with a mouse."
+      }
+    ],
+    "science": [
+      {
+        "headline": "A Molecular Cage That Slows Enzymes Down Instead of Switching Them Off",
+        "url": "https://phys.org/news/2026-12-molecular-cages-pace-enzyme-reactions.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Spanish and UK researchers built a cage-shaped molecule that temporarily shields specific protein sites from enzymes, controlling the pace of reactions rather than blocking them outright — a workaround for enzyme inhibitors that are often too blunt an instrument. Tested on a cancer-linked protein, the approach found that modifying 'twin' tyrosine sites had the opposite, tumor-suppressing effect of modifying single sites."
+      },
+      {
+        "headline": "A Hidden 'Planet X2' Could Explain the Outer Solar System's Odd Orbits",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "Simulating 4.5 billion years of Solar System history, astronomers propose a hypothetical world one-and-a-half to twice Earth's mass, orbiting hundreds of times farther from the Sun, to explain the strange paths of Kuiper Belt objects like Sedna. No one has detected it yet, but the Vera Rubin Observatory's new sky survey could confirm or rule it out."
+      },
+      {
+        "headline": "A Diabetes Drug Calmed Heart-Damaging Inflammation in Just Two Weeks",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+        "source": "ScienceDaily",
+        "kind": "medicine",
+        "blurb": "In a small Vanderbilt trial, the SGLT2 inhibitor empagliflozin reduced inflammatory immune-cell clusters linked to vascular damage within two weeks in women with obesity and prediabetes — a drop a matched diet-only group didn't show. Researchers call it the first direct evidence the drug class reshapes human immune cells, not just blood sugar."
+      },
+      {
+        "headline": "A Forgotten Duct Near the Ovary Turns Out to Help Build Eggs",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+        "source": "ScienceDaily",
+        "kind": "biology",
+        "blurb": "Geneva researchers mapping nearly 200,000 human and mouse cells found the rete ovarii — a duct network first described in 1870 and long dismissed as vestigial — actively generates some of the cells that nourish developing eggs. The gene it shares with ovarian cancer cells may make it relevant to both fertility and cancer research."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "America's Hidden Radical: Rereading Louis Hartz",
+        "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+        "source": "Aeon",
+        "blurb": "Historian Harvey Neptune argues Louis Hartz's famous 1955 thesis has been misread for 70 years — not a celebration of American consensus, but a warning that near-total agreement on liberal capitalism suppressed class dissent and primed the country for intolerance. Hartz's later work on post-colonial 'fragment societies' reads, in this telling, as a hopeful, cosmopolitan sequel."
+      },
+      {
+        "headline": "Should Women Be Kings?",
+        "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+        "source": "Aeon",
+        "blurb": "Anthropologist Zachary Garfield argues leadership has been defined around traits coded male — dominance, force, command — sidelining a second, equally real path to influence built on trust and expertise, which women disproportionately use. Only 28 of roughly 195 countries have a woman as head of state or government, a gap he says reflects a narrow definition of leadership, not a lack of capable women."
+      },
+      {
+        "headline": "What Was Coding, Anyway?",
+        "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+        "source": "Aeon",
+        "blurb": "Programming predates code — from rewired circuits to punch cards to AI prompts — and each leap to a higher level of abstraction has provoked the same grief among practitioners who feel a craft slipping away. Samuel Arbesman argues the constant underneath is older and simpler: turning human intent into machine behavior, with less and less of the gap left to fill by hand."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Liberal absolutism",
+        "text": "Louis Hartz's term for America's near-unanimous, unquestioned commitment to liberal capitalism — so total it functioned less like a choice than an enforced consensus, leaving little room for socialist or class politics to take root."
+      },
+      {
+        "term": "Dominance vs. prestige",
+        "text": "Two different paths to influence: dominance through force or command, prestige through earned trust and expertise. Evolutionary anthropologists say both are real forms of leadership, even though only one has traditionally counted as such."
+      }
+    ]
+  }
+}
