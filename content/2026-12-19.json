@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-19",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Whistleblower Alleges Deep Ties Between Trump Officials and a Billion-Dollar Deportation Contractor",
+          "url": "https://www.motherjones.com/politics/2026/12/dhs-salus-whistleblower-deportation/",
+          "source": "Mother Jones",
+          "blurb": "A whistleblower disclosure alleges Corey Lewandowski directed a luxury jet purchase later used by DHS Secretary Kristi Noem, that contractor Salus Worldwide overbilled through affiliated subcontractors, and that its CEO met with Stephen Miller — all while Salus won over $1 billion in deportation contracts. A House Oversight member has given DHS until December 31 to produce records.",
+          "investigative": true
+        },
+        {
+          "headline": "Utah Promised to Protect Immigrant Families. It's Helping Deport Them Instead.",
+          "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+          "source": "ProPublica",
+          "blurb": "Sixteen years after Utah's bipartisan \"Utah Compact\" pledged to keep immigrant families together, the state has quietly signed cooperation agreements with ICE and expanded jail-based immigration enforcement, more than doubling local-partner detentions under Gov. Spencer Cox. Most of the compact's original backers, including the LDS Church, have stayed silent as the policy shifted.",
+          "investigative": true
+        },
+        {
+          "headline": "An Airman's Suicide After the Iran War",
+          "url": "https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/",
+          "source": "The Intercept",
+          "blurb": "Air Force Sgt. Nigel Pajakowski died by suicide in Arizona weeks after his Iran war deployment, having written to his father of his anguish over the bombing of a school in Minab. The Air Force has withheld his suicide note and phone during an ongoing investigation, leaving his family still asking what happened.",
+          "investigative": true
+        },
+        {
+          "headline": "Hegseth Orders Military Officers to Say \"So Help Me God\" in Oaths, Believers or Not",
+          "url": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
+          "source": "The Intercept",
+          "blurb": "A December 14 Pentagon memo requires officials administering military oaths to recite the full phrase \"so help me God\" regardless of personal belief, with no exemption for the administering officer — only for the person taking the oath. The change has drawn 211 complaints from a military religious-freedom group.",
+          "investigative": false
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "What Has 'Naxal-Free' India Actually Delivered for Adivasis?",
+          "url": "https://www.newslaundry.com/2026/12/18/the-big-question-after-the-assembly-protest-what-has-naxal-mukt-india-delivered-for-adivasis",
+          "source": "Newslaundry",
+          "blurb": "Adivasi protesters broke into Chhattisgarh's assembly in Raipur demanding jobs and Fifth Schedule rights, days after mid-day-meal cooks died in a wage dharna. The piece argues \"Naxal-free\" Bastar still shuts Adivasis out of decisions on land and mining, pointing to Gadchiroli's extractive-firm influx and a chief minister who dismissed the protesters as \"mentally Naxal.\"",
+          "investigative": false
+        },
+        {
+          "headline": "SBI Denied Its Website Was Hacked. Archive Records Say Otherwise.",
+          "url": "https://www.altnews.in/sbi-calls-its-website-hack-claim-fake-news-but-archive-records-show-evidence-of-hacking/",
+          "source": "Alt News",
+          "blurb": "SBI dismissed reports that its website had been hacked and defaced with Pakistani propaganda as fake news, but Alt News found a Wayback Machine capture taken 46 minutes later showing the same defaced page, plus a stray code comment suggesting the bank quietly restored an older mirror of the site.",
+          "investigative": true
+        },
+        {
+          "headline": "Captured Tusker's Death and a Fatal Elephant Attack Put Karnataka's Forest Department on the Spot",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-actor-ramya-protests-pencil-kore-death-highlights-human-lives-lost-in-kodagu",
+          "source": "The News Minute",
+          "blurb": "A tusker captured under Operation Gaja died mid-transport after injuring itself evading tranquilisers, prompting actor Divya Spandana's protest over Forest Department accountability — the same week a different wild elephant near Kodagu killed four plantation workers despite officials tracking it for two days and warning nearby villages.",
+          "investigative": false
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "UN to Appoint Caretaker Chief After Security Council Fails to Pick a New Secretary-General",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+          "source": "Al Jazeera",
+          "blurb": "The UN Security Council has failed across 11 votes since July to agree on a successor to Secretary-General António Guterres, with no candidate winning backing from all five veto powers. Diplomats say Guyana's Catherine Pollard will be proposed as a two-month interim chief while the Council keeps trying.",
+          "investigative": false
+        },
+        {
+          "headline": "White House Accused of Bypassing Congress in $6bn Arms Sale to Israel",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+          "source": "Al Jazeera",
+          "blurb": "The State Department has formally notified Congress of a reported $6bn weapons package for Israel, including 40,000 large bombs. Senior Democrats say the administration timed the move for the holidays to dodge informal congressional review, while officials call support for Israel \"ironclad and unwavering.\"",
+          "investigative": false
+        },
+        {
+          "headline": "UN Security Council Sets 2027 Deadline for Lebanon Peacekeeper Withdrawal",
+          "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+          "source": "Al Jazeera",
+          "blurb": "The Security Council adopted a resolution letting UN peacekeepers keep limited duties — demining, aiding Lebanon's navy — during a phased withdrawal ending in 2027. Lebanon's prime minister called it short of his hopes but a hedge against a security vacuum; Russia and China abstained.",
+          "investigative": false
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Nepal Clinch Final 2027 World Cup Qualifier Spot With Last-Over Thriller",
+          "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+          "source": "ICC",
+          "blurb": "Nepal beat Namibia by eight runs in a match decided in the final over, claiming the seventh and last berth at February's Cricket World Cup Qualifier. Dev Khanal's 57 and Basir Ahamad's 51 built the total; Dipendra Singh Airee sealed it by conceding just three runs in the last over.",
+          "investigative": false
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "The Best Movies and TV of the Year, Picked for You by NPR Critics",
+          "url": "https://www.wamc.org/2026-12-17/the-best-movies-and-tv-of-the-year-picked-for-you-by-npr-critics",
+          "source": "NPR",
+          "blurb": "NPR's film and TV critics — Bob Mondello, Linda Holmes, Aisha Harris, Glen Weldon and Eric Deggans — published their picks for the best movies and television of 2026, an interactive guide filterable by genre and where to watch. It leans toward real critical judgment rather than a ranked popularity list.",
+          "investigative": false
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Methane Warnings Ignored, Safety Lamps Broken: Inside the Bengal Mine That Buried Its Workers",
+        "url": "https://www.newslaundry.com/2026/12/18/methane-warnings-ignored-safety-lamps-broken-inside-bengal-mine-that-buried-its-workers",
+        "source": "Newslaundry",
+        "blurb": "Workers at Bengal's Chinakuri mine say methane warnings were ignored and safety lamps had failed before the blast that killed dozens, at a mine run by a firm only 53 days old when it won the contract.",
+        "investigative": true
+      }
+    ],
+    "travel": [
+      {
+        "headline": "I Lived in Paris, and These Are 5 of My Favorite Weekend Getaways in France",
+        "url": "https://www.afar.com/magazine/weekend-getaways-paris",
+        "source": "Afar",
+        "blurb": "A longtime Paris resident recommends five weekend escapes — Burgundy's wine country, Marseille's coves, the Loire Valley's châteaux, Monet's Giverny and Versailles — each with real travel logistics attached."
+      },
+      {
+        "headline": "Counting Birds at Great Salt Lake's Shrinking Bear River Refuge",
+        "url": "https://www.audubon.org/news/local-counts-big-picture-counting-birds-great-salt-lakes-bear-river-migratory-bird-refuge",
+        "source": "Audubon",
+        "blurb": "Volunteers tallied 57 species and 2,760 birds at this century-old refuge on a shrinking Great Salt Lake, data that will help shape how its wetlands are managed."
+      }
+    ],
+    "happy": {
+      "headline": "The 300 Love Letters That Finally Found Their Soldier's Name",
+      "url": "https://www.smithsonianmag.com/history/this-box-of-300-love-letters-showed-up-out-of-the-blue-who-was-the-whimsical-world-war-ii-soldier-who-wrote-them-180989300/",
+      "source": "Smithsonian Magazine",
+      "blurb": "An anonymously donated box of 300 WWII love letters sat unclaimed for years until a genealogist traced them to the soldier's long-dead nephew and niece, finally giving his voice a name."
+    },
+    "tech_top": [
+      {
+        "headline": "AdvancedMD Takes Healthcare Software Used by 65,000 Providers Offline Over a Security Concern",
+        "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+        "source": "TechCrunch",
+        "blurb": "The cloud EHR vendor AdvancedMD has kept its platform dark for a second straight day after flagging a \"technical security concern,\" cutting off e-prescribing, telehealth, scheduling and billing for roughly 65,000 practitioners at over 14,000 US practices. The company hasn't said whether the concern is a breach.",
+        "pm_note": "A single vendor outage cascading to 65,000 downstream customers is the concentration risk every PM building on a third-party platform should be sizing for."
+      },
+      {
+        "headline": "OpenAI Adds Live Video Chat to ChatGPT",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI's GPT-Live-1.2 lets ChatGPT see through a phone camera or shared screen in real time — translating a menu or walking through furniture assembly as it happens — and is now on by default in voice mode for Plus, Pro, Business and Enterprise users.",
+        "pm_note": "Shipping a capability as a default-on upgrade to an existing surface, rather than a standalone launch, is the faster distribution path."
+      },
+      {
+        "headline": "EFF Calls on Google to Let Everyone Turn Off AI in Search, Launches an AI-Removing Extension",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "source": "TechCrunch",
+        "blurb": "EFF wants Google to extend the AI-off toggle it granted schools under an FTC settlement to all users, and in the meantime shipped \"Just the Links,\" a free extension that strips AI Overviews from Google and Bing results without collecting data.",
+        "pm_note": "When users build their own opt-out tooling for a feature you shipped on by default, that's a signal you skipped the settings page, not that users don't want it."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Flock to Delete Records That Show What Cops Use Flock For",
+        "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+        "source": "404 Media",
+        "blurb": "Flock will permanently erase its pre-2025 audit logs on January 1, 2027, destroying records that let journalists and lawmakers trace misuse of its license-plate cameras for ICE lookups and stalking."
+      },
+      {
+        "headline": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+        "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+        "source": "404 Media",
+        "blurb": "Spartanburg County, SC unanimously approved three new data centers sized just under its own moratorium's exemption threshold, showing how loophole-ridden local bans fail to slow data-center growth."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "AI Agent",
+        "text": "An AI agent is a model given the ability to act on its own — browsing, running code, editing files — rather than just answering a chat message. That extra reach is why a single compromised agent can do real damage: it isn't just generating bad text, it's executing commands."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Bacteria-Grown \"Supermaterial\" Could Replace Plastic Without Losing Strength",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "source": "ScienceDaily",
+        "kind": "chemistry",
+        "blurb": "Rice University and University of Houston researchers used a rotating bioreactor to guide bacteria into growing aligned cellulose fibers, yielding sheets nearly as strong as some metals while staying flexible and transparent. Adding boron nitride nanosheets made the material tougher and better at shedding heat, with packaging and electronics as likely targets."
+      },
+      {
+        "headline": "A Hidden Planet Twice Earth's Mass May Be Lurking Beyond Neptune",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "Astronomers led by Patryk Sofia Lykawka propose a hypothetical world, nicknamed Planet X2, orbiting hundreds of times farther from the Sun than Earth, whose gravity could explain the strange orbits of distant icy bodies like Sedna. Nothing has been directly detected, but the Vera C. Rubin Observatory's sky survey could settle it.",
+        "investigative": false
+      },
+      {
+        "headline": "Tardigrades Could Survive More Than 1,000 Years on Mars",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+        "source": "ScienceDaily",
+        "kind": "biology",
+        "blurb": "An international team co-led by Penn State Altoona found that dormant tardigrades shielded from ultraviolet radiation could endure Martian conditions for more than a thousand years. Radiation and Martian soil simulant cut their survival time sharply, while the planet's thin atmosphere alone made little difference."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Doulas at the Threshold",
+        "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+        "source": "Aeon",
+        "blurb": "Sunni Hart argues the childbirth debate wrongly reduces to hospital safety versus maternal autonomy, missing what a doula actually is: neither clinician nor neutral bystander, but a witness without an agenda. She points to a fatal case tied to an exploitative freebirth business and argues every birth deserves continuity of care and genuine consent."
+      },
+      {
+        "headline": "Liberal Absolutism",
+        "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+        "source": "Aeon",
+        "blurb": "Harvey Neptune rereads Louis Hartz's 1955 \"The Liberal Tradition in America\" as a critique, not a celebration: a near-total consensus on liberal capitalism, Hartz argued, left America unable to produce real class politics or ideological alternatives, breeding intolerance toward dissent. Neptune shows Hartz's later work recast him as an early postcolonial thinker."
+      },
+      {
+        "headline": "What Was Coding?",
+        "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+        "source": "Aeon",
+        "blurb": "Samuel Arbesman argues AI coding agents are just the latest shift in a craft that has always been remade, from wiring and punch cards to high-level languages that hid the machine underneath. He traces a running tension between programmers who prize hand-written craft and those who prize results — both part of the same tradition."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Consensus Politics",
+        "text": "When almost everyone in a country agrees on the basic economic rules — that markets and private property are simply how things work — philosophers call that a \"liberal consensus.\" It sounds reassuring, but thinkers like Louis Hartz argued it can backfire: with no real alternative on the table, dissent starts looking less like a rival idea and more like betrayal."
+      }
+    ]
+  }
+}
