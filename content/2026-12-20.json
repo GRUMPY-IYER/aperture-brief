@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-20",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "After Decades on Death Row, Richard Glossip's Case Ends With Five Years' Probation",
+          "url": "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
+          "source": "The Intercept",
+          "blurb": "Richard Glossip, convicted of ordering a 1997 Oklahoma murder on the testimony of the man who admitted doing the killing, came within days of execution nine times before the Supreme Court threw out his conviction last year for false testimony and prosecutorial misconduct. A December 17 plea deal dropped the murder charge; he was sentenced to time served on an accessory charge plus five years' probation."
+        },
+        {
+          "headline": "Letitia James Is Investigating Nvidia Where the Feds Won't",
+          "url": "https://www.motherjones.com/politics/2026/12/letitia-james-new-york-ag-nvidia-investigation-subpoena-board-huang-scandal/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "New York's attorney general has subpoenaed Nvidia's board over what it knew of CEO Jensen Huang's affair with a former executive at a company suspected of funneling AI chips to China, possibly tied to Chinese intelligence. Nvidia's board reinstated Huang within two weeks of his resignation, and federal regulators who've known of the China ties since spring have done nothing."
+        },
+        {
+          "headline": "Vietnam Rushed a Trump Tower Deal Days Before Dodging US Tariffs, Officials Say",
+          "url": "https://www.motherjones.com/politics/2026/12/vietnam-trump-tower-tariffs-trade-organization/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "Vietnamese officials told the New York Times they fast-tracked approval of a $920 million Trump Tower in Hanoi days before the US and Vietnam struck a trade deal lowering threatened tariffs from 35% to 20%. Trump denied the tower was a bargaining chip; a Democratic congressman called the timing a possible case for a congressional investigation."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Minister's Supporters Accused of Assaulting Journalists at a Tamil Nadu Temple",
+          "url": "https://www.thenewsminute.com/tamil-nadu/tn-minister-keerthana-under-fire-after-her-supporters-allegedly-attack-journalists",
+          "source": "The News Minute",
+          "blurb": "Reporters covering a temple visit by Tamil Nadu minister S Keerthana say her supporters snatched their phones and threatened them with death in her presence, after a rival leader objected to not being told of the visit. Keerthana says she went as a devotee and draws a line between \"scrutiny\" and \"intrusion.\""
+        },
+        {
+          "headline": "India's Flagship Daycare Scheme Covers Just 5% of Urban Need",
+          "url": "https://www.isignal.in/governance/how-a-govt-childcare-scheme-is-falling-short-992930",
+          "source": "ISignal",
+          "blurb": "Only 4,172 of the 14,708 government crèches approved under the Palna scheme were running by mid-2026, with 11 states and union territories operating none at all despite centres approved on paper. A UNDP-Dalberg estimate says even hitting the original 17,000-centre target would meet only about 5% of urban working women's full-day childcare demand."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Cuba's Leader Warns of 'Hell on Earth' as Invasion Fears Grow",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+          "source": "Al Jazeera",
+          "blurb": "President Miguel Díaz-Canel told Cuba's parliament the island doesn't want war but would turn any US attack into \"hell on earth,\" as reports grow of a possible Trump invasion order. Tensions have risen since Washington ousted Venezuela's Maduro in January and imposed an oil blockade that has Cuba's economy contracting 12% a year."
+        },
+        {
+          "headline": "Houthis Claim Fresh Strikes on Saudi Power Stations, Demand Port Evacuations",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+          "source": "Al Jazeera",
+          "blurb": "Yemen's Houthis said they struck three power stations in Saudi Arabia's Jazan region, hitting one site for a second time, and then called for the evacuation of every Saudi Red Sea port. The claims follow a Saudi-led coalition strike on a Houthi-controlled port accused of smuggling supplies, part of fighting that resumed in July after a 2022 truce collapsed."
+        },
+        {
+          "headline": "Seven Killed as Hasina's Supporters Clash With Bangladeshi Security Forces",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+          "source": "Al Jazeera",
+          "blurb": "Security forces opened fire on banned Awami League supporters blocking highways in support of ousted premier Sheikh Hasina's vowed return from India, killing at least seven and injuring more than 60. Hasina, sentenced to death in absentia for a deadly 2024 crackdown, says she'll return by December 31 \"whatever fate may hold.\""
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Root's 42nd Test Century Puts England on the Brink in Johannesburg",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-close-in-on-success-in-johannesburg-after-root-ton",
+          "source": "ICC",
+          "blurb": "Joe Root's 42nd Test hundred helped England set South Africa an imposing 551-run target in the series opener at the Wanderers, and the Proteas closed day three at 160/2 — still 391 runs short with eight England wickets needed. It's a reversal for South Africa, who sit top of the World Test Championship table but trail England, fifth, in this match."
+        },
+        {
+          "headline": "New Zealand Need 10 Wickets, Australia Need 342 Runs, as Adelaide Test Reaches Its Final Day",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/stage-set-for-thrilling-final-day-in-adelaide-test",
+          "source": "ICC",
+          "blurb": "New Zealand declared at 329/8 to set Australia 351 to win the second Test at Adelaide Oval, and the hosts limped to 9/0 by stumps with Mitchell Starc off for hamstring scans. The series is level after a drawn opener in Perth, making the result a tone-setter before Boxing Day's third Test."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "A Sharp, Darkly Funny Look at How ChatGPT Came to Be",
+          "url": "https://www.wunc.org/2026-12-18/artificial-chatgpts-origin-story-is-the-years-funniest-horror-or-scariest-comedy",
+          "source": "NPR",
+          "blurb": "Critic Justin Chang calls Luca Guadagnino's \"Artificial\" — an origin story for OpenAI starring Andrew Garfield as a \"wickedly funny but increasingly unnerving\" Sam Altman — one of the year's smartest films, part tech-bro frat comedy and part cautionary tale. He singles out Yura Borisov's moral counterweight as Ilya Sutskever and a merciless supporting turn skewering Elon Musk."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Is Privatisation Taking Bengal's Coal Miners Back to a Dark Age?",
+        "url": "https://thefederal.com/category/states/east/west-bengal/chinakuris-past-present-blur-is-privatisation-taking-coal-miners-back-to-a-dark-age-266800",
+        "source": "The Federal",
+        "blurb": "As private firms expand into Bengal's coalfields after the Chinakuri blast killed dozens, locals and labour advocates say rising deaths and weak safety enforcement echo conditions from before nationalisation decades ago."
+      },
+      {
+        "headline": "Activists Helping Bengal's Deleted Voters Were Detained 10 Hours, Then Named in an FIR",
+        "url": "https://www.altnews.in/after-10-hr-detention-fir-against-five-youths-helping-deleted-voters-in-murshidabad/",
+        "source": "Alt News",
+        "investigative": true,
+        "blurb": "Five activists documenting voters removed from West Bengal's rolls say Murshidabad police detained and assaulted them for 10 hours, then filed an FIR against all five."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "12 Places Around the World With Skies Dark Enough to See By",
+        "url": "https://www.afar.com/magazine/incredible-places-to-stargaze-around-the-world",
+        "source": "Afar",
+        "blurb": "A roundup of 2027's best dark-sky destinations, from Namibia's NamibRand reserve to Chile's Atacama Desert, pairs stargazing with local astronomy traditions like Samburu star lore and Anangu sky lore at Uluru."
+      },
+      {
+        "headline": "In Peru's Andes, Women Race to Document Medicinal Plants Before Mining Arrives",
+        "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+        "source": "Mongabay",
+        "blurb": "Nine women in a rural Peruvian Andes community catalogued 76 medicinal plant species passed down by their mothers and grandmothers, building a herbarium before mining concessions threaten their water sources."
+      }
+    ],
+    "happy": {
+      "headline": "What Really Happened During Agatha Christie's Vanishing 11 Days",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+      "source": "Smithsonian Magazine",
+      "blurb": "In December 1926, novelist Agatha Christie vanished for 11 days after her husband asked for a divorce, found at a hotel registered under his mistress's name with genuine amnesia."
+    },
+    "tech_top": [
+      {
+        "headline": "Anthropic Will Block Claude From Helping With AI Pretraining Research",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "blurb": "Anthropic says the next Claude Opus will refuse to help with AI \"pretraining\" research, arguing it could let a model find ways to run on far less compute and slip out of human control. Critics — Epic's Tim Sweeney, VC David Sacks — call it a safety-framed move that happens to blunt competitors, since Anthropic keeps using the same models internally.",
+        "pm_note": "A policy framed as a safety guardrail can double as a competitive moat — worth asking the same question about your own team's gating decisions."
+      },
+      {
+        "headline": "FAA Whistleblower Says Rushed AI Rollout Is Confusing Air Traffic Controllers",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "source": "TechCrunch",
+        "blurb": "Air traffic controller Michael Rejent filed a congressional whistleblower disclosure alleging the FAA's new SMART recommendation system was rushed into live use this fall, repeatedly contradicting local controllers' own judgment calls. His lawyers say the tool could be useful but was implemented so fast it now adds confusion and workload exactly where mistakes are costliest.",
+        "pm_note": "A rollout plan that skips change management for the people actually using a new AI tool turns a capability upgrade into a safety liability."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Hochul's Veto Clears the Way for NYC's Surveillance Pricing Ban",
+        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+        "source": "TechCrunch",
+        "blurb": "New York's governor will veto a statewide bill that would have preempted NYC's own ban on personalized surveillance pricing, letting the city's rule take effect in December 2027."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Pretraining",
+        "text": "Pretraining is the first, most expensive phase of building a large language model — feeding it enormous amounts of text so it learns language and facts before any fine-tuning happens. It's also where a breakthrough in efficiency would matter most, which is exactly what Anthropic says it's trying to keep off-limits."
+      },
+      {
+        "term": "Surveillance pricing",
+        "text": "Charging different customers different prices for the same product based on data collected about them — their location, browsing history, even how urgently they seem to need something. New York City's ban, now cleared to take effect, targets exactly that practice."
+      }
+    ],
+    "science": [
+      {
+        "headline": "A Gravitational-Wave Catalog Triples to 490 Signals, and Some Black Holes Don't Fit the Models",
+        "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "The LIGO-Virgo-KAGRA collaboration added 100 newly confirmed signals to its catalog, bringing the total to 490 detected mergers from its latest observing run. Eight produced black holes around 100 solar masses or heavier — too big for one collapsing star to make — suggesting some black holes form through repeated mergers in dense star clusters."
+      },
+      {
+        "headline": "One Catalyst, Seven Reactions: A Shortcut to Hard-to-Make 'Handed' Molecules",
+        "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Scripps Research chemists built a single chiral palladium catalyst that runs seven different reactions on one common starting material, including making chiral tertiary alcohols and, unexpectedly, chiral epoxides without the usual ingredient. Because mirror-image versions of a molecule can behave completely differently in the body, the shortcut could speed up building drug-candidate families that once needed a new catalyst for each structure."
+      },
+      {
+        "headline": "A Lab Accident Turned Into a Flu Detector That Glows in the Air",
+        "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+        "source": "Phys.org",
+        "kind": "medicine",
+        "blurb": "An Aarhus University postdoc traced an unexplained reaction in his control samples to an airborne molecule released by flu particles, then turned it into a sensor that glows brighter the more active virus is in the air. Unlike PCR or home tests, it targets intact infectious particles rather than leftover viral debris — aimed at hospitals and barns, not drugstore shelves."
+      },
+      {
+        "headline": "Dogs and Humans Share the Genes Behind Boldness and Sociability, Study Finds",
+        "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
+        "source": "404 Media",
+        "kind": "biology",
+        "blurb": "Emory researchers tested 1,089 retrievers on tasks like finding hidden treats and reacting to surprises, then sequenced their genomes, and found the genetic networks underlying traits like boldness and sociability are partly conserved between dogs and humans. The overlap suggests temperament in working dogs could eventually be genetically predicted, though not complex skills like athletic ability."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Striving Blind and Raw",
+        "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+        "source": "Aeon",
+        "blurb": "David Bather Woods revisits Schopenhauer's claim that beneath how the world appears to us lies a single, blind \"will to exist\" — endless striving that makes human life swing between pain and boredom. Aesthetic contemplation, compassion and ascetic self-denial offer the only real relief, a vision whose lucid, patient prose shaped Nietzsche and Wittgenstein after him."
+      },
+      {
+        "headline": "Should Women Be Kings?",
+        "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+        "source": "Aeon",
+        "blurb": "Evolutionary anthropologist Zachary Garfield argues women are underrepresented in politics not from any lack of skill, but because leadership has been defined around traits coded male — \"dominance\" — over the \"prestige\" style women more often lead with, built on trust and care. He argues today's crises need persuasion more than command, making that style a strategic necessity, not just a fairness argument."
+      },
+      {
+        "headline": "When I Vanished",
+        "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+        "source": "Aeon",
+        "blurb": "A grand mal seizure at 18 dissolved Webb Wright's sense of self down to bare awareness with no name, no past, no future — and years later he found philosopher Thomas Metzinger's idea that the self is a constructed \"phenomenal model,\" not a fixed fact, the closest thing to an explanation. The essay's point: the ego is one possible shape of experience, not the only one."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Prestige vs. dominance leadership",
+        "text": "Two different roads to influence: dominance relies on coercion and fear, prestige on earned trust, expertise and care. Garfield's essay argues women leaders disproportionately use the prestige route — and that crises needing voluntary buy-in, like pandemics, reward it more than command ever could."
+      },
+      {
+        "term": "Phenomenal self-model",
+        "text": "Philosopher Thomas Metzinger's term for the self: not a fixed thing you have, but a model your brain constructs so convincingly you mistake it for reality itself. Rare experiences — seizures, meditation, psychedelics — can momentarily show the seams."
+      }
+    ]
+  }
+}
