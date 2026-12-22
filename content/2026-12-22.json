@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-22",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Senate Fails to Advance $1.15 Trillion Defense Bill, Breaking a 65-Year Streak",
+          "url": "https://ktar.com/national-news/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+          "source": "KTAR",
+          "blurb": "The Senate fell four votes short of advancing the $1.15 trillion defense policy bill early Sunday, as Democrats withheld support until Republicans agreed to limit offensive US action against Iran. It is the first time in 65 years Congress has failed to pass the National Defense Authorization Act, leaving troop pay raises and Pentagon policy provisions in limbo."
+        },
+        {
+          "headline": "Rubio Clears the Way to Deport 4,400 Somali Refugees, Calling Them a Foreign-Policy Threat",
+          "url": "https://www.opb.org/article/2026/12/19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/",
+          "source": "NPR",
+          "blurb": "Secretary of State Marco Rubio issued an order designating Somali refugees without green cards a threat to US foreign policy, clearing the way for DHS to begin deporting roughly 4,400 people. Advocates call the blanket designation unprecedented and racially targeted; the State Department cites terrorism and welfare-fraud concerns, offering no public evidence for either."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "A Hindu Vigilante Group's 'Miya-Free Assam' Campaign Empties a Town of Muslim Vendors",
+          "url": "https://www.altnews.in/miya-free-assam-muslim-vendors-daily-wagers-threatened-vegetable-stalls-vandalised-in-upper-assam/",
+          "source": "Alt News",
+          "investigative": true,
+          "blurb": "A Hindu vigilante group's 'Miya-free Assam' campaign emptied Sivasagar's markets of roughly 500 Bengali-speaking Muslim vendors and day labourers this month, with stalls vandalised on camera and no evidence offered beyond vendors 'looking different.' Police issued notices against intimidation, but organisers say the campaign, backed by the state's wider eviction drive, will continue."
+        },
+        {
+          "headline": "New Rules Let India Deny Entry or Revoke the Stay of Protesting Foreigners and OCI Cardholders",
+          "url": "https://www.thenewsminute.com/news/foreigners-oci-cardholders-face-entry-stay-restrictions-for-joining-protests-in-india",
+          "source": "The News Minute",
+          "blurb": "A new Home Ministry order lets India deny entry or revoke the stay of foreign nationals and OCI cardholders who join protests against the state or its projects. It follows actor Imran Khan's 'leave India' notice after an October protest, and leaves unresolved whether foreign journalists covering a protest could be swept in too."
+        }
+      ],
+      "more": [
+        {
+          "headline": "TVS Motor Heir Sues Father and Brother, Asking If Daughters Are Equal Heirs",
+          "url": "https://www.thenewsminute.com/news/at-the-heart-of-the-tvs-dispute-are-daughters-treated-as-equal-heirs",
+          "source": "The News Minute",
+          "blurb": "TVS Motor heir Lakshmi Venu has sued her father and brother in Madras High Court, saying a trust restructuring would leave her 5% of family assets against his 95%."
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "A Suspected US Strike in Iraq Kills an Iranian-Aligned Commander and Three Iranian Advisers",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+          "source": "Al Jazeera",
+          "blurb": "A drone strike on a highway in southern Iraq killed four people, including a Kataib Hezbollah commander and three Iranian nationals, in an attack Axios attributes to the United States; Washington has not confirmed it. Iraq's prime minister called it a 'flagrant violation' of sovereignty and ordered an investigation, while Tehran protested its failure to protect Iranian citizens abroad."
+        },
+        {
+          "headline": "Iran Hits a US Missile Site in Kuwait, Its Fourth Strike on the Country Since November",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+          "source": "Al Jazeera",
+          "blurb": "Iran's Revolutionary Guard said it fired on a US Patriot missile site at a Kuwaiti airbase, retaliating for what it called a failed US strike inside Iran — the fourth such attack on Kuwait since November. Kuwait condemned the strikes and said its air defences intercepted them, as the IRGC separately vowed to soon break the US naval blockade of Iran's ports."
+        },
+        {
+          "headline": "A Jailed Azerbaijani Journalist Dies in Custody, the Third Political Prisoner in a Year",
+          "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe",
+          "source": "Al Jazeera",
+          "blurb": "Natig Javadli, a Meydan TV reporter jailed for two years on charges he and colleagues call retaliation for exposing corruption, died in a Baku pre-trial detention centre after officials denied a request to place him under house arrest despite his health complaints. He is the third Azerbaijani political prisoner to die in custody within just over a year."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Australia Calls Up a Third-Choice Spinner as Injuries Pile Up Before the Boxing Day Test",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/spinner-added-to-australia-squad-for-melbourne-test",
+          "source": "ICC",
+          "blurb": "Australia has called up off-spinner Todd Murphy, preferred over the more experienced Nathan Lyon, for the Boxing Day Test in Melbourne after injuries felled two front-line spinners and New Zealand took a 1-0 series lead in Adelaide. Batter Sam Konstas will travel as cover, with Matthew Renshaw and Alex Carey still being monitored for fitness."
+        },
+        {
+          "headline": "New Zealand Adds Mitchell Santner for the Boxing Day Test After Breaking a 15-Year Drought",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test",
+          "source": "ICC",
+          "blurb": "New Zealand has added all-rounder Mitchell Santner, recovered from a broken hand, to its squad for the Boxing Day Test at the MCG, dropping spinner Ajaz Patel to make room. The Black Caps' 77-run win in Adelaide broke a 15-year drought against Australia and moved them to second in the World Test Championship table."
+        },
+        {
+          "headline": "Mandhana and Matthews Reclaim the Top of the Women's ODI Rankings",
+          "url": "https://www.icc-cricket.com/news/two-new-no-1s-crowned-following-massive-update-to-rankings",
+          "source": "ICC",
+          "blurb": "A sweeping ICC ratings update crowned two new ODI No.1s: India's Smriti Mandhana reclaimed the batting top spot after 106 runs in two matches against South Africa, and West Indies' Hayley Matthews returned to the all-rounder summit for the first time since 2023 on the strength of her form against Pakistan."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "'Dune: Part Three' Closes the Trilogy With Spectacle, Not Always Substance",
+          "url": "https://www.wbur.org/news/2026/12/16/dune-part-three-film-review",
+          "source": "WBUR",
+          "blurb": "Denis Villeneuve closes his Dune trilogy by adapting Herbert's Dune Messiah, following a paranoid, tyrannical Paul Atreides nineteen years on; critic Sean Burns calls the gorgeously strange first hour the film's best stretch, with Robert Pattinson's shapeshifting Scytale a highlight. He finds the back half sentimental and spatially muddled, more graduation for its young cast than a satisfying close."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "After a Mine Blast Killed Them, Families Refuse the Bodies Without a Promise of Jobs",
+        "url": "https://www.millenniumpost.in/bengal/six-dna-matched-victims-families-refuse-bodies-demand-govt-jobs-687877",
+        "source": "Millennium Post",
+        "blurb": "Families of six miners killed in Bengal's Chinakuri mine blast refused to take their bodies for a day, holding out until officials promised each household a government job."
+      },
+      {
+        "headline": "Kumartuli's Idol-Making Tradition Wins a GI Tag, a Shield Against Knockoffs",
+        "url": "https://www.millenniumpost.in/bengal/kumartulis-centuries-old-idol-making-tradition-gets-gi-tag-687821",
+        "source": "Millennium Post",
+        "blurb": "Kumartuli's centuries-old idol-making tradition won a Geographical Indication tag, a legal shield artisans hope will stop idols made elsewhere from trading on its name."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Just Back From Scotland, With a Ghost Story",
+        "url": "https://www.afar.com/magazine/a-mother-daughter-trip-to-scotlands-castles",
+        "source": "Afar",
+        "blurb": "A daughter took her mother on a long-promised tour of Scotland's castles, capped by an unsettling night at Edinburgh's Witchery hotel, built where women were once executed as witches."
+      },
+      {
+        "headline": "A Thumb-Sized Shrew Is the First New US Land Mammal Named in 88 Years",
+        "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+        "source": "Mongabay",
+        "blurb": "Scientists have described a thumb-sized shrew found only in Colorado's San Juan Mountains — the first new US land mammal identified from fresh specimens in 88 years, and possibly critically endangered."
+      }
+    ],
+    "happy": {
+      "headline": "The Three-Week Christmas Summit That Forged the Wartime Alliance",
+      "url": "https://www.smithsonianmag.com/history/winston-churchill-desperately-wanted-wartime-meeting-FDR-got-their-three-week-christmas-summit-changed-trajectory-war-180989842/",
+      "source": "Smithsonian Magazine",
+      "blurb": "On December 22, 1941 — 85 years ago today — Churchill arrived in Washington for three weeks at the White House, forging the wartime alliance with Roosevelt that reshaped the war."
+    },
+    "tech_top": [
+      {
+        "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6, With a New 3D-Modeling Tool",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "source": "TechCrunch",
+        "blurb": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with gains in coding, spatial reasoning and document reading, plus a new 3D Build tool that lets users generate and export editable models. The company delayed Opus 5.6's launch to tighten biology safeguards, and both models now redirect sensitive cybersecurity and pretraining-research requests to older versions.",
+        "pm_note": "A model upgrade that ships with new refusal categories, not just new capabilities, is a reminder that safety classifiers are now a product surface to test alongside features."
+      },
+      {
+        "headline": "Congress Sends AI Chip Export Controls to Trump's Desk, Salvaged From the Dead Defense Bill",
+        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "source": "CNBC",
+        "blurb": "The House voted 331-0 to send AI chip export-control bills to Trump's desk, a day after the Senate passed them unanimously — splitting the measures off the defense bill that then failed in Congress for the first time in 65 years. The push gained steam after revelations about Nvidia CEO Jensen Huang's ties to a Chinese chip-smuggling suspect.",
+        "pm_note": "Export compliance is becoming its own product requirement — the Chip Security Act would mandate diversion-detection mechanisms built into hardware, not just paperwork at the point of sale."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "AT&T to Pay $59 Million Over Two Breaches That Exposed Nearly Every Customer",
+        "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+        "source": "TechCrunch",
+        "blurb": "AT&T will pay $59 million to settle claims it failed to protect customer data in two 2024 breaches exposing tens of millions of accounts, including 39 million Social Security numbers."
+      },
+      {
+        "headline": "Amazon Lets an AI Agent Browse Its Catalog — but Hands Off to Alexa to Check Out",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "source": "TechCrunch",
+        "blurb": "Amazon struck a deal letting AI agent Instinct browse its catalog, but checkout still hands off to Alexa — what TechCrunch calls lead generation, not real agentic commerce."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Agentic commerce",
+        "text": "AI agents that shop or transact on a user's behalf. Amazon's deal with Instinct shows today's limit: agents can browse and recommend, but platforms still want a human — or their own assistant — closing the sale."
+      },
+      {
+        "term": "Export control enforcement",
+        "text": "Rules restricting chip and equipment sales to adversary nations only work if violations can be caught after the sale. The new Chip Security Act would require detection mechanisms built into the hardware itself, shifting enforcement from paperwork to the chips."
+      }
+    ],
+    "science": [
+      {
+        "headline": "SpaceX Catches a Starship Booster at the Tower for the First Time",
+        "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "SpaceX's Starship flew its 16th test flight Monday, reaching orbit and deploying 24 Starlink satellites before its booster became the first to be caught back at the launch tower after returning from space. The upper stage attempts its own pad catch Tuesday; NASA's administrator called the milestone 'undeniable progress' toward the Artemis lunar program, which partly depends on Starship."
+      },
+      {
+        "headline": "A Titanium Catalyst Turns Old Polyester Back Into Reusable Raw Chemicals",
+        "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Researchers in Japan built a titanium catalyst that breaks down PET bottles and polyester fabric using only alcohols, no added acid or base, recovering reusable raw chemicals while leaving blended cotton intact. The team used the recovered material to make new polymers — a textile-to-textile recycling loop that could cut virgin plastic demand."
+      },
+      {
+        "headline": "A Giant Triceratops Skeleton Shows Why Healthy Adults Were Risky Prey for T. Rex",
+        "url": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "A newly studied Triceratops skeleton named Willard, among the largest ever found at up to 13 tonnes, shows a build suited to brute strength over speed — and researchers say a healthy adult this size would have been a genuinely dangerous opponent even for the largest Tyrannosaurus rex."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Rethinking Global Capitalism to See Asia's Role",
+        "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+        "source": "Aeon",
+        "blurb": "Historian Sven Beckert argues that Western accounts of capitalism, from Weber to Marx, wrongly cast Asia as static while Europe industrialised. Merchant networks in Aden, Surat and Hangzhou built credit and financial institutions well before European industrial capitalism, he argues, and colonialism's extraction — not Asian passivity — explains the gap that decolonisation has since narrowed."
+      },
+      {
+        "headline": "The Vindication of Ernst Mach?",
+        "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+        "source": "Aeon",
+        "blurb": "Katharine Mullen revisits a 1908 feud between Ernst Mach, who held that physics should describe only observation, and Max Planck, who insisted reality exists independent of observers. Planck seemed to win in his lifetime, but Bell's theorem experiments — later Nobel-winning — vindicated Mach's observer-centred picture, a consequence physicists still haven't fully absorbed."
+      },
+      {
+        "headline": "AI Is a Good Scientific Tool — No More, But Also No Less",
+        "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+        "source": "Aeon",
+        "blurb": "Philosopher Gregor Greslehner argues AlphaFold, often called AI's greatest scientific win, didn't actually solve the protein-folding problem it's credited with — it predicts shapes without explaining how or why sequences fold that way, and struggles outside well-defined cases. His conclusion: AI remains a genuinely useful scientific tool, no more and no less."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Eurocentrism in economic history",
+        "text": "The habit of writing capitalism's story as something invented in Europe and exported elsewhere — which can make non-European institutions that predate or rival it, like Asian merchant credit networks, disappear from the account entirely."
+      },
+      {
+        "term": "Bell's theorem",
+        "text": "A result showing no theory with 'hidden variables' fixed in advance can reproduce quantum mechanics' predictions, confirmed experimentally and Nobel-recognised in 2022. It rules out a tidy observer-independent reality lurking beneath quantum measurements."
+      }
+    ]
+  }
+}
