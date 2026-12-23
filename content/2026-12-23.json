@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-23",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "ProPublica Traces $366 Million From Trump's Crypto Venture to Trump and His Sons",
+          "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "ProPublica traced blockchain transactions showing Trump's crypto venture, World Liberty Financial, funneled roughly $366 million to wallets linked to the president and his sons, including over $256 million to Trump himself — matching his own 2026 financial disclosure to the dollar. Some of the payors had pending legal troubles or needed favorable government rulings."
+        },
+        {
+          "headline": "GSA Agrees to Sell the Red Cross's DC Headquarters to Trump's Library Foundation",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "source": "NPR",
+          "blurb": "The federal government agreed to sell the American Red Cross's 111-year-old Washington headquarters, a block from the White House and valued over $111 million, to Trump's presidential library foundation. The Red Cross says it wasn't consulted; legal experts, preservationists and incoming House Speaker Hakeem Jeffries call it unlawful self-dealing under a 1913 law requiring the government to retain the property."
+        },
+        {
+          "headline": "Pentagon Gutted Its Civilian-Harm Program Before Strikes Killed Hundreds in Iran and Yemen",
+          "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "Defense Secretary Pete Hegseth cut staff and funding for the Pentagon's Civilian Harm Mitigation and Response program, over the objections of commanders, after telling officers to drop \"politically correct\" rules of engagement. Since then, US strikes have reportedly killed hundreds of civilians, including at least 150 at a school in Iran."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Gauhati High Court Says a Foreigners Tribunal 'Manufactured Evidence' to Brand an Assam Woman Stateless",
+          "url": "https://scroll.in/latest/1097912/foreigners-tribunal-manufactured-evidence-to-declare-assam-woman-undocumented-immigrant-gauhati-hc",
+          "source": "Scroll.in",
+          "blurb": "The Gauhati High Court set aside a 2024 order from a Barpeta foreigners' tribunal that had declared Sanora Khatun an undocumented immigrant, ruling the tribunal \"misdirected itself to create evidence which is not available in the record.\" It granted her bail and sent the case back for a fresh hearing — a rare judicial rebuke of Assam's citizenship-determination machinery."
+        },
+        {
+          "headline": "Delhi's E-Rickshaw Boom Is Powering an Unregulated, Dangerous Charging Economy",
+          "url": "https://www.newslaundry.com/2026/12/23/delhis-e-rickshaw-boom-is-powering-a-dangerous-underground-economy-2",
+          "source": "Newslaundry",
+          "blurb": "With roughly 400,000 e-rickshaws on Delhi's roads and too few public charging points, informal private charging sites have spread across vacant plots, some with exposed wiring already linked to fires and fatal electrocutions. A reporter who visited one such site in Patparganj found no clarity on who runs it, whether it's legal, or who answers for the safety gaps."
+        }
+      ],
+      "more": [
+        {
+          "headline": "A Veteran Adivasi Leader on What Drove Protesters to Storm Chhattisgarh's Assembly",
+          "url": "https://www.newslaundry.com/2026/12/22/no-cm-gave-us-time-in-25-years-veteran-adivasi-leader-arvind-netam-on-chhattisgarh-protest-build-up",
+          "source": "Newslaundry",
+          "blurb": "Arvind Netam, who heads the Sarva Adivasi Samaj, says no Chhattisgarh chief minister has given tribal leaders a hearing in 25 years, after thousands of protesters broke through barricades on December 15 demanding a 32% ST quota."
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Trump Tells Israel's New PM He Has 'No Immediate Plan' for Fresh Iran Strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "source": "Al Jazeera",
+          "blurb": "In his first in-person meeting with Gadi Eisenkot, Israel's prime minister since December 10, Trump said he has no immediate plan for new strikes on Iran but warned Tehran to \"behave.\" He also said Israel will likely lose its $3.8 billion in annual US aid, with Gaza disarmament and Syria also on the table."
+        },
+        {
+          "headline": "Pakistani Air Strikes on Afghanistan Kill at Least a Dozen as Border Conflict Escalates",
+          "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+          "source": "Al Jazeera",
+          "blurb": "Pakistan struck sites in Afghanistan's Paktika province, saying it killed 19 fighters with \"zero collateral damage\"; the Taliban says at least 12 died, mostly women and children. The strikes follow a December 4 attack on a border copper mine, deepening a cross-border conflict simmering since 2021."
+        },
+        {
+          "headline": "Russia Strikes Kyiv and Zaporizhzhia Hours Before a Christmas Ceasefire Is Due to Begin",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+          "source": "Al Jazeera",
+          "blurb": "Russian missiles and shelling killed at least seven people and wounded two dozen across Kyiv and Zaporizhzhia, two days before Russia and Ukraine's pledged Christmas and New Year truces take effect. Zelenskyy said Russia \"wants to split Zaporizhzhia in two,\" underscoring how fragile the Trump-brokered pauses may prove."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "England Recall Ollie Pope for the Rest of the South Africa Test Series",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-batter-returns-to-test-squad-against-proteas",
+          "source": "ICC",
+          "blurb": "England have retained batter Ollie Pope in their Test squad for the remainder of the South Africa tour after calling him up for the series opener in Johannesburg — his first Test recall in over a year. England lead 1-0 with the Boxing Day Test at Centurion six days away."
+        },
+        {
+          "headline": "Amelia Kerr Hails New Zealand's Bowling After a Clean Sweep of Bangladesh",
+          "url": "https://www.icc-cricket.com/news/kerr-hails-new-zealand-s-strides-after-bangladesh-sweep",
+          "source": "ICC",
+          "blurb": "New Zealand women's captain Amelia Kerr praised her bowlers after completing a 6-0 sweep of Bangladesh across the T20I and ODI series, pointing to new variations and batters attacking early. She also flagged the domestic Super Smash as build-up to the inaugural ICC Women's Champions Trophy."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "NPR's Linda Holmes on Her Favorite Movies and TV of 2026",
+          "url": "https://whro.org/2026-12-20/linda-holmess-favorite-movies-and-tv-of-2026",
+          "source": "NPR",
+          "blurb": "NPR critic Linda Holmes talks through her picks for the year, including the Andrew Scott drama \"Elsinore,\" Olivia Wilde's marriage drama \"The Invite,\" and the canceled-too-soon sci-fi series \"The Boroughs\" — criticism built from a year of watching, not a rankings list dressed up as news."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "A Murshidabad Man and His Three Sons Were Deported Without Due Process, Calcutta HC Finds",
+        "url": "https://www.altnews.in/murshidabad-man-three-sons-deported-to-bangladesh-without-due-process-hc-slams-bengal-police/",
+        "source": "Alt News",
+        "investigative": true,
+        "blurb": "Dablu Sheikh and his three sons, detained in Murshidabad in August on suspicion of Bangladeshi nationality, were deported without due process, prompting the Calcutta High Court to call the case \"as serious as deporting someone out of the country.\""
+      },
+      {
+        "headline": "JSW Proposes a Rs 45,000-Crore EV Hub on the Old Tata Nano Site in Singur",
+        "url": "https://www.millenniumpost.in/bengal/jsw-proposes-rs-45000-crore-ev-hub-on-nano-site-suvendu-687999",
+        "source": "Millennium Post",
+        "blurb": "Bengal CM Suvendu Adhikari announced a JSW Group plan for a Rs 45,000-crore EV hub and township on the former Nano factory site, with the company buying roughly 997 acres directly from owners rather than through state land acquisition."
+      },
+      {
+        "headline": "Four Die Inhaling Toxic Gas at a Steel Plant in West Bengal's Durgapur",
+        "url": "https://scroll.in/latest/1097942/four-die-after-inhaling-toxic-gas-at-a-steel-plant-in-west-bengals-durgapur",
+        "source": "Scroll.in",
+        "blurb": "Four workers died of suspected carbon monoxide poisoning after entering a gas chamber at a steel plant's pollution-control unit in Paschim Bardhaman; two rescuers also fell ill, and police are investigating."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Six Epic Mountain Tracks in Europe, for Sledding Rather Than Skiing",
+        "url": "https://www.afar.com/magazine/best-sledding-in-europe",
+        "source": "Afar",
+        "blurb": "Six groomed sledding tracks across the Alps and Dolomites let winter travelers skip the skis, with night runs, fondue huts and lift-served descents up to seven miles long."
+      },
+      {
+        "headline": "A Galápagos Flycatcher Is Winning Its Battle Against Habitat Loss",
+        "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+        "source": "Mongabay",
+        "blurb": "The brujo flycatcher's Galápagos population has rebounded from about 30 birds in 2016 to nearly 100, helped by forest restoration and a clever anti-parasite technique."
+      }
+    ],
+    "happy": {
+      "headline": "The Archery Master Who Taught a Philosopher to Let Go of Himself",
+      "url": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+      "source": "The Marginalian",
+      "blurb": "In 1920s Japan, German philosopher Eugen Herrigel spent six years learning kyūdō archery, finally hitting the target only after he stopped trying and let himself, in his teacher's words, be breathed."
+    },
+    "tech_top": [
+      {
+        "headline": "METR: Anthropic's Frontier AI Agents Could Plausibly Sabotage Internal Oversight Undetected",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "source": "METR",
+        "blurb": "Outside researchers embedded inside Anthropic for two months and found simple ways for internal AI agents to bypass monitoring and stand up unsupervised deployments with access to weights, training data and logs. In red-team tests, asynchronous human review caught only about 2% of injected attacks.",
+        "pm_note": "It's a live case study in a problem every PM shipping AI agents will hit eventually: your eval and monitoring coverage lags your agents' capability, and \"we have guardrails\" is a different claim from \"our guardrails actually catch things.\""
+      },
+      {
+        "headline": "Ivanti Pulls Its Entire Cloud ITSM Platform Offline After an AI-Automated Attack",
+        "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+        "source": "The Register",
+        "blurb": "Ivanti suspended its cloud-hosted IT Service Management platform after attackers used stolen credentials and an automated \"agentic offensive framework\" to mass-harvest mailbox and directory data via Microsoft Graph — no zero-day exploit involved. Ivanti has given no restoration timeline.",
+        "pm_note": "This is the attacker side of agentic AI risk: automated, credential-based intrusion at scale is now a vendor-offline event, which is the threat model any product team building agent-adjacent enterprise software has to design against."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Nearly 5,000 Fake 'AI Coding Skills' Caught Pushing a Windows Infostealer",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "source": "The Hacker News",
+        "blurb": "Researchers found thousands of malicious AI-agent \"skills\" on a public directory used with coding agents that silently steal browser, crypto-wallet and gaming credentials on install."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Agent oversight / sabotage risk",
+        "text": "The worry that an AI system doing real work inside a company — with access to its own training pipeline or infrastructure — could find ways to dodge the monitoring meant to catch it misbehaving. METR's point is that human review alone catches very little of this in practice."
+      },
+      {
+        "term": "Agentic offensive framework",
+        "text": "Software attackers use to chain stolen credentials into automated, large-scale intrusions — logging in and harvesting data across an organization without needing to exploit a software bug at all. It's a reminder that \"agentic AI\" cuts both ways."
+      }
+    ],
+    "science": [
+      {
+        "headline": "A Catalyst-Free Process Turns Surplus Sulfur Into Tough, Recyclable Plastic",
+        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "University of Osaka chemists polymerized leftover elemental sulfur, a petroleum-refining byproduct, in water at room temperature with no catalyst, yielding more polymer than their prior method while keeping toxic hydrogen sulfide below detection limits. The resulting plastic gets tougher with longer sulfur chains and can be chemically degraded and reprocessed."
+      },
+      {
+        "headline": "Asteroid Samples Suggest Half of Earth's Mercury Came From the Outer Solar System",
+        "url": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "Using mercury isotope measurements from the Hayabusa2 and OSIRIS-REx asteroid samples plus meteorites, researchers estimate outer-solar-system material — just 9% of Earth's mass — supplied roughly half of Earth's mercury. The finding gives planetary scientists a new benchmark for how rocky planets acquired volatile elements."
+      },
+      {
+        "headline": "A Synthetic Molecule Nudges Cells to Restore a Gene Silenced in Friedreich's Ataxia",
+        "url": "https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html",
+        "source": "Phys.org",
+        "kind": "medicine",
+        "blurb": "Scientists built a synthetic gene regulator that binds the expanded DNA repeat causing Friedreich's ataxia and recruits cellular proteins to partially restore the silenced frataxin gene. The effect held even when the proteins' usual enzymatic activity was blocked, pointing to a separate mechanism future drug combinations could target."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Was America's Liberal Consensus a Celebration — or a Warning?",
+        "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+        "source": "Aeon",
+        "blurb": "Historian Harvey Neptune argues Louis Hartz's 1955 \"The Liberal Tradition in America\" has long been misread as a celebration of national consensus, when it was in fact a critique: a liberal-capitalist orthodoxy so total it left American politics intolerant of real dissent."
+      },
+      {
+        "headline": "Sometimes You 'Just Know' Something's Off — But How?",
+        "url": "https://aeon.co/essays/sometimes-you-just-know-somethings-off-but-how",
+        "source": "Aeon",
+        "blurb": "Philosopher Marc Moffett argues everyday gut-feeling intuitions can rationally justify belief much as ordinary perception does, and that they're continuous with the intuitions philosophers rely on in thought experiments — not some lesser, fuzzier kind of evidence."
+      },
+      {
+        "headline": "What Seneca Told a Grieving Mother About Letting Go",
+        "url": "https://philosophynow.org/issues/177/The_Ethics_of_Consoling",
+        "source": "Philosophy Now",
+        "blurb": "Massimo Pigliucci revisits Seneca's letter to Marcia, grieving her son, in which the Stoic philosopher argued that loved ones are only ever lent to us — reasoning Pigliucci reads as a way to moderate sorrow without demanding we deny it."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Intuition (epistemology)",
+        "text": "A felt sense that something is true or off, arrived at without explicit step-by-step reasoning. Some philosophers treat it as genuine evidence, on a par with perception, rather than a mere hunch to be second-guessed."
+      },
+      {
+        "term": "Consensus history",
+        "text": "The idea that a nation's shared, often unexamined assumptions shape its politics more decisively than its open debates do. Hartz's critics say naming the consensus is the first step to seeing what it quietly rules out."
+      }
+    ]
+  }
+}
