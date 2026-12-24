@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-24",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Whistleblower Alleges Trump Officials Steered $1 Billion in Deportation Contracts to a Donor",
+          "url": "https://www.motherjones.com/politics/2026/12/dhs-salus-whistleblower-deportation/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "A 32-page disclosure sent to incoming Oversight chair Robert Garcia alleges that Salus Worldwide Solutions won more than $1 billion in DHS deportation contracts through ties to Kristi Noem, Corey Lewandowski and Stephen Miller, including a scheme in which Lewandowski allegedly arranged a $108 million jet sale to DHS. DHS calls the contracts legacy decisions from prior leadership; the named officials deny wrongdoing, and Garcia has given DHS until December 31 to turn over records."
+        },
+        {
+          "headline": "An NYPD Counterterrorism Detective Is Investigating a Man Over a Parade Protest Banner",
+          "url": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+          "source": "The Intercept",
+          "investigative": true,
+          "blurb": "Samuel Becker was arrested for hanging a banner reading \"no forgiveness for genocide\" along the Macy's Thanksgiving Day Parade route, then learned a terrorism detective had been assigned to his case days after Mayor Mamdani announced the NYPD was disbanding its Strategic Response Group. Civil liberties lawyers say the case tests whether that reform actually stops counterterror tools from being turned on political speech."
+        },
+        {
+          "headline": "Federal Judge Halts Trump Administration's Bid to Deport 4,400 Somali Refugees",
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+          "source": "Al Jazeera",
+          "blurb": "A Boston judge issued an emergency stay blocking Secretary of State Marco Rubio's order to deport more than 4,400 Somali refugees without green cards by February 15, after advocacy groups sued arguing the government cannot expel an entire nationality without individual review. Stephen Miller called the ruling wrong and said on X that \"the 'refugees' will go back.\""
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Anti-Corruption Group Alleges Tamil Nadu Lost ₹4,155 Crore in Rigged Paddy Transport Contracts",
+          "url": "https://www.thenewsminute.com/tamil-nadu/ngo-arappor-alleges-rs-4155-crore-loss-in-tn-paddy-transport-contracts-from-2020-2023",
+          "source": "The News Minute",
+          "investigative": true,
+          "blurb": "Arappor Iyakkam has asked Tamil Nadu's anti-corruption directorate to investigate two firms that allegedly overbilled the state civil supplies corporation for paddy transport from 2020-23, despite reporting a fraction of the turnover the tender required and subcontracting the actual trucking to local owners. The NGO says the firms funneled over ₹700 crore to companies linked to a sitting DMK MP's associates."
+        },
+        {
+          "headline": "A Gurugram High-Rise Fire Killed One Resident. The Chief Minister Visited and Took No Questions.",
+          "url": "https://www.newslaundry.com/2026/12/24/gurugram-fire-a-cms-visit-no-questions-taken-and-a-high-rise-still-worried-about-safety",
+          "source": "Newslaundry",
+          "blurb": "Farhana Khan died jumping from the 16th floor of ILD Grand after fire alarms and sprinklers reportedly failed and the fire department took up to an hour to arrive, despite residents' repeated safety complaints to the builder beforehand. CM Nayab Singh Saini promised inspections and new equipment but took no questions, while residents ask how occupancy certificates were issued at all."
+        }
+      ],
+      "more": [
+        {
+          "headline": "NHRC's Full Bench Overturns Order Requiring Parental Consent for Non-Christian Students at Christmas Events",
+          "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/",
+          "source": "Alt News",
+          "blurb": "India's human rights body overturned a single member's order on parental consent before non-Christian students join school Christmas events, calling it overreaching and risky this close to the holiday."
+        },
+        {
+          "headline": "Allahabad HC Lets Wire Editor Siddharth Varadarajan Travel Abroad Without Trial Court Permission",
+          "url": "https://www.newslaundry.com/2026/12/24/ayodhya-firs-hc-allows-siddharth-varadarajan-to-travel-abroad-without-trial-courts-permission",
+          "source": "Newslaundry",
+          "blurb": "The court eased bail conditions in a six-year-old Ayodhya case over a 2020 tweet, letting the journalist travel with a week's notice instead of seeking permission each time."
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Iran Claims It Destroyed Two US Drones as Tankers Burn in the Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+          "source": "Al Jazeera",
+          "blurb": "Iran's Revolutionary Guard says it destroyed a US unmanned surface vessel and shot down an MQ-9 drone near the Strait of Hormuz, where it says three oil tankers caught fire after hitting naval mines. The claims are unconfirmed by Washington, but mark a sharp escalation in a war that has already disrupted Gulf shipping for weeks."
+        },
+        {
+          "headline": "US and China Extend Their Trade Truce by Six Months",
+          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+          "source": "Reuters",
+          "blurb": "Washington and Beijing pushed their tariff truce to July 10, 2027, keeping US tariffs on Chinese goods capped at 30% and China's at 10%, after Trump and Xi left this month's G20 without a deal. Both sides cited the need for stability even as they remain at odds over AI chip export controls."
+        },
+        {
+          "headline": "SpaceX Admits It Deliberately Slowed Starlink in Ukraine, Straining Ties With Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "source": "Al Jazeera",
+          "blurb": "SpaceX confirmed it capped Starlink speeds in Ukraine in October, saying its US Air Force contract bars military drone use, even as Kyiv says the slowdown made its drones too slow to intercept Russian jet-powered ones. Ukraine disputes the justification, and Democrats plan to investigate once they control Congress in January."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "South Africa Lose Fast Bowler Lungi Ngidi for the Rest of the England Series",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/proteas-lose-key-pace-option-for-remainder-of-england-series",
+          "source": "ICC",
+          "blurb": "Ngidi, making his first Test return since the 2025 WTC final, has been ruled out of the remaining two Tests after failing to recover from a viral infection. The Proteas, already 1-0 down after a 218-run defeat at the Wanderers, now head into the Boxing Day Test at Centurion without him."
+        },
+        {
+          "headline": "Ravindra Praises a 'Super Calm' Latham Before His 100th Test, With New Zealand 1-0 Up",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/ravindra-lauds-super-calm-latham-ahead-of-melbourne-milestone",
+          "source": "ICC",
+          "blurb": "New Zealand lead Australia 1-0 after a 77-run win in Adelaide and head into Tom Latham's 100th Test, the Boxing Day match in Melbourne, sitting second in the World Test Championship table. Rachin Ravindra praised his captain's composure but cautioned it's too early to talk about a series win."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Drag Star Alaska Thunderfuck Brings Camp and Chaos to Mary Todd Lincoln in 'Oh, Mary!'",
+          "url": "https://www.wbur.org/news/2026/12/23/oh-mary-emerson-colonial-theatre-review",
+          "source": "WBUR",
+          "blurb": "Cole Escola's Tony-winning comedy, with RuPaul's Drag Race alum Alaska Thunderfuck playing a restless, cabaret-loving Mary Todd Lincoln, runs at Boston's Emerson Colonial through January 3 on its national tour. Critic Jacquinn Sinclair calls the 80-minute show brisk and strongly cast, though its camp and slapstick won't suit history purists."
+        },
+        {
+          "headline": "At 150, the Secretive Harvard Lampoon Still Won't Chase Short-Form Video",
+          "url": "https://www.wbur.org/news/2026/12/23/150-harvard-lampoon",
+          "source": "WBUR",
+          "blurb": "One of the world's longest-running humor magazines, whose mock-Flemish Harvard Square castle bans cameras and counts John Updike and Conan O'Brien among its alumni, marks 150 years still printing on paper and parodying The Hollywood Reporter. Its student editors say the century-and-a-half-old joke doesn't need a TikTok account to survive."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Truck Crushes School Van in Bengal's Nadia District, Killing Two Children and the Driver",
+        "url": "https://www.millenniumpost.in/bengal/nadia-3-killed-17-students-injured-as-trucks-crush-school-van-driver-held-688149",
+        "source": "Millennium Post",
+        "blurb": "A speeding truck crushed a school van pinned against a stopped vehicle on a narrowed, flyover-construction-hit stretch of NH-12 in Kaliganj, killing two children and the driver and injuring 17."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "United Launches the First Direct US-Canada Flights to Japan's Snow Capital, Sapporo",
+        "url": "https://www.afar.com/magazine/united-airlines-first-flights-to-sapporo-japan-take-off",
+        "source": "Afar",
+        "blurb": "United's new nonstop route gives North American travelers direct access to Hokkaido's ski country for the first time, skipping the usual Tokyo connection during peak snow season."
+      },
+      {
+        "headline": "Inside Tasmania's Grove of Giants, Where a Photography Campaign Saved 150 Eucalypts From Logging",
+        "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+        "source": "Mongabay",
+        "blurb": "A Tasmanian nonprofit's photography campaign to document the Grove of Giants, home to over 150 blue-gum eucalypts above 80 meters tall, got the stand pulled from state logging plans in 2023."
+      }
+    ],
+    "happy": {
+      "headline": "An Astronaut, a Century of Polar Explorers, and the Same Cure for Despair",
+      "url": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
+      "source": "The Marginalian",
+      "blurb": "Astronaut Chris Hadfield, marveling anew on each of 1,650 orbits, and Arctic explorers a century earlier both found the same antidote to despair: widening the view until wonder returns."
+    },
+    "tech_top": [
+      {
+        "headline": "Sam Altman Calls for a New Federal Agency to Regulate the Most Powerful AI Models",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI's CEO argues \"models are now smarter than people in some important ways\" and wants a dedicated regulator to impose capability limits and safety-case requirements on the most powerful AI labs, with those limits allowed to rise as human capabilities do. Anthropic's Dario Amodei and xAI's Elon Musk have each separately argued frontier AI development needs to slow.",
+        "pm_note": "Regulation built around capability thresholds rather than use cases is a structurally different bet than the EU's risk-based approach — worth tracking, since it would change what \"compliant\" means for any product built on a frontier model."
+      },
+      {
+        "headline": "Cloudflare Says Calls for Help With AI-Driven Cyberattacks Jumped 3,000% This Month",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "source": "TechCrunch",
+        "blurb": "Cloudflare's incident-response unit says requests for help have surged 3,000% since December 1, as attackers use autonomous \"agentic offensive frameworks\" to move through campaigns far faster than humans can. The attacks increasingly target staging and test environments, which usually get far less monitoring and access control than production systems.",
+        "pm_note": "Staging and QA environments are usually an afterthought in security reviews — a concrete reason to budget production-grade access control for them now, before an agentic attacker finds that gap for you."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Tesla Delivers Its First Cybercab to a Private Owner, While Regulators Still Investigate It",
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "source": "TechCrunch",
+        "blurb": "Tesla sold its steering-wheel-free, two-seat robotaxi to an Austin owners'-club member for $29,990 plus a $299 monthly fee, restricted to approved robotaxi zones, even as NHTSA investigates whether the Cybercab meets federal vehicle safety standards."
+      },
+      {
+        "headline": "Palo Alto Networks to Buy Israeli AI Security Startup Terra for About $550 Million",
+        "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+        "source": "CTech",
+        "blurb": "Terra Security's AI agents simulate cyberattacks to continuously test a company's apps, APIs and cloud infrastructure, and will be folded into Palo Alto's Cortex platform once the deal closes next year."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Capability-based AI regulation",
+        "text": "An oversight approach that doesn't regulate every AI system, only the most powerful ones, imposing limits once a model crosses certain capability thresholds — the model Sam Altman is now asking the US government to adopt."
+      },
+      {
+        "term": "Shadow IT",
+        "text": "Servers, test environments and old subdomains a company forgot it still runs — exactly the under-monitored targets Cloudflare says AI-driven attacks are now finding first."
+      }
+    ],
+    "science": [
+      {
+        "headline": "A Simple Chilling Trick Could Cut the Energy Cost of Capturing CO2",
+        "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Yokohama National University chemists found that cooling CO2-loaded amine solutions with a splash of tetrahydrofuran locks the gas into ice-like crystals that turn visibly blue. Because releasing captured CO2 normally means heating large volumes of water, trapping it as a solid first could cut the energy cost of industrial carbon capture, though the savings haven't yet been measured."
+      },
+      {
+        "headline": "JWST Finds Massive Galaxies That Had Already Stopped Making Stars Before the Universe Turned One",
+        "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "Using JWST's MINERVA survey, astronomers spotted two candidate galaxies, each over 10 billion solar masses, that had essentially quit forming stars less than a billion years after the Big Bang. Together with one previously known example, they suggest such burned-out giants are roughly 100 times more common in the early universe than leading simulations predicted."
+      },
+      {
+        "headline": "Scientists Confirm the First Genuine Pearl From a Living Nautilus",
+        "url": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "DNA testing on a pearl long suspected to come from a chambered nautilus confirmed it, settling claims about nautilus pearls dating back to the early 1700s. Radiocarbon dating placed the pearl's formation in the second half of the 20th century, and X-rays showed natural growth layers with no artificial core — the first scientifically confirmed pearl from any living cephalopod."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Rereading Schopenhauer's Vision of Existence as 'Blind, Raw Striving'",
+        "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+        "source": "Aeon",
+        "blurb": "Schopenhauer argued that beneath the world we perceive lies a single, directionless will to survive, leaving human life oscillating between suffering and boredom, with only art, compassion and ascetic renunciation offering real relief. A commercial failure on publication, The World as Will and Representation went on to shape Nietzsche and Wittgenstein."
+      },
+      {
+        "headline": "Gödel's Incompleteness Theorems Don't Prove There's a Ceiling on What We Can Know",
+        "url": "https://aeon.co/essays/the-century-long-search-for-the-limits-to-knowledge",
+        "source": "Aeon",
+        "blurb": "Gödel's theorems are often read as proof that some mathematical truths can never be established, but philosopher Alexander Gheorghiu argues this misreads them: if truth rests on our practices of proof rather than a fixed, mind-independent realm, each expanded system simply reveals its own next unprovable statement. The limit, on this view, belongs to one edition of mathematics, not to human knowledge itself."
+      },
+      {
+        "headline": "In Praise of the Dilettante, the Restless Amateur Our Specialist Age Distrusts",
+        "url": "https://aeon.co/essays/why-the-dilettante-is-the-anti-hero-of-our-over-optimised-age",
+        "source": "Aeon",
+        "blurb": "Drawing on Goethe, Schiller and Kierkegaard, Jay Miller defends the dilettante who moves between many pursuits for pleasure rather than credentials, arguing that refusing to let any one practice define the self is a form of freedom, not a failure of commitment. It brings little recognition, he concedes, but offers an abundance that narrow specialisation can't."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Will to live",
+        "text": "Schopenhauer's name for the blind, purposeless drive beneath all existence — not a desire for anything in particular, just the raw push to keep existing, which he thought explained why satisfaction never lasts."
+      },
+      {
+        "term": "Mathematical anti-realism",
+        "text": "The view that mathematical truths aren't facts about some eternal abstract realm but are built by our own practices of proof — so a system's unprovable statements are a feature of that system, not a wall around all possible knowledge."
+      }
+    ]
+  }
+}
