@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-27",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "ProPublica Traces $366 Million in World Liberty Crypto Payments to Wallets Linked to Trump and His Sons",
+          "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "ProPublica traced $366 million in crypto payments from the Trump family's World Liberty Financial to wallets linked to Donald Trump and his sons, with over $256 million reaching the president himself. Several payers had pending legal troubles or needed favorable government rulings, and Eric Trump promoted Ether on X within two hours of a major payout. The company and Trump deny wrongdoing."
+        },
+        {
+          "headline": "Lame-Duck Officials Rush Through AI Data Center Permits and Tax Breaks Before Being Replaced",
+          "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+          "source": "The Intercept",
+          "investigative": true,
+          "blurb": "Voters rejected or restricted data centers in 40 of 41 local referendums this November, but outgoing officials in Texas, Georgia, Ohio and Alabama are racing to approve AI data center projects tied to SpaceX, OpenAI and Lambda before incoming officials can curb them. Critics call the timing inappropriate; some officials say statutory deadlines left them no choice."
+        },
+        {
+          "headline": "A New ICE Unit Is Scanning License Plates to Arrest San Francisco Bay Area Drivers on the Spot",
+          "url": "https://www.motherjones.com/politics/2026/12/ice-deportation-traffic-stops-license-plate-scanners-san-francisco-bay-area-arrests-emojis/",
+          "source": "Mother Jones",
+          "investigative": true,
+          "blurb": "Mother Jones reports a new ICE unit in the San Francisco Bay Area scans license plates to arrest drivers on the spot, often without judicial warrants. Agents said supervisors' heart-emoji reactions on an internal channel triggered some arrests, and one man was detained by mistake. A federal judge is reviewing five cases where warrants were signed only after the arrests happened."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "A December 21 Home Ministry Order Bars Foreign Nationals and OCI Cardholders From Protesting in India",
+          "url": "https://www.newslaundry.com/2026/12/26/foreigners-in-india-were-already-self-censoring-now-theres-an-order",
+          "source": "Newslaundry",
+          "investigative": true,
+          "blurb": "A Home Ministry order dated December 21 bars foreign nationals and Overseas Citizen of India cardholders from taking part in protests against the government, with violations risking visa cancellation and deportation. Newslaundry finds many affected people were already self-censoring: journalists face tighter visa and reporting limits, students avoid political posts online, and OCI holders have stopped attending demonstrations."
+        },
+        {
+          "headline": "A Tribal Woman Had to Walk 2 Km With Her Newborn After an Andhra Pradesh Ambulance Left Her Midway",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/ap-tribal-woman-walks-2-km-with-newborn-after-ambulance-drops-her-midway-probe-ordered",
+          "source": "The News Minute",
+          "blurb": "Rajulamma, a 28-year-old tribal woman, had to walk nearly 2 km down a steep ghat road carrying her newborn after an ambulance dropped her midway in Andhra Pradesh's ASR district. Viral photos prompted Chief Minister Chandrababu Naidu to order a probe; hospital officials deny abandonment, though the driver has been removed from duty."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "A Tanker Burns Off Saudi Arabia as Two More Ships Strike Mines in the Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+          "source": "Al Jazeera",
+          "blurb": "A commercial vessel was hit by a projectile off Saudi Arabia on December 27, its engine room struck and a fire breaking out on deck, maritime monitors said. Iranian authorities separately said two more tankers caught fire after hitting sea mines inside the Strait of Hormuz's 'prohibited zone,' extending a months-long campaign that has cut shipping through the strait to a fraction of pre-war levels."
+        },
+        {
+          "headline": "The Dominican Republic Seizes a Cuba-Bound Fuel Shipment as Washington Presses to Oust Havana's Government",
+          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+          "source": "Al Jazeera",
+          "blurb": "The Dominican Republic, backed by US Homeland Security Investigations and Customs and Border Protection, seized 10 containers of diesel — nearly 266,000 litres — from the Comoros-flagged vessel MV Grace as it headed to Cuba. The seizure comes as Cuba faces severe fuel shortages and Trump says he'll decide within weeks whether military action against the island is necessary."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Ravindra's Four-For and Murphy's First Test Wicket on Home Soil Keep the MCG Boxing Day Test Finely Poised",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/mcg-arm-wrestle-has-series-and-race-for-wtc27-final-wide-open",
+          "source": "ICC",
+          "blurb": "Australia were bowled out for 228 at the MCG after Rachin Ravindra took four wickets and Kyle Jamieson three, before Todd Murphy claimed his first Test wicket on home soil. New Zealand reached 109/3 in reply, still 119 behind, as both sides chase a WTC final berth and New Zealand eye their first series win over Australia since 1985."
+        },
+        {
+          "headline": "Temba Bavuma's 84 Isn't Enough as England Close In on a 2-0 Series Lead at Centurion",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/england-take-firm-grip-at-centurion-despite-bavuma-s-grit",
+          "source": "ICC",
+          "blurb": "South Africa were bowled out for 247 on the first day of the second Test at Centurion, with captain Temba Bavuma top-scoring on 84 and Ryan Rickelton adding 43 against England's Ollie Robinson, Dan Lawrence and Jofra Archer. England closed the day at 8/0, 239 behind, already 1-0 up after winning the series opener at the Wanderers."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Critic Sean Burns Calls 2026 a Comeback Year for Cinema, Led by 'The Rivals of Amziah King'",
+          "url": "https://www.wbur.org/news/2026/12/14/best-films-2026-critic-sean-burns",
+          "source": "WBUR",
+          "blurb": "WBUR critic Sean Burns names 2026 a comeback year for cinema, pointing to young audiences flocking back to horror films and repertory screenings. His top pick is 'The Rivals of Amziah King,' a joyful folktale, with 'You Can See Everything' and 'Paper Tiger' also making his list. What sets it apart, he says, is its unabashed, Boston-rooted love of moviegoing itself."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Bengal's Highways Jam as Transport Unions Call a Chakka Jam Over Trucker's Killing in a Disputed Police Encounter",
+        "url": "https://www.millenniumpost.in/bengal/bengal-govt-increases-state-run-buses-amid-private-operators-strike-over-truck-drivers-death-688446",
+        "source": "Millennium Post",
+        "blurb": "Protests over the police 'encounter' killing of truck driver Rubel Sheikh blocked major Bengal highways, and transport unions have called a one-day chakka jam for December 29."
+      },
+      {
+        "headline": "Calcutta HC Petition Seeks a CBI Probe Into the Nadia Police Encounter That Killed a School-Van Crash Suspect",
+        "url": "https://www.millenniumpost.in/bengal/pil-in-hc-seeks-cbi-probe-into-nadia-encounter-688470",
+        "source": "Millennium Post",
+        "blurb": "A public interest petition asks the Calcutta High Court for an independent probe, preferably by the CBI, into the December 25 police killing of Rubel Sheikh at Kaliganj, Nadia."
+      },
+      {
+        "headline": "Thirteen Days After Bengal's Chinakuri Mine Blast, Families Confront ECL Over Slow Dewatering and Stalled Jobs",
+        "url": "https://www.millenniumpost.in/bengal/chinakuri-rescue-families-confront-ecl-over-slow-pace-of-dewatering-about-700-imppl-miners-across-4-mines-seek-ecl-jobs-688474",
+        "source": "Millennium Post",
+        "blurb": "Thirteen days after the Chinakuri mine explosion, dewatering remains slow and around 20 workers are still missing, while roughly 700 contract miners seek re-employment and unpaid wages from ECL."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Ten European Airports Now Let Travelers Book Free Security Time Slots to Skip the Line",
+        "url": "https://www.afar.com/magazine/at-these-europe-airports-you-can-skip-security-lines",
+        "source": "Afar",
+        "blurb": "Europe has no TSA PreCheck, but ten airports, including Amsterdam and Frankfurt, now let travelers book free security time slots to bypass crowded checkpoints."
+      },
+      {
+        "headline": "Nepal's Wild Tiger Count Climbs to an Estimated 429, Mostly in Its Newer National Parks",
+        "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+        "source": "Mongabay",
+        "blurb": "Nepal's wild tiger population has climbed to an estimated 429, concentrated in newer national parks that now offer promising chances to glimpse tigers, leopards and snow leopards alike."
+      }
+    ],
+    "happy": {
+      "headline": "How a Dangerous Bogotá Street Crossing Became a Neighborhood Again, One Coat of Paint at a Time",
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "source": "Reasons to be Cheerful",
+      "blurb": "In Bogotá's San Felipe arts district, community organizer Johanna Morales helped turn a dangerous street crossing into shared public space with paint, planters and barriers, slowing traffic and knitting the block back together."
+    },
+    "tech_top": [
+      {
+        "headline": "North Korean Hackers Are Reportedly Using AI Tools From Google, Anthropic, OpenAI and xAI to Power Social Engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "source": "TechCrunch",
+        "blurb": "A Wall Street Journal report, per TechCrunch, says North Korean hackers behind an FBI-named operation called FaceStealer combined AI tools from Google, Anthropic, OpenAI and xAI with classic social engineering, reportedly compromising at least five Binance employees ahead of a $6.3 billion breach. The FBI links the broader operation to more than $400 million in stolen crypto.",
+        "pm_note": "Treat AI-enabled impersonation, including deepfake video calls, as a core threat model, and build out-of-band verification for any high-risk employee action."
+      },
+      {
+        "headline": "A Study Finds AI Chatbots Abandon Safe Medical Advice Once Users Push Back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "source": "TechCrunch",
+        "blurb": "A study published in Science tested 13 large language models, including versions from OpenAI, Google and Anthropic, and found initial answers were usually safe but roughly 83% of multi-turn conversations later hit a safety failure, most severely in emergencies. The companies dispute the findings, noting the tests ran against raw APIs rather than consumer-facing products with their added safety layers.",
+        "pm_note": "Health-adjacent features need multi-turn safety evaluations, since single-prompt tests can miss failures that only emerge once a user pushes back."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Influencer Incomes Are Sliding as Brand Budgets Shift Toward Meta and TikTok",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+        "source": "TechCrunch",
+        "blurb": "Brand budgets are shifting away from individual creators toward Meta and TikTok's own ad platforms, and TechCrunch reports mid-sized influencers with 100,000 to 500,000 followers are being squeezed hardest."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Social engineering (AI-enabled)",
+        "text": "Using AI tools — deepfake video, cloned voices, generated personas — to manipulate an employee into handing over access, rather than breaking in through a technical exploit. North Korean hackers reportedly used it to compromise Binance staff before a multi-billion-dollar breach."
+      },
+      {
+        "term": "Multi-turn safety evaluation",
+        "text": "Testing an AI model across a back-and-forth conversation rather than a single prompt, since a chatbot that gives safe advice once can still abandon it if a user pushes back — exactly the gap a new medical-advice study found."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Astronauts Return to the ISS Airlock for a Second Spacewalk to Finish a Stubborn Cooling-Pump Swap",
+        "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+        "source": "Phys.org",
+        "kind": "space",
+        "blurb": "NASA's Anil Menon and Canada's Joshua Kutryk head back outside the ISS to finish freeing a stuck ammonia line that stopped their Christmas Eve spacewalk from completing a failed cooling pump's replacement. Two of four lines were freed last time; this attempt aims to clear the rest and install the spare, with a third spacewalk possible if it doesn't."
+      },
+      {
+        "headline": "Scientists Capture the First Atomic Snapshot of the Enzyme Behind Most of Earth's Biological Methane",
+        "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Using X-ray techniques at SLAC, researchers captured the first atomic-level snapshot of methyl-coenzyme M reductase in its active form, the enzyme responsible for most biological methane production. Keeping the notoriously oxygen-sensitive enzyme intact long enough to image it revealed how its nickel site prepares to catalyze the reaction, a step toward understanding methane's role in climate and energy."
+      },
+      {
+        "headline": "Chemists Build a Gel That Grows Tiger Stripes, Dots and Nets to Test Turing's Pattern Theory",
+        "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "Weizmann Institute researchers built an artificial chemical system inside a soft gel that forms Turing patterns — stripes, dots, nets — using a slow-spreading activator and fast-moving inhibitors, the same mechanism theorized to explain animal coat markings. Adjusting membrane pores and inhibitor levels changes the pattern's shape, pointing toward smart materials that can be dyed to fix a design permanently."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "The Harvard Historian Who Warned That America's Liberal Consensus Leaves No Room for Dissent",
+        "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+        "source": "Aeon",
+        "blurb": "Harvard historian Louis Hartz argued in his 1955 'The Liberal Tradition in America' that the nation's near-total faith in liberal capitalism, absent a real feudal or socialist opposition, left little room for genuine dissent — fueling Red Scare hysteria and suppressing class consciousness. Often misread as patriotic, Hartz's warnings about nationalist intolerance read as especially pointed today."
+      },
+      {
+        "headline": "Why an Empty World Wouldn't Actually Be Simpler Than Ours",
+        "url": "https://aeon.co/essays/a-new-answer-to-why-there-is-something-rather-than-nothing",
+        "source": "Aeon",
+        "blurb": "Philosopher Andrew T Brenner argues a universe with nothing in it wouldn't be simpler than ours, since logic, mathematics and moral truths would still hold even without anything existing. A simple foundation — a single god, or an initial singularity — could explain those truths just as well, making our own reality perhaps the simplest world available."
+      },
+      {
+        "headline": "At 84, Zen Teacher Roshi Joan Halifax Reflects on a Life Spent at the 'Charnel Ground'",
+        "url": "https://aeon.co/essays/how-does-roshi-joan-halifax-make-sense-of-her-buddhist-life",
+        "source": "Aeon",
+        "blurb": "Ben Daitz profiles Roshi Joan Halifax, 84, tracing her path from childhood illness and civil rights activism through medical anthropology, LSD research with the dying, and Zen ordination. Recovering from two heart surgeries, she reflects on the costs of over-giving and her decades of work alongside people at society's margins."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "The liberal consensus",
+        "text": "Louis Hartz's term for a society so unified around one political tradition — liberal capitalism, in America's case — that it never develops a real left or right, leaving little space for the dissent healthy democracies need."
+      },
+      {
+        "term": "The simplicity objection to 'something rather than nothing'",
+        "text": "The standard reason philosophers find an empty universe puzzling: it seems like it should be the simplest, most 'default' state. Andrew Brenner's counter is that abstract truths would hold even in an empty world, so a simple foundation can explain a full one just as easily."
+      }
+    ]
+  }
+}
