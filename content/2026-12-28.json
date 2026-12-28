@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-28",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "ProPublica and The New Yorker Expose Decades of Abuse Cover-Up Inside Doug Wilson's 'Biblical Patriarchy' Churches",
+          "url": "https://www.propublica.org/article/doug-wilson-crec-church-abuse",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "More than 40 former members of Doug Wilson's CREC denomination describe church leaders shielding abusers and pressuring victims to forgive marital rape, child molestation and incest, under a theology of male headship called 'biblical patriarchy.' Wilson denies a systemic problem; Defense Secretary Pete Hegseth is a CREC member who calls him a spiritual adviser."
+        },
+        {
+          "headline": "Leaked DHS Talking Points Confirm Border Agents Are Allowed to Run Facial Recognition on Children",
+          "url": "https://theintercept.com/2026/12/27/immigration-facial-recognition-children-ice/",
+          "source": "The Intercept",
+          "investigative": true,
+          "blurb": "Documents obtained by The Intercept show CBP's Mobile Fortify app may be used to identify minors, with no age limit despite a federal law restricting fingerprinting and photographing to people 14 and older. The tool is projected to reach 100,000 state and local users through ICE's 287(g) program and has already been used on teenagers during a Chicago-area raid."
+        },
+        {
+          "headline": "The Border Patrol Agent Who Shot a Chicago Teacher's Aide Five Times Speaks Out, and the Story Keeps Changing",
+          "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+          "source": "ProPublica",
+          "investigative": true,
+          "blurb": "Charles Exum fired five shots at Marimar Martinez's car in under a second after she livestreamed his unmarked SUV, then texted 'I fired 5 rounds and she had 7 holes.' Bodycam and trajectory evidence support her account that she was driving away; prosecutors dropped her case, but no one has disciplined or charged Exum."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "A Karnataka Family Says Police Botched the Case After Their 6-Year-Old Was Sexually Assaulted, Then Threatened Them for Speaking Out",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-family-alleges-grave-lapses-in-police-probe-in-sexual-assault-of-6-year-old",
+          "source": "The News Minute",
+          "blurb": "The family of a six-year-old allegedly assaulted at a Karnataka shop says police named only one of two accused, quietly released a suspect before rearresting him after protests, and delayed collecting evidence and CCTV footage. They have since moved cities alleging intimidation; police dispute the claims and say a chargesheet has been filed."
+        },
+        {
+          "headline": "Overcrowding and Fake Passes Left Hundreds of Sabarimala Pilgrims Without Darshan, Kerala High Court Finds",
+          "url": "https://www.thenewsminute.com/kerala/sabarimala-crisis-how-crowd-mismanagement-left-hundreds-of-pilgrims-without-darshan",
+          "source": "The News Minute",
+          "blurb": "Daily footfall at Sabarimala repeatedly topped the court-ordered cap of 100,000 this Mandala season, with some pilgrims queuing over six hours only to be turned away, as jeep drivers sold fake virtual-queue passes for Rs 4,000. The Kerala High Court has now capped daily entry at 90,000 ahead of the higher-risk Makaravilakku season."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Trump Announces a US Military Strike on Cuba, Claiming It Destroyed the Island's Drone and Missile Program",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "source": "Al Jazeera",
+          "blurb": "Trump said US forces struck a military facility and naval shipyard in Havana, calling the operation 'completely successful' and warning of a stronger response to any Cuban retaliation. Cuba's Díaz-Canel had denounced the buildup as unjustified a day earlier; the strike follows weeks of US warships massing offshore and a seized Cuba-bound fuel shipment."
+        },
+        {
+          "headline": "Israel Kills Hezbollah's Military Chief and Strikes a Lebanese Town for the First Time in Months",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+          "source": "Al Jazeera",
+          "blurb": "An Israeli strike killed Hezbollah military commander Mohammad Ali Sharaf, prompting a wave of raids across Lebanon's Bekaa Valley, including one that destroyed a residential building after a rare displacement warning. President Joseph Aoun called it a serious escalation; analysts say the killing, the first of its rank since 2025, signals a new Israeli push to stop Hezbollah from rebuilding."
+        },
+        {
+          "headline": "Deadly Riots Grip Bangladesh as Sheikh Hasina Prepares to Cross Back From Indian Exile",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+          "source": "Al Jazeera",
+          "blurb": "A police officer was killed and thousands of Awami League supporters arrested as clashes spread ahead of ousted premier Sheikh Hasina's expected return through the Benapole border crossing, where she faces an in-absentia death sentence. At least 26 people have died in unrest since she announced plans to return in mid-November."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Tom Blundell's Century Puts New Zealand in Command at the MCG, With a First Series Win in Australia Since 1985 in Sight",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-grind-with-the-bat-to-move-ahead-in-melbourne",
+          "source": "ICC",
+          "blurb": "New Zealand reached 346/7 at stumps on day three, an 118-run lead built on Tom Blundell's unbeaten 111 after Travis Head dropped him on 87. New Zealand lead the series 1-0 and sit second in the World Test Championship table, chasing their first series win on Australian soil in 41 years."
+        },
+        {
+          "headline": "South Africa Claw Back a Lead at Centurion After England's Lower Order Fights to 267",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-move-ahead-after-england-s-lower-order-fight",
+          "source": "ICC",
+          "blurb": "Gus Atkinson's 75 dragged England to a 20-run first-innings lead after they slumped to 128/6, but South Africa's Anrich Nortje and Kagiso Rabada shared seven wickets, and David Bedingham's unbeaten 41 helped the hosts close day two 63 runs ahead with eight second-innings wickets in hand."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "'Oh, Mary!' Brings Camp, Mischief and a Bored Mary Todd Lincoln to Boston",
+          "url": "https://www.wbur.org/news/2026/12/23/oh-mary-emerson-colonial-theatre-review",
+          "source": "WBUR",
+          "blurb": "Critic Jacquinn Sinclair calls Cole Escola's Tony-winning comedy, now on tour at the Emerson Colonial Theatre, a fast, 'shticky' delight built around drag performer Alaska Thunderfuck's turn as a cabaret-obsessed Mary Todd Lincoln. She warns history buffs averse to camp and slapstick may not be won over by its bombastic, fact-bending finale."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "CBI Summons Ex-Kolkata Mayor Firhad Hakim in Municipal Recruitment Scam",
+        "url": "https://www.millenniumpost.in/bengal/cbi-summons-firhad-hakim-in-recruitment-scam-investigation-688599",
+        "source": "Millennium Post",
+        "blurb": "The CBI has called former minister and Kolkata mayor Firhad Hakim over allegations he recommended candidates for posts filled illegally in South Dum Dum Municipality, days after fire services minister Sujit Bose was arrested in the same case."
+      },
+      {
+        "headline": "Right-Wing Protesters Disrupt Shah Rukh Khan's 'King' Across Bengal Over a Durga Puja Scene",
+        "url": "https://www.millenniumpost.in/bengal/king-row-suvendu-opposes-vandalism-srk-removes-disputed-scene-688608",
+        "source": "Millennium Post",
+        "blurb": "Bajrang Dal activists tore down posters and forced their way into halls in Kolkata, Siliguri and Durgapur, prompting the film's makers to cut the disputed sequence; CM Suvendu Adhikari condemned the vandalism while calling the original scene a serious offense."
+      },
+      {
+        "headline": "Suvendu Adhikari Says Bengal Will Pass a Uniform Civil Code by February 28",
+        "url": "https://www.millenniumpost.in/bengal/ucc-by-february-28-youth-to-lead-implementation-suvendu-688605",
+        "source": "Millennium Post",
+        "blurb": "Addressing the BJP's state executive meeting, the chief minister set a February 28 deadline to pass Bengal's Uniform Civil Code and called on young party workers to lead its rollout, without detailing what the code would contain."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "United and Air Canada Open Hokkaido to North America With Sapporo's First Direct Flights",
+        "url": "https://www.afar.com/magazine/united-airlines-first-flights-to-sapporo-japan-take-off",
+        "source": "Afar",
+        "blurb": "New nonstop Boeing 787 routes from San Francisco and Vancouver give North American travelers direct access to Hokkaido's powder snow, hot springs and February snow festival for the first time."
+      },
+      {
+        "headline": "Tracking Pregnant Hammerhead Sharks Reveals How Many Vanish Near Fishing Boats, Even Inside Protected Reserves",
+        "url": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+        "source": "Mongabay",
+        "blurb": "Satellite tags on 60 likely-pregnant scalloped hammerheads tracked a 1,500km birthing migration from the Galápagos to Panama, but nearly a third went dark near fishing vessels, seven of them inside marine reserves where fishing is banned."
+      }
+    ],
+    "happy": {
+      "headline": "The Belgian Priest-Turned-Physician Who Built America's Largest Relic Collection, and the Crowds Who Came for Healing",
+      "url": "https://www.smithsonianmag.com/arts-culture/pittsburgh-church-greatest-collection-relics-outside-vatican-180963680/",
+      "source": "Smithsonian",
+      "blurb": "Father Suitbert Mollinger, trained as a doctor before the priesthood, spent his inherited fortune buying more than 5,000 relics rescued from anti-Catholic upheaval in Europe, filling a small Pittsburgh chapel that by 1891 drew 15,000 pilgrims seeking healing on a single feast day."
+    },
+    "tech_top": [
+      {
+        "headline": "Trump Privately Warns Republicans His Own Chip Export Bill Could Trigger 'World War III'",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "source": "TechCrunch",
+        "blurb": "Congress passed new AI chip export controls unanimously, but a message sent on Trump's behalf told Republicans the bill makes a Chinese attack on Taiwan 'inevitable' and risks war, even as he publicly said he'd sign it. The bill becomes law automatically if he takes no action before year's end.",
+        "pm_note": "Export-control policy can reverse overnight on presidential whim; any roadmap betting on chip access or China market plans needs a plan B built in, not bolted on."
+      },
+      {
+        "headline": "Google Adds Guardrails to Stop Gemini From Helping Break Modern Encryption",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "source": "Google DeepMind",
+        "blurb": "Citing accelerating AI-assisted cryptanalysis risk, Google updated its usage policy to ban using Gemini to weaken widely used cryptographic schemes, while still allowing defensive security work, post-quantum migration and academic study of the same algorithms.",
+        "pm_note": "Dual-use capability guardrails are becoming standard practice for frontier AI vendors; audit whether your own product's misuse policy draws the same defensive-use exceptions before a regulator asks why it doesn't."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Singapore Charges Nvidia Reseller Megaspeed Over $162 Million in Allegedly Diverted Chip Servers",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "source": "CNBC",
+        "blurb": "Prosecutors allege Megaspeed conspired to move 576 Nvidia-powered servers, worth $162 million, through intermediary firms; the company denies diverting any hardware to China."
+      },
+      {
+        "headline": "Vodafone Says a December Cyberattack Exposed Data on Fewer Than 25,000 UK Customers",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "source": "TechCrunch",
+        "blurb": "The UK's largest mobile carrier confirmed unauthorized access to limited customer data after a December 22 breach, notifying regulators and affected customers as AI-driven cyberattacks rise across the UK."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Chip export controls",
+        "text": "Rules restricting which countries and companies can buy advanced semiconductors, meant to slow rivals' military and AI progress — though as this week shows, they're also a bargaining chip in unrelated trade diplomacy."
+      },
+      {
+        "term": "Post-quantum cryptography",
+        "text": "Encryption designed to resist both ordinary computers and future quantum ones. Google's new Gemini guardrails are partly about buying time for the internet to finish migrating to it."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Astronomers Find the Most Distant Quasar Yet, a Black Hole Growing Impossibly Fast 630 Million Years After the Big Bang",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "The quasar, nicknamed 'Dún Aonghasa,' hosts a black hole already several hundred million times the Sun's mass just 630 million years after the Big Bang, the first known quasar at this redshift. Its unexpectedly moderate growth rate suggests it started unusually massive, supporting a 'direct collapse' theory of how the earliest supermassive black holes formed."
+      },
+      {
+        "headline": "A Sunlight-Powered Sponge Captures Microplastics From Water and Lets You Recycle Them",
+        "url": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html",
+        "source": "Phys.org",
+        "kind": "chemistry",
+        "blurb": "Wuhan University researchers built a chitin sponge layered with light-reactive compounds that captures polystyrene microplastics and uses sunlight to break down attached pollutants, removing over 90% of plastic and contaminants in outdoor tests while keeping the plastic intact enough to respin into usable fiber."
+      },
+      {
+        "headline": "Why Clownfish That Change Sex Survive Storms and Bleaching Better Than Ones That Can't",
+        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+        "source": "Phys.org",
+        "kind": "biology",
+        "blurb": "Modeling two decades of field data, researchers found anemonefish populations that can switch a surviving male into a breeding female face a markedly lower extinction risk than fixed-sex populations would, since the swap keeps reproduction going after a breeding female is lost to cyclones or heat stress."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Why You Can't Feel Evolution Happening, Even Though It's Happening to You Right Now",
+        "url": "https://philosophynow.org/issues/177/The_Turkey-In-The-Oven_Effect",
+        "source": "Philosophy Now",
+        "blurb": "Markus Stratton argues human senses evolved to catch sudden movement, not the slow transformation of a roasting turkey, continental drift or a warming climate, leaving us perceptually blind to gradual change. That blind spot, he argues, is why people doubt evolution, shrug at climate change and assume social norms are permanent."
+      },
+      {
+        "headline": "John Stuart Mill Built the Case for Free Speech on the Idea That No One Is Infallible",
+        "url": "https://philosophynow.org/issues/177/John_Stuart_Mill_1806-1873",
+        "source": "Philosophy Now",
+        "blurb": "Mill's partnership with Harriet Taylor Mill shaped his argument in 'On Liberty' that power may only be used against someone to prevent harm to others, and that silencing any opinion harms everyone since no one is immune from error. He also broke from his mentor Bentham by insisting some pleasures count for more than others."
+      },
+      {
+        "headline": "Seneca Wrote Three Letters Teaching Grieving Romans How Much Sorrow Was Too Much",
+        "url": "https://philosophynow.org/issues/177/The_Ethics_of_Consoling",
+        "source": "Philosophy Now",
+        "blurb": "Massimo Pigliucci revisits Seneca's consolation letters, which argued that nothing external — including a child or a sibling — is ever truly ours to keep, so grief that outlasts a natural measure becomes a kind of self-harm. Seneca praised his friend Livia's composure over Octavia's collapse as the model worth imitating."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Perceptual myopia (the Turkey-in-the-Oven Effect)",
+        "text": "A term for why slow, continuous change — evolution, erosion, a warming climate — feels invisible: human senses evolved to catch sudden movement, not gradual transformation, so we only ever notice the 'before' and 'after.'"
+      },
+      {
+        "term": "Stoic consolation",
+        "text": "The Stoic idea that grief is natural but should have a measure, since treating a lost person, job or fortune as something we were ever owed just deepens the suffering when it's taken away."
+      }
+    ]
+  }
+}
