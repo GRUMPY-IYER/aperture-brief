@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-29",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "DHS Denied Detaining US Citizens, But ProPublica Found Hundreds. Now Its Own Numbers Show Thousands.",
+          "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+          "source": "ProPublica",
+          "blurb": "After ProPublica documented more than 500 US citizens detained by immigration agents, mostly without a warrant, new figures DHS gave Congress show ICE has arrested at least 6,835 Americans since the administration began. The count is incomplete, folds in unrelated crimes, and DHS still won't answer ProPublica's questions about it.",
+          "investigative": true
+        },
+        {
+          "headline": "Trump Promised to 'Take Good Care' of Veterans. One VA Hospital Shows Otherwise.",
+          "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+          "source": "ProPublica",
+          "blurb": "Staffing cuts at East Orange VA Medical Center left radiation unavailable for months and shut its operating room; two veterans died after care was delayed. The hospital and its affiliated New Jersey facilities have lost roughly 10% of their staff since the administration began.",
+          "investigative": true
+        },
+        {
+          "headline": "Democrats Respond to Trump's Cuba Strikes by Arguing About Procedure, Not Funding",
+          "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
+          "source": "The Intercept",
+          "blurb": "Schumer and Jeffries condemned the Cuba strikes as a War Powers Act violation and promised their incoming majorities would rein in the administration militarily. Critics argue Democrats should instead cut off war funding, though Trump has signaled he'd veto that."
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Telangana CM Calls Kaleshwaram Irrigation Project a 'Man-Made Blunder,' Accuses Predecessors of Looting Thousands of Crores",
+          "url": "https://www.thenewsminute.com/telangana/kaleshwaram-project-was-a-man-made-blunder-cm-revanth-reddy-in-telangana-assembly",
+          "source": "The News Minute",
+          "blurb": "CM Revanth Reddy told the Telangana Assembly the Kaleshwaram Lift Irrigation Project, built under the previous BRS government, had deep construction flaws, naming K Chandrasekhar Rao, Harish Rao and KT Rama Rao. The dispute sits inside a wider fight over drought response and water-sharing with Andhra Pradesh."
+        },
+        {
+          "headline": "A Former Devaswom Board Chief's Death After Sabarimala Chaos Becomes a Kerala Political Flashpoint",
+          "url": "https://www.thenewsminute.com/kerala/cpim-and-bjp-blames-udf-govt-for-k-jayakumars-death-alleges-administrative-pressure",
+          "source": "The News Minute",
+          "blurb": "K Jayakumar, 74, president of the Travancore Devaswom Board, died of cardiac arrest returning from Sabarimala amid the crowd-mismanagement crisis there. The CPI(M) and BJP blame the UDF government's handling of the crisis; UDF ministers call it political opportunism."
+        }
+      ],
+      "more": [
+        {
+          "headline": "Karnataka's Shivakumar to Meet on Caste Census Report Amid Legal Hurdles",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-caste-census-cm-shivakumar-to-hold-meeting-amid-legal-hurdles",
+          "source": "The News Minute",
+          "blurb": "Karnataka's CM plans a meeting on implementing the caste census report, which recommends raising backward-class reservations from 32% to 42%, amid legal hurdles over a High Court order."
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Havana Cuts Ties With Washington as Cuba Vows No Concessions After US Strikes Spark Global Protests",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+          "source": "Al Jazeera",
+          "blurb": "President Miguel Díaz-Canel says Cuba will not bend after US forces bombed a naval shipyard in Havana, and protests over the strike are spreading worldwide on social media. Trump has left further military action against Cuba on the table."
+        },
+        {
+          "headline": "Iran Calls the US a 'Threat to Global Peace' as More Ships Catch Fire in the Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
+          "source": "Al Jazeera",
+          "blurb": "Iran's foreign minister accused Washington of endangering global peace as fresh vessel strikes hit the Strait of Hormuz, the latest escalation in a shipping war that has burned tankers there for weeks."
+        },
+        {
+          "headline": "Thousands Flee Fighting on the Sudan-Ethiopia Border as Khartoum Accuses Addis Ababa of Aggression",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "source": "Al Jazeera",
+          "blurb": "Fighting between Sudan's army and the RSF near the Ethiopian border in Gadarif state has closed the Gallabat crossing and forced thousands to flee. Sudan has declared Ethiopia an 'aggressor state' for allegedly backing the RSF; Ethiopia denies it."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "David Bedingham's 182 Puts South Africa in Firm Control of the Centurion Test",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/bedingham-s-best-puts-south-africa-in-control",
+          "source": "ICC",
+          "blurb": "Bedingham's second Test century left England trailing by 385 runs at the close of day three against South Africa, who trail the three-match series 1-0 after losing the first Test."
+        },
+        {
+          "headline": "Smriti Mandhana Reclaims the No.1 Spot in Women's ODI Batting Rankings",
+          "url": "https://www.icc-cricket.com/news/smriti-tightens-grip-on-top-rankings-spot-in-latest-update",
+          "source": "ICC",
+          "blurb": "Mandhana returned to the top of the ODI rankings after a strong series against South Africa that included a 137 in the final match; Shafali Verma, who scored 131 in the same game, climbed to second in the T20I rankings."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "NPR's Eric Deggans Picks His Top 10 TV Shows of 2026, Led by 'Lanterns'",
+          "url": "https://www.wbur.org/hereandnow/2026/12/17/best-2026-tv-shows",
+          "source": "WBUR",
+          "blurb": "NPR critic-at-large Eric Deggans ranks his favorite television of the year, topped by 'Lanterns' and followed by 'Furious,' 'The Diplomat' and 'The Pitt,' part of NPR critics' year-end television and film review."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Sheikh Hasina's Attempted Return to Bangladesh Blocked at a Locked Gate on the Bengal Border",
+        "url": "https://www.millenniumpost.in/big-stories/hasinas-homecoming-hitsa-closed-gate-vows-to-return-688751",
+        "source": "Millennium Post",
+        "blurb": "Hasina tried to cross back into Bangladesh via the Petrapole-Benapole border on Monday but was turned back by a locked gate and a hostile crowd, and remains on the Indian side vowing to try again despite an in-absentia death sentence."
+      },
+      {
+        "headline": "Bengal's Chakka Jam Over a Trucker's Encounter Death Passes Mostly Peacefully",
+        "url": "https://www.millenniumpost.in/bengal/chakka-jam-over-encounter-death-transport-services-in-bengal-normal-barring-few-confrontations-688763",
+        "source": "Millennium Post",
+        "blurb": "The 24-hour transport strike CITU called over the police-encounter death of trucker Rubel Sheikh left services largely normal across Bengal, with isolated clashes between CITU and BJP supporters in Birbhum."
+      },
+      {
+        "headline": "Calcutta High Court Uses AI to Translate Over 13,000 Judgments Into Regional Languages",
+        "url": "https://www.millenniumpost.in/bengal/calcutta-hc-uses-ai-to-translate-13k-judgments-into-regional-languages-688711",
+        "source": "Millennium Post",
+        "blurb": "Built with WEBEL and the Supreme Court's SUVAS software, the project rendered 13,777 rulings into local languages for the Supreme Court's portal, reviewed by an 11-member team to preserve legal meaning."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "How to Do a Quieter, More Rewarding Trip to Yellowstone",
+        "url": "https://www.afar.com/magazine/an-insiders-guide-to-yellowstone-national-park",
+        "source": "Afar",
+        "blurb": "An insider's guide steers visitors away from Yellowstone's most crowded overlooks toward quieter trails and timing that still deliver the park's geysers and wildlife."
+      },
+      {
+        "headline": "UK Insect Numbers Keep Falling, Sixth Straight Year of Decline in Car-Splat Survey",
+        "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+        "source": "Mongabay",
+        "blurb": "The Bugs Matter survey, which counts insect splats on number plates, found flying insects falling across the UK by about 18% a year for six years running, linked to habitat loss, pollution and light pollution."
+      }
+    ],
+    "happy": {
+      "headline": "A Freezing Christmas Crossing, a Surprise Attack, and the Night the American Revolution Stopped Dying",
+      "url": "https://www.smithsonianmag.com/history/what-happened-after-george-washington-led-his-men-across-the-delaware-river-on-christmas-night-in-1776-180989974/",
+      "source": "Smithsonian",
+      "blurb": "By December 1776 Washington's army was shrinking and he feared 'the game is pretty near up,' so he staked everything on a Christmas-night crossing of the icy Delaware to storm Trenton. The surprise worked, taking nearly 900 prisoners for a handful of casualties, and the victories at Trenton and Princeton that followed turned a dying cause back into a winnable revolution."
+    },
+    "tech_top": [
+      {
+        "headline": "Anthropic Pulls a Claude Desktop 'Fraud Prevention' Test That Profiled Device Data on Some Accounts",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "source": "Anthropic",
+        "blurb": "A test run on under 10% of Free, Pro, Max and Ultra accounts from December 15-27 collected device IDs, hardware specs and network details to catch bulk fake-account creation, but never read chats. Anthropic pulled it and is deleting the data after concluding its code reached further than the test needed.",
+        "pm_note": "A clean, published post-mortem on your own overreach is the move when a trust-and-safety test outruns its scope — silence or a vague fix invites the researcher writeup instead."
+      },
+      {
+        "headline": "OpenAI Lets You Prototype iPhone and iPad Apps From ChatGPT, No Mac Required to Try Them",
+        "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "source": "9to5Mac",
+        "blurb": "Codex Cloud now shows a live iPhone or iPad preview next to the chat, so a user can describe an app and watch each change land in real time. Installing the finished native app still needs a Mac with Xcode.",
+        "pm_note": "Shrinking the gap between describing a feature and seeing it live is the same bet every AI coding tool is making right now — the Mac/Xcode requirement is the seam to watch for how long it survives."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Nature and SpringerLink Are Still Offline Five Days Into a Springer Nature Cybersecurity Incident",
+        "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+        "source": "The Next Web",
+        "blurb": "Springer Nature took its sites offline December 24 after detecting a cybersecurity incident; Nature, SpringerLink, BMC and its manuscript-submission system were still down as of December 28, with a phased return expected this week."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Device fingerprinting",
+        "text": "Collecting technical details about a user's hardware, OS, network and installed tools to build a near-unique profile of their device — even without reading anything the user typed. It's a common fraud-detection tool, but it collects more than most users realize, which is exactly what tripped up Anthropic's test above."
+      }
+    ],
+    "science": [
+      {
+        "headline": "The 'Classic' Double Star Cluster in Perseus Turns Out Not to Be a True Binary After All",
+        "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+        "source": "Phys.org",
+        "blurb": "The Double Cluster in Perseus (NGC 869 and 884), long treated as the textbook example of a bound binary open cluster, isn't gravitationally bound at all. The pair likely formed together 12 million years ago and, simulations show, will drift more than a kiloparsec apart within 100 million years.",
+        "kind": "space"
+      },
+      {
+        "headline": "Chemists Build a 3D Nickel-Only 'Prussian Blue' Framework Once Thought Impossible",
+        "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+        "source": "Phys.org",
+        "blurb": "Nickel's tendency to bond in a single plane was thought to rule out a three-dimensional Prussian blue analog with nickel as the only metal, but Kyushu University researchers made one anyway using high-temperature synthesis. Its sodium-containing version set a record proton conductivity for the material class.",
+        "kind": "chemistry"
+      },
+      {
+        "headline": "AI Models Trained on Grasshopper Biology Spot Outbreak Zones Before They Spread",
+        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+        "source": "Phys.org",
+        "blurb": "Researchers built two machine-learning tools that encode how grasshoppers move through life stages rather than relying on raw data alone. In 2023 field tests, the flagged high-risk zones covered just 31% of grassland but captured 83% of actual outbreak sites.",
+        "kind": "biology"
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Capitalism Wasn't Invented in Europe — Merchants From Aden to Hangzhou Built Its Logic First",
+        "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+        "source": "Aeon",
+        "blurb": "Historian Sven Beckert argues capitalism was a global co-production, not a uniquely European invention, with Asian merchant communities developing its core institutions well before the Industrial Revolution. He says Eurocentric history obscures this and makes Asia's current rise harder to understand."
+      },
+      {
+        "headline": "Why Flourishing Might Require Taking the Risk, Not Avoiding It",
+        "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+        "source": "Aeon",
+        "blurb": "Philosopher Duncan Pritchard argues the standard probability-based view of risk misses a key dimension: how fragile a good outcome is, not just how likely harm is. Because living authentically requires taking life-changing 'authenticity risks,' he concludes flourishing depends on taking them carefully rather than avoiding them."
+      },
+      {
+        "headline": "The Heaven's Gate Survivors Who Still Believe, Decades After the Mass Suicide",
+        "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+        "source": "Aeon",
+        "blurb": "A journalist's seven-year correspondence with two former Heaven's Gate members who still run the cult's website asks how a belief system survives catastrophe. The answers point to cognitive dissonance letting devoted followers reinterpret failure — suggesting certainty can outlast reality itself."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Cognitive dissonance",
+        "text": "The mental discomfort of holding two contradicting beliefs, or watching a belief collide with reality — and the mind's tendency to resolve it by reinterpreting the evidence rather than the belief. It's how the Heaven's Gate survivors above kept faith after the group's core prophecy failed."
+      }
+    ]
+  }
+}
