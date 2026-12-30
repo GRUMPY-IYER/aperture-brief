@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-30",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Pentagon's Own Audit Described 'Squalid' Guantánamo Conditions Days Before the Cuba Strikes",
+          "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/",
+          "source": "The Intercept",
+          "blurb": "A December 4 Pentagon inspector general audit found Guantánamo troops living without hot water or working HVAC for 16 months, scorpion-infested quarters, and leak repairs still open after a year — then the base was surged and the US struck Cuba anyway. An anonymous defense official called the strikes \"illegal\" and said the Defense Secretary should \"get his own house in order\" first.",
+          "investigative": true
+        },
+        {
+          "headline": "A Quiet California Cybersecurity Firm Helped Keep Predator Spyware Alive, a New Investigation Finds",
+          "url": "https://www.motherjones.com/politics/2026/12/kryptos-logic-intellexa-predator-spyware-zero-day-exploits-surveillance/",
+          "source": "Mother Jones",
+          "blurb": "Kryptos Logic, a small firm best known for helping stop WannaCry, secretly sold zero-day exploits that kept Intellexa's Predator spyware working on patched phones through 2022 and 2023, according to a lawsuit and new reporting. Predator has been used against an exiled Egyptian politician, a Greek journalist, and a Meta employee, while regulators have mostly left exploit suppliers like Kryptos Logic alone.",
+          "investigative": true
+        },
+        {
+          "headline": "A Federal Judge Finds Trump's Paid Early Access to His Own Truth Social Posts 'Likely' Unconstitutional",
+          "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+          "source": "The Intercept",
+          "blurb": "Ruling on a suit brought by The Intercept, a federal judge found that subscribers paying up to $100,000 a month for early access to Trump's posts — including, in one case, word of the Havana airstrikes — likely violate the First and Fifth Amendments. He let the case and discovery proceed, though he stopped short of barring Trump himself from posting.",
+          "investigative": true
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "A Tamil Nadu Seafarer Is Killed When a US Drone Strike Hits His Ship Near Cuba",
+          "url": "https://www.thenewsminute.com/tamil-nadu/tamil-nadu-seafarer-killed-in-us-drone-strike-near-cuba",
+          "source": "The News Minute",
+          "blurb": "Tudar Bellarmine Fernando, a bosun from Thoothukudi district, died after a US drone strike hit the Antigua-flagged MV Ocean Freedom, which was carrying 17 Indian crew members, near Cuba. The vessel was diverted to the UAE, and India's shipping ministry and the Dubai consulate are now arranging repatriation of his remains and the rest of the crew."
+        },
+        {
+          "headline": "A CAG Audit Finds Unnao's Tap-Water Rollout the Worst in UP, and Questions Rs 2,942-Crore Contracts",
+          "url": "https://www.newslaundry.com/2026/12/30/jal-jeevan-mission-in-up-unnao-worst-cag-questions-handling-of-rs-2942-crore-megha-contracts",
+          "source": "Newslaundry",
+          "blurb": "The Comptroller and Auditor General found only a quarter of Unnao's rural households had tap connections under the Jal Jeevan Mission, the worst record among 15 audited UP districts, and faulted officials for inflating water-tank rates and clearing Rs 2,942 crore in contracts to Megha Engineering without proper tendering or sign-off from the state's own expenditure committee.",
+          "investigative": true
+        },
+        {
+          "headline": "An Investigation Asks Whether Tamil Nadu's Own Government Helped a Hindutva Campaign Gain a Hill Shrine",
+          "url": "https://www.thenewsminute.com/tamil-nadu/a-dravidian-ayodhya-cuckoos-eggs-in-a-crows-nest",
+          "source": "The News Minute",
+          "blurb": "A News Minute investigation into the Thiruparankundram hill dispute in Madurai argues the previous DMK government's own policing and bureaucracy, not just Sangh Parivar activism, helped Hindutva groups gain ground there. The piece draws on court records and years of the author's reporting, while acknowledging it cannot prove any direct understanding between the two sides.",
+          "investigative": true
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "Trump Says He's 'Dispatched' Rubio to Deliver US Terms to Cuba; Havana Denies Any Talks",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+          "source": "Al Jazeera",
+          "blurb": "Trump said Secretary of State Marco Rubio is in \"daily\" and \"hourly\" contact with Cuban leaders after the US strikes, but Cuba's UN envoy flatly denied any talks had taken place and called Trump's claim that Havana was building offensive weapons \"false and slanderous.\""
+        },
+        {
+          "headline": "Iran Says Six Tankers Have Now Burned in the Strait of Hormuz, Lashes Out at South Korea",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+          "source": "Al Jazeera",
+          "blurb": "Iran's Revolutionary Guard said two more tankers \"exploded and caught fire\" for allegedly smuggling oil through unauthorized routes, bringing the week's tally to six vessels, while Tehran separately criticized Seoul's naval mission in the strait. Trump said Iran is \"desperate\" for a deal but is stalling over fears of a Democratic Congress after January 3."
+        },
+        {
+          "headline": "US Charges a Venezuelan Businessman Linked to Maduro in a Corruption Case Tied to a Food Program",
+          "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
+          "source": "Al Jazeera",
+          "blurb": "Walid Badih El Hage appeared in a Miami federal court accused of laundering money skimmed from CLAP, Venezuela's state food-distribution program, through bribes and fraudulent imports — part of a widening US case against associates of Nicolás Maduro, who has been jailed in New York since his capture in January."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "South Africa Blow England Away by 191 Runs at Centurion to Level the Series 1-1",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion",
+          "source": "ICC",
+          "blurb": "David Bedingham's 182 set up a 409-run target, and Kagiso Rabada and Anrich Nortje took four wickets apiece as South Africa bowled England out to win by 191 runs. The three-match series is level going into the decider at Cape Town on January 3."
+        },
+        {
+          "headline": "Rain Washes Out New Zealand's Chase as the MCG Test Ends in a Draw",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/rain-in-melbourne-curtails-new-zealand-wtc-push",
+          "source": "ICC",
+          "blurb": "New Zealand were 1 for 1 chasing 201 when rain ended the third Test at the MCG, a result that still leaves them needing only a draw at Sydney to complete their first series win in Australia since 1985. Nathan Smith took 6 for 77 and Tom Blundell was named Player of the Match for his first-innings century."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "WBUR's Critics Pick the Best New England Albums of 2026 — Nearly Half of Them Rap",
+          "url": "https://www.wbur.org/news/2026/12/17/best-local-albums-2026-clark-d-tiny-habits",
+          "source": "WBUR",
+          "blurb": "WBUR's annual local-albums list, drawn mostly from indie and unsigned Massachusetts acts, found rap making up nearly half of the critics' favorites this year, which they call more forward-looking than a nostalgia-heavy national Hot 100. The list frames 2026 as a hard year for independent musicians, squeezed by AI-generated content and thinning streaming payouts."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Singur's Tata Nano Land War Gets an Unlikely Sequel: 510 Farmers Offer 150 Acres to JSW",
+        "url": "https://www.millenniumpost.in/bengal/singur-510-landowners-agree-to-sell-150-acres-for-jsw-project-688837",
+        "source": "Millennium Post",
+        "blurb": "Twenty years after forced land acquisition sank the Tata Nano project here, 510 Singur landowners have voluntarily agreed to sell 150 acres toward a planned Rs 45,000-crore JSW industrial hub."
+      },
+      {
+        "headline": "Bengal's CM Says Singing 'Vande Mataram' Is Now Mandatory to Live in the State",
+        "url": "https://www.millenniumpost.in/bengal/have-to-sing-vande-mataram-to-stay-in-bengal-suvendu-688836",
+        "source": "Millennium Post",
+        "blurb": "At a mass Bhagavad Gita recitation in Kolkata, Chief Minister Suvendu Adhikari said Vande Mataram must be sung rather than played at madrasas and is now compulsory for anyone living in Bengal."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "Boulder, Colorado Is Sundance's New Home Starting January 2027 — Here's What to Do There",
+        "url": "https://www.afar.com/magazine/things-to-do-in-boulder-colorado",
+        "source": "Afar",
+        "blurb": "As the Sundance Film Festival relocates to Boulder for its January 2027 edition, Afar rounds up the college town's Flatirons hikes, its Michelin-starred Frasca, and decades of countercultural credibility."
+      },
+      {
+        "headline": "Two Newly Found Deep-Sea Skate Nurseries Off Canada Hold Nearly 4 Million Egg Cases",
+        "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+        "source": "Mongabay",
+        "blurb": "Researchers working with the Haida Nation found two seamounts off British Columbia hosting the largest deep-sea skate nurseries ever documented, where volcanic warmth cuts a skate egg's decade-long gestation roughly in half."
+      }
+    ],
+    "happy": {
+      "headline": "The Desert Ghost Town That Keeps Refusing to Stay Abandoned",
+      "url": "https://www.smithsonianmag.com/history/a-new-breed-of-homesteader-is-turning-the-abandoned-shacks-of-a-previous-era-into-a-community-in-the-desolation-of-californias-wonder-valley-180989840/",
+      "source": "Smithsonian",
+      "blurb": "California's Wonder Valley was abandoned twice over — by 1940s jackrabbit homesteaders, then by decades of decay — until artists and retirees began quietly rebuilding its ruined cabins into a community."
+    },
+    "tech_top": [
+      {
+        "headline": "Google Says an Attacker Stole Code From Two Gemini Models in a Christmas-Weekend Breach",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "source": "Google",
+        "blurb": "An intruder who exploited a stolen employee credential copied code from Google's publicly available Gemini 4 Hydrogen and Carbon models during a December 24-25 breach of an isolated testing environment. Google says it found no sign of tampering, and security researchers are calling it the first publicly disclosed code theft from a major AI lab.",
+        "pm_note": "A reminder that model code and weights are now valuable enough to steal outright — worth checking how any AI vendor you rely on isolates testing environments from the credentials that matter."
+      }
+    ],
+    "tech_more": [],
+    "tech_101": [
+      {
+        "term": "Model exfiltration",
+        "text": "Stealing an AI model's underlying code or trained parameters (\"weights\"), rather than just using its public app — valuable because it can let a rival or attacker rebuild similar capabilities without paying the original training cost."
+      }
+    ],
+    "science": [
+      {
+        "headline": "The Chemistry Behind Why Holiday Ham Is Pink and Smells the Way It Does",
+        "url": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
+        "source": "Phys.org",
+        "blurb": "Sodium nitrite in the cure reacts with iron in the meat's myoglobin to lock in ham's lasting pink color, while smoke, clove oil, and Maillard browning reactions during baking layer on hundreds of aroma compounds. The same nitrite that gives ham its texture and color also suppresses botulism bacteria, which is why cure recipes rarely skip it.",
+        "kind": "chemistry"
+      },
+      {
+        "headline": "Astronomers Double the Known Count of Comet-Shedding Star Systems, Using NASA's TESS",
+        "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+        "source": "Phys.org",
+        "blurb": "Surveying 25 dusty, collision-heavy \"debris disk\" stars, Johns Hopkins astronomers found 79 likely transiting comets around two of them, pushing the number of confirmed exocomet systems from two to four. One star sheds a comet roughly every 32 hours, and the smallest bodies detected are barely 660 feet across.",
+        "kind": "space"
+      },
+      {
+        "headline": "The Zombie-Ant Fungus Behind The Last of Us Has a Decade-Long Secret",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+        "source": "ScienceDaily",
+        "blurb": "Ophiocordyceps unilateralis, the real fungus that inspired HBO's zombie outbreak, kills ants in a signature \"death grip\" on leaves — and a Borneo study finds the corpses can stay fixed in place for at least ten months, accumulating into misleading \"graveyards.\" That means a single snapshot survey of infected insects may badly overstate how common the infection actually is.",
+        "kind": "biology"
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "Why Don't Voters Elect Women? Women Do Lead — and Lead Well",
+        "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+        "source": "Aeon",
+        "blurb": "Evolutionary anthropologist Zachary Garfield argues voters resist women leaders not because they lead worse, but because leadership itself has been defined around dominance rather than the prestige-based, caregiving style women more often use — a style his cross-cultural data suggests suits today's crises better. Women led barely a quarter of the communities in his 59-society dataset, and never through accounts of aggression or force."
+      },
+      {
+        "headline": "What Was Coding, Before AI Started Writing It?",
+        "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+        "source": "Aeon",
+        "blurb": "Samuel Arbesman traces programming through rewired vacuum tubes, punch cards, and high-level languages to argue that AI assistants are just the latest shift in abstraction, not the end of the craft — about two-thirds of technologists already use them daily. He closes with Ecclesiastes: one form of coding goes and another comes, but programming remains."
+      },
+      {
+        "headline": "Thomas Nagel, Winner of a $1 Million Prize, Still Thinks No Chatbot Has Ever Experienced Anything",
+        "url": "https://philosophynow.org/issues/177/Thomas_Nagel",
+        "source": "Philosophy Now",
+        "blurb": "Freshly awarded the Berggruen Prize, Nagel tells Philosophy Now that a chatbot has no inner life because its outputs borrow meaning from human minds rather than generating it, while a spider or even an amoeba plausibly might. He also defends his long-held view that physics and chance alone are unlikely to fully explain consciousness, and that moral claims can be objectively true."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Prestige vs. dominance (leadership)",
+        "text": "Two routes to influence: dominance wins compliance through force or threat; prestige wins it by being genuinely skilled, useful, or trusted enough that others want to follow."
+      },
+      {
+        "term": "Teleology",
+        "text": "The idea that some processes unfold toward an end or purpose, not just through blind cause and effect — contested in science, but some philosophers think evolution and consciousness need more than chance to explain."
+      }
+    ]
+  }
+}
