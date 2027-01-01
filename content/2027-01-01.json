@@ -1,0 +1,239 @@
+{
+  "date": "2027-01-01",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "Trump Lost in Iran. Now He's Trying to Hide It by Starting a New War in Cuba.",
+          "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
+          "source": "The Intercept",
+          "blurb": "Trump's strikes on a Havana naval shipyard — the first major US attack on Cuba since the Bay of Pigs — read, the author argues, as a face-saving bid to recover from a stalled war with Iran rather than a response to any real threat. Trump dismissed questions about where Cuba's alleged weapons came from as 'none of my business,' while Cuban and Iranian officials both frame the strikes as American grievance-venting."
+        },
+        {
+          "headline": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won't Say Why.",
+          "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
+          "source": "The Intercept",
+          "blurb": "Burns, Oregon officer Dustin Beers fatally shot 26-year-old Katie Timmerman, unarmed and passing through town to visit family, in a grocery store parking lot on December 15. Oregon State Police describe only a vague 'confrontation,' have released no body-camera footage, and investigators found no weapon on her or among her belongings.",
+          "investigative": true
+        },
+        {
+          "headline": "Police and Correctional Officers Are Being Charged With Sex Crimes at a Rate of Roughly One a Day",
+          "url": "https://www.motherjones.com/politics/2026/12/police-officer-sexual-assault-2026-consent-loophole/",
+          "source": "Mother Jones",
+          "blurb": "Researcher Rachel LaPointe has tallied 434 alleged cases of sexual violence by police and correctional officers so far in 2026 — and calls that figure 'just the tip of the iceberg,' since no national database tracks the crimes and many victims never report. Only 21 of the 36 states with police sexual violence statutes bar officers from using a detainee's 'consent' as a defense.",
+          "investigative": true
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Army Reaches Avalanche-Buried Kashmir Village After a 10-Hour Night Trek; 107 Rescued, Dozens Still Missing",
+          "url": "https://www.millenniumpost.in/big-stories/eight-army-teams-reach-avalanche-hit-gurez-village-after-10-hour-trek-107-rescued-689139",
+          "source": "Millennium Post",
+          "blurb": "A massive avalanche buried Gund Gul Sheikh, a remote village in Jammu and Kashmir's Gurez sector near the Line of Control, on December 27, but word only reached officials the next day when a resident found mobile signal. Eight Army teams trekked through blocked roads and bad weather to reach the roughly 163 residents; 107 have been rescued, 30 bodies retrieved, and 26 people remain missing."
+        },
+        {
+          "headline": "BJP's 2025-26 Donations Hit Rs 2,414 Crore, With Mining and Construction Firms Facing Clearances Among the Biggest Givers",
+          "url": "https://www.thenewsminute.com/news/bjp-gets-rs-2414-cr-in-donations-mining-and-construction-firms-among-top-donors",
+          "source": "The News Minute",
+          "blurb": "Election Commission filings show the BJP's declared 2025-26 donations, at Rs 2,414 crore, more than 18 times Congress's Rs 131 crore, with the Prudent Electoral Trust its single largest donor at Rs 727 crore. Several corporate donors — including a mining firm awarded a forest clearance near a tiger corridor, and companies that faced income-tax raids before switching political allegiance — sit in sectors that need government approvals.",
+          "investigative": true
+        },
+        {
+          "headline": "An Andhra Pradesh Engineering Student Is Found Dead in His JNU Hostel Room; Roommate Held",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-pradesh-student-found-murdered-in-jnu-hostel-20-year-old-roommate-held",
+          "source": "The News Minute",
+          "blurb": "Raviteja, a third-year engineering student from Andhra Pradesh's Tirupati district, was found dead in his room at JNU's Barak Hostel in Delhi on December 30. Police say his 20-year-old roommate, from Telangana, struck him with a dumbbell during a fight and has confessed; a murder case has been registered and the accused sent to judicial custody."
+        }
+      ],
+      "more": [
+        {
+          "headline": "Kerala HC: A Settlement With the Accused Can't Quash a POCSO Case",
+          "url": "https://www.thenewsminute.com/kerala/kerala-hc-declines-to-quash-pocso-case-says-compromise-between-parties-cannot-be-ground",
+          "source": "The News Minute",
+          "blurb": "The Kerala High Court refused to quash proceedings against a man accused of sexually assaulting a minor and coercing her into sending explicit videos, ruling that a settlement with the accused cannot by itself end a serious child sexual offence case."
+        }
+      ]
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "As Sudan's War Shifts to the Ethiopian Border, Fears of a Wider Conflict Mount",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+          "source": "Al Jazeera",
+          "blurb": "Fighting between Sudan's army and the RSF has pushed toward the Ethiopian border in Gadarif state, closing the Gallabat crossing and forcing thousands to flee, as Sudan accuses Ethiopia of backing the RSF and Ethiopia denies it. Analysts warn the cross-border drift raises the risk the war stops being contained within Sudan at all, just as a drone strike killed an Al Jazeera cameraman covering it."
+        },
+        {
+          "headline": "Iran to Host Six Nations for Security Talks as Trump Says No Strike Is 'Imminent'",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+          "source": "Al Jazeera",
+          "blurb": "Iran says it will host the foreign ministers of five other nations for regional security talks, even as tanker strikes continue to burn ships in the Strait of Hormuz and Trump weighs further military action. Trump told reporters an attack on Iran is not 'imminent,' a notable softening after weeks of escalation."
+        },
+        {
+          "headline": "Cuba Releases an Opposition Leader After 57-Hour Detention as the UN Demands 'Urgent Action'",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+          "source": "Al Jazeera",
+          "blurb": "Dissident Manuel Cuesta Morua was released after 57 hours in detention, though rights groups say he has been moved to indefinite house arrest rather than set fully free. The UN called for 'urgent action' on his case as Havana, under pressure since last week's US strikes, faces fresh scrutiny over how it treats domestic critics."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Starc Says Tests Remain His Priority as He Races to Be Fit for Sydney",
+          "url": "https://www.icc-cricket.com/news/starc-shares-career-plans-post-cwc27-tests-remain-priority",
+          "source": "ICC",
+          "blurb": "Mitchell Starc, 36, expects his white-ball career to end after the 2027 ODI World Cup but says he has 'plenty of time left' in Tests, which he calls 'the hardest on the body' but 'the most rewarding.' A hamstring injury that ended a 34-match streak ruled him out of the Boxing Day Test; he is pushing to be fit for the Sydney Test against New Zealand starting January 4, with Australia trailing the series 1-0."
+        },
+        {
+          "headline": "Sahibzada Farhan Ends 2026 Tied for the No. 1 T20I Batting Spot",
+          "url": "https://www.icc-cricket.com/news/farhan-s-big-ambitions-rewarded-with-top-rankings-spot",
+          "source": "ICC",
+          "blurb": "Pakistan captain Sahibzada Farhan finished the year level with India's Abhishek Sharma atop the ICC Men's T20I batting rankings, after scoring a tournament-record 383 runs at the 2026 T20 World Cup. Left out of the side for six years before returning in 2024, he credits domestic cricket for the turnaround."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "NPR Critic Glen Weldon's Favorite TV of 2026: A Dragon-Free Westeros Tale and Lisa Kudrow's Swan Song",
+          "url": "https://www.nprillinois.org/2026-12-17/the-best-tv-of-2026-according-to-an-npr-critic",
+          "source": "NPR",
+          "blurb": "Pop Culture Happy Hour host Glen Weldon names four standouts from 2026: Paramount+'s 'It Gets Worse,' a comedy with a 'stealthy heart'; 'A Knight of the Seven Kingdoms,' a Westeros story needing no 'Game of Thrones' homework; the mockumentary 'Cunk On Cinema'; and 'The Comeback's' final season, in which Lisa Kudrow's Valerie Cherish lands a sitcom written by AI."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "At 29, TMC Faces Its Gravest Crisis Yet as Rebels Defect and Congress Merger Talk Grows",
+        "url": "https://www.millenniumpost.in/bengal/tmc-at-29-faces-existential-crisis-as-mamata-battles-rebellions-cong-merger-buzz-grows-689143",
+        "source": "Millennium Post",
+        "blurb": "A year after losing power for the first time in 15 years, the TMC is split: 58 of its 80 new MLAs back a rebel for Leader of the Opposition over Mamata Banerjee's pick, 20 of 28 Lok Sabha MPs have defected to a BJP-aligned party, and a senior MP has quietly met Rahul Gandhi about a possible Congress merger."
+      },
+      {
+        "headline": "Dewatering Resumes at Bengal's Chinakuri Mine After a Methane Scare Halts the Search for 19 Trapped Miners",
+        "url": "https://www.millenniumpost.in/bengal/bengal-coal-mine-blast-fresh-setback-to-rescue-efforts-as-methane-buildup-forces-halt-to-dewatering-689147",
+        "source": "Millennium Post",
+        "blurb": "Rescuers resumed pumping water from the Chinakuri coal mine near Asansol after a methane buildup forced a halt, more than two weeks after a blast that has killed at least 42 workers; 19 miners are still feared trapped as Army and NDRF teams continue the search."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "11 Luxury Train Trips Worth Booking in 2027",
+        "url": "https://www.afar.com/magazine/luxury-train-trips-to-book",
+        "source": "Afar",
+        "blurb": "Afar rounds up slow, scenic train journeys to book this year, from storied European sleeper routes to newer luxury lines across Asia and Africa."
+      },
+      {
+        "headline": "Why Saving South Asia's Pangolins Needs Cross-Border Action",
+        "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera/",
+        "source": "Mongabay",
+        "blurb": "Researcher Priyan Perera says hunting of the world's most trafficked mammal is increasingly tied to smuggling across the Palk Strait between Sri Lanka and India, and a new 25-year regional plan calls for shared intelligence and habitat protection beyond existing reserves."
+      }
+    ],
+    "happy": {
+      "headline": "The Astronomer-Poet Who Wrote Her Own New Year's Eve Meditation While Dying",
+      "url": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+      "source": "The Marginalian",
+      "blurb": "Rebecca Elson fell in love with the Andromeda Galaxy at sixteen, became a Hubble astronomer and poet, then was diagnosed at 29 with a terminal lymphoma. Her poem 'Futura Vecchia, New Year's Eve,' written knowing she had few new years left, finds tenderness in the cosmos's indifferent cycles rather than denying how little time she had."
+    },
+    "tech_top": [
+      {
+        "headline": "AI Agents Are Producing Math So Strange Even Top Mathematicians Don't Fully Understand It",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "source": "TechCrunch",
+        "blurb": "OpenAI and Anthropic both claim AI-assisted proofs of the Riemann hypothesis within weeks of each other, using a technique that moved from logic-circuit problems to algebra to one of math's biggest open questions — with credit for both disputed and a human-only proof arriving the same day. Oxford number theorist James Maynard, a former skeptic, says the systems are starting to build real theories, even if the results look strange to him.",
+        "pm_note": "Math is checkable, so AI claims there can be verified fast; physics and biology can't be, which is exactly where to expect AI research claims to move slower and need more scrutiny."
+      },
+      {
+        "headline": "A New Wave of Fusion Startups Is Betting AI Can Undercut the $100 Million Entry Price",
+        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+        "source": "TechCrunch",
+        "blurb": "Startups including Starforge, Europa Fusion and Cambridge Heavy Industries are chasing incumbents like Commonwealth Fusion Systems by designing for manufacturability from day one and using AI to run rapid, cheap experiments instead of slow physical ones.",
+        "pm_note": "AI-driven, high-frequency test loops shrinking both the cost and calendar time of hardware validation is a pattern worth watching for any capital-intensive product, not just fusion."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "The FAA Took a Free Option on 10% of Its Own AI Air-Traffic Vendor",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "source": "TechCrunch",
+        "blurb": "The FAA secured a no-cost warrant to buy up to 10% of Air Space Intelligence, the startup already running its $875 million air-traffic software contract, joining a growing list of roughly 30-to-44 private companies in which the US government now holds or has proposed equity stakes."
+      },
+      {
+        "headline": "Grok 5 Launches in Beta, Trailing Claude and GPT on Benchmarks But Claiming a Speed Edge",
+        "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+        "source": "9to5Mac",
+        "blurb": "xAI's Grok 5 beta reached Ultra subscribers with a claimed 60% faster first reply, scoring 60 on the Artificial Analysis Intelligence Index — just ahead of Gemini 4 Neon but behind GPT-6.3 Astra and Claude Opus 5.6's 65."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Warrant (government equity)",
+        "text": "An option, not an obligation, to buy a stake in a company later at agreed terms — letting an agency like the FAA share in a vendor's upside from a contract it already awarded, without paying anything upfront."
+      },
+      {
+        "term": "Benchmark saturation",
+        "text": "When AI models start scoring so close together on a standard test that the ranking itself stops being a useful signal — worth watching as index scores like Grok 5's 60 cluster within a few points of rivals."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Scientists Decode the Plant Recipe Behind a Rare Cancer-Fighting Compound",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+        "source": "ScienceDaily",
+        "kind": "chemistry",
+        "blurb": "Researchers at UBC Okanagan identified the two plant enzymes that work together to build mitraphylline, a rare compound with anticancer and anti-inflammatory potential. The discovery offers a blueprint for producing it and related molecules sustainably, rather than relying on scarce plant extracts or complex lab synthesis — though its effectiveness as a human treatment is still unproven."
+      },
+      {
+        "headline": "Webb Telescope Reconstructs a Dying Star's Final Hours, Centuries After It Exploded",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+        "source": "ScienceDaily",
+        "kind": "space",
+        "blurb": "Mapping dust in the Cassiopeia A supernova remnant, astronomers found chemical signs that the dying star's internal layers merged just hours before it exploded. The technique suggests researchers can reconstruct a star's final moments centuries after the fact by reading the dust its explosion left behind."
+      },
+      {
+        "headline": "A Dark Matter Detector May Have Caught the Sun's Neutrinos for the First Time in Argon",
+        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+        "source": "Phys.org",
+        "kind": "physics",
+        "blurb": "Analyzing over 800 days of data, the DEAP-3600 dark matter detector recorded six candidate events consistent with solar neutrinos being absorbed by argon-40, where fewer than one background event was expected. The result needs confirmation, but if it holds up, the method could help catch low-energy neutrinos from the sun and nearby supernovae."
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "What the Science and Fiction of Neanderthals Says About Us",
+        "url": "https://www.aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+        "source": "Aeon",
+        "blurb": "From the medieval 'Wild Man' to modern genomics, Neanderthals have served as a mirror for human self-image — each time science or fiction draws them closer to us, we find new reasons to push them back to a lesser status. Peter Sahlins argues the stories we tell about them reveal more about who we've needed them to be than who they actually were."
+      },
+      {
+        "headline": "Deciding Who Belongs Is Not a State's Prerogative",
+        "url": "https://www.aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+        "source": "Aeon",
+        "blurb": "Ambihai Akilan argues that the state's claim to decide who belongs is not a given: borders, refugee systems and citizenship all depend on exclusion and dispossession, from Tamil land in Sri Lanka to Indigenous territory in Canada. She contends belonging is better built through reciprocal obligations to land and community than granted by a state."
+      },
+      {
+        "headline": "AI Is a Good Scientific Tool. No More, But Also No Less.",
+        "url": "https://www.aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+        "source": "Aeon",
+        "blurb": "Philosopher of science Gregor Greslehner argues that AlphaFold's protein-structure predictions are a genuine breakthrough but not a solution to the protein folding problem — predicting a shape differs from explaining how and why it folds. AI suits problems with huge datasets and well-defined search spaces, he argues, but can't replace the human work of deciding what to investigate."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Anfinsen's dogma",
+        "text": "The long-held idea that a protein's amino acid sequence fully determines its 3D shape — AlphaFold's successes lean on it, but the essay above notes cases, like chaperone-assisted folding, where it doesn't fully hold."
+      },
+      {
+        "term": "Settler sovereignty",
+        "text": "The assumption, challenged in the essay on belonging above, that a state's authority to include or exclude people is self-justifying rather than itself built on historical dispossession."
+      }
+    ]
+  }
+}
