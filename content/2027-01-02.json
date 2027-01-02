@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-02",
+  "sections": {
+    "politics": {
+      "top": [
+        {
+          "headline": "U.S. and Israel Reignite Iran War With Air Attacks and 'Decapitation Strikes'",
+          "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
+          "source": "The Intercept",
+          "blurb": "The U.S. and Israel resumed major combat operations against Iran, with officials describing renewed 'decapitation strikes' targeting Supreme Leader Mojtaba Khamenei. The piece notes the war has become a political liability for Trump, helping Democrats win decisive control of Congress.",
+          "investigative": true
+        },
+        {
+          "headline": "Trump Aims McCarthy-Era Law at America's Political Left",
+          "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+          "source": "The Intercept",
+          "blurb": "Trump directed the Justice Department to enforce the 1954 Communist Control Act against Cuba-linked groups, after advisors floated using it on the Democratic Socialists of America. Most of the law's provisions have been struck down, but it could still enable surveillance and harassment.",
+          "investigative": true
+        },
+        {
+          "headline": "The Landlord Gutting America's Hospitals",
+          "url": "https://www.motherjones.com/politics/2027/01/medical-properties-trust-steward-health-hospitals-private-equity-louisiana-2027/",
+          "source": "Mother Jones",
+          "blurb": "Medical Properties Trust buys hospitals and leases them back to operators; nine of its tenants have gone bankrupt, including Steward Health Care. Dozens of hospitals have been sold, tangled in bankruptcy or hollowed out while MPT's executives earned millions.",
+          "investigative": true
+        }
+      ],
+      "more": []
+    },
+    "india": {
+      "top": [
+        {
+          "headline": "Kumbh Stampede: Doctors Told the Inquiry Panel of at Least 61 Deaths. It Went With the Government's 37.",
+          "url": "https://www.newslaundry.com/2027/01/02/kumbh-stampede-doctors-told-the-inquiry-panel-of-61-deaths-it-went-with-the-governments-37",
+          "source": "Newslaundry",
+          "blurb": "A judicial inquiry into the 2025 Maha Kumbh stampede adopted Uttar Pradesh's official toll of 37, even though doctors at two Mela hospitals told the panel at least 61 people died that day. Newslaundry's own count puts it at 79 or higher, with 26 families paid compensation for deaths not in the official record.",
+          "investigative": true
+        },
+        {
+          "headline": "Modi Govt Talks About Creating Jobs. Its Own Broadcaster Has Over 33,000 Vacancies.",
+          "url": "https://www.newslaundry.com/2027/01/02/modi-govt-talks-about-creating-jobs-its-own-broadcaster-has-over-33000-vacancies",
+          "source": "Newslaundry",
+          "blurb": "Prasar Bharati has 33,977 of its 45,791 sanctioned posts vacant, more than 74 percent, a minister told the Lok Sabha. The gap sits awkwardly alongside the government's jobs claims as nationwide protests demand public-sector hiring.",
+          "investigative": true
+        },
+        {
+          "headline": "Persons With Mental Illness Struggle to Find Community Living Options",
+          "url": "https://www.isignal.in/mental-health/persons-with-mental-illness-struggle-to-find-community-living-options-993366",
+          "source": "IndiaSpend",
+          "blurb": "Many people with mental illness remain institutionalised after recovery because families won't take them back, a 2023 NHRC survey found roughly 1,700 such cases. The 2017 Mental Healthcare Act recognises a right to community living that India has mostly failed to build."
+        }
+      ],
+      "more": []
+    },
+    "geo": {
+      "top": [
+        {
+          "headline": "US and Israel Attack Iran Again: What We Know So Far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "source": "Al Jazeera",
+          "blurb": "The US and Israel launched a new joint attack on Iran, which responded with missile fire as explosions were reported in at least 11 cities. Gulf states intercepted Iranian missiles, Iraqi militia fighters were killed, and the Strait of Hormuz remains closed, keeping oil prices under pressure."
+        },
+        {
+          "headline": "Iraq and Lebanon: Is Iran's Regional Influence at a Turning Point?",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point",
+          "source": "Al Jazeera",
+          "blurb": "As Baghdad and Beirut move to bring Iran-backed armed groups under state control, analysts say Tehran's political sway in both countries may outlast its military leverage. 'Iran stands to lose considerably more military leverage than political influence,' one analyst said."
+        },
+        {
+          "headline": "Kenya Aid Cuts Deepen Refugee Hunger",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger",
+          "source": "Al Jazeera",
+          "blurb": "Food rations have been cut in Kenya's Dadaab, Kakuma and Kalobeyei camps as funding runs short, leaving some families one meal a day. The World Food Programme warns a shortfall could exhaust stocks by April, threatening more than 625,000 refugees."
+        }
+      ],
+      "more": []
+    },
+    "sports": {
+      "top": [
+        {
+          "headline": "Conrad Relishing High-Stakes Newlands Series Decider",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/conrad-relishing-high-stakes-newlands-series-decider",
+          "source": "ICC",
+          "blurb": "South Africa and England meet in a third and deciding Test at Newlands from 3 January with the series tied 1-1 and vital World Test Championship points at stake. Coach Shukri Conrad said the series 'could not have been scripted any better,' but stressed South Africa must start strongly."
+        },
+        {
+          "headline": "Kanitkar Outlines India's Path to 2027 Men's Cricket World Cup",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/kanitkar-outlines-india-s-path-to-2027-men-s-cricket-world-cup",
+          "source": "ICC",
+          "blurb": "India batting coach Hrishikesh Kanitkar says the team is taking its World Cup build-up 'one series at a time,' with Axar Patel, Naman Dhir and Nitish Kumar Reddy developing in the lower middle order. The first of three ODIs against Zimbabwe starts January 3 in Kolkata."
+        },
+        {
+          "headline": "Five Men's Teams Confirm Qualification for LA28",
+          "url": "https://www.icc-cricket.com/news/five-men-s-teams-confirm-qualification-for-la28",
+          "source": "ICC",
+          "blurb": "Great Britain, India, Australia, South Africa and host USA have automatically qualified for men's cricket at the LA28 Olympics, with a sixth spot decided at a February 2028 qualifier in Bangladesh. It marks cricket's Olympic return after 128 years."
+        }
+      ],
+      "more": []
+    },
+    "entertainment": {
+      "top": [
+        {
+          "headline": "Our 2027 Pop Culture Predictions",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6096121/our-2027-pop-culture-predictions",
+          "source": "NPR",
+          "blurb": "NPR's Pop Culture Happy Hour critics lay out what they expect from movies, TV and music in the year ahead, and check how last year's predictions actually fared. It's the show's annual ritual of forecasting and accountability in one sitting."
+        }
+      ],
+      "more": []
+    },
+    "bengal": [
+      {
+        "headline": "Chinakuri Families Remain Trapped in Grief While World Welcomes 2027",
+        "url": "https://www.millenniumpost.in/bengal/chinakuri-families-remain-trapped-in-grief-while-world-welcomes-2027-689255",
+        "source": "Millennium Post",
+        "blurb": "Families of miners trapped in Bengal's Chinakuri colliery kept vigil in grief as the rescue effort hit fresh setbacks, nearly three weeks after a December explosion killed at least 42."
+      },
+      {
+        "headline": "Clashes Over 'Attack' on Christian Household in Ranaghat",
+        "url": "https://www.millenniumpost.in/bengal/clashes-over-attack-on-christian-household-in-ranaghat-689201",
+        "source": "Millennium Post",
+        "blurb": "Tension gripped Anulia in Nadia's Ranaghat after a Christian household was allegedly attacked and its nativity display vandalised, sparking an NH-12 blockade and police tear-gas firing."
+      }
+    ],
+    "travel": [
+      {
+        "headline": "The 9 Best Places to Visit in Morocco in 2027",
+        "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-morocco",
+        "source": "Lonely Planet",
+        "blurb": "Lonely Planet's new Morocco guide for 2027 spans nine destinations, from Marrakesh's lantern-lit souqs to Taghazout Bay's surf breaks and sunrise visits to the fortified village of Aït Ben Haddou."
+      },
+      {
+        "headline": "Black Sea Sturgeon Win Protection for Spawning Grounds in Georgia River",
+        "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+        "source": "Mongabay",
+        "blurb": "Georgia launched a 554-hectare reserve in western Samtredia to shield breeding and juvenile habitat on the Rioni River for imperiled Black Sea sturgeon, effective January 1."
+      }
+    ],
+    "happy": {
+      "headline": "The Archivists Who Rediscovered 700 Years of Irish History",
+      "url": "https://www.atlasobscura.com/articles/irish-virtual-record-treasury",
+      "source": "Atlas Obscura",
+      "blurb": "Ireland's Public Record Office, holding seven centuries of archives, burned to nothing in a single day in 1922 at the start of the Civil War. A century later, a team of archivists has virtually rebuilt some 150,000 of those lost records from duplicates and transcripts scattered across 75 archives and libraries, piecing a nation's memory back together one borrowed copy at a time."
+    },
+    "tech_top": [
+      {
+        "headline": "Anthropic Says It Mistakenly Sent Claude Chat Titles and Location Data to a Fraud-Prevention Vendor",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "source": "Anthropic",
+        "blurb": "Anthropic unintentionally sent chat, project and artifact titles to fraud-detection vendor Sift from June 2024 to December 2026, and in limited cases mobile location data. It is fixing the issue, working with Sift to delete the data, and auditing what it shares with other vendors.",
+        "pm_note": "A reminder that any third-party vendor integration — even one serving security, like fraud detection — is a data-sharing decision that needs its own minimization review, not just a procurement checkbox."
+      },
+      {
+        "headline": "Plaud Data Breach Exposed Some Customers' Recordings and AI Summaries",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "source": "The Verge",
+        "blurb": "AI recorder maker Plaud disclosed unauthorized access to some customers' recordings, transcriptions and AI-generated summaries, discovered December 15. The incident underscores how much sensitive data always-on recording hardware accumulates in one place.",
+        "pm_note": "Always-on recording hardware multiplies the blast radius of a breach — the product decision to store raw recordings plus AI summaries plus transcripts is itself a risk decision, not just an engineering one."
+      }
+    ],
+    "tech_more": [
+      {
+        "headline": "Virginia Becomes 5th State to Declare Emergency Over Escalating Cyberattacks",
+        "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+        "source": "Axios",
+        "blurb": "Governor Abigail Spanberger activated the Virginia National Guard's cyber team after attacks hit state benefits systems including CommonHelp, following Maryland, Missouri, Kansas and Wyoming into a state of emergency this month."
+      }
+    ],
+    "tech_101": [
+      {
+        "term": "Data minimization",
+        "text": "The principle that a system should collect, store and share only the data it actually needs for a given purpose — not whatever is convenient to capture. Anthropic's fraud-vendor mishap happened because chat titles, useful for fraud signals in theory, were being sent wholesale rather than filtered down to what fraud detection actually required."
+      }
+    ],
+    "science": [
+      {
+        "headline": "Rethinking AC Electrosynthesis: Direct Current Can Be Just as Selective and More Efficient",
+        "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+        "source": "Phys.org",
+        "blurb": "Researchers at South Korea's Institute for Basic Science found that direct current can match alternating current's selectivity in sequential electrochemical reductions, often with higher yields and a third of the charge. The result gives chemists a benchmark for when AC's extra complexity is actually worth it.",
+        "kind": "chemistry"
+      },
+      {
+        "headline": "Giant Galaxy at Cosmic Dawn Is Building Stars in an Unexpected Ring",
+        "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+        "source": "Phys.org",
+        "blurb": "Webb observations of a dust-shrouded galaxy seen 1.5 billion years after the Big Bang show that roughly 90% of its star formation happens in a 15-kiloparsec ring, while its bright core forms almost nothing. If confirmed, it would be the most distant galactic ring ever seen.",
+        "kind": "space"
+      },
+      {
+        "headline": "Avoiding These Three Risk Factors Could Mean Living 13 More Years Without Dementia",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+        "source": "ScienceDaily",
+        "blurb": "Adults who avoided high blood pressure, diabetes and smoking in midlife lived almost 13 extra dementia-free years compared with peers who had all three, in a study tracking roughly 12,400 adults for 26 years. Researchers caution this shows association, not proof that prevention directly delays the disease.",
+        "kind": "medicine"
+      }
+    ],
+    "philosophy": [
+      {
+        "headline": "What Is a Non-Foolish Risk?",
+        "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+        "source": "Aeon",
+        "blurb": "Duncan Pritchard argues risk is best understood through fragility — how easily a bad outcome could occur — rather than through probability alone. Skill and preparation can reduce that fragility without eliminating it, and he holds that thoughtfully taken risks are vital to a flourishing life."
+      },
+      {
+        "headline": "The Afterlife of Certainty",
+        "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+        "source": "Aeon",
+        "blurb": "Drawing on the Heaven's Gate cult, this essay asks how belief survives catastrophic disproof: followers reinterpret failure, as cognitive-dissonance research predicts, and fusing belief with identity makes doubt feel like self-betrayal. Surviving former members still hold the faith decades later."
+      },
+      {
+        "headline": "When I Vanished",
+        "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+        "source": "Aeon",
+        "blurb": "Webb Wright recounts a seizure at 18 that dissolved his sense of self while leaving his awareness intact, an experience neither medicine nor faith fully explained. Drawing on philosopher Thomas Metzinger, he argues altered states expose the mind's constructed 'ego tunnel' and call for epistemic humility."
+      }
+    ],
+    "philosophy_101": [
+      {
+        "term": "Cognitive dissonance",
+        "text": "The discomfort of holding a belief that reality has just contradicted, and the mind's strong pull to resolve it by reinterpreting the evidence rather than the belief. It explains why failed predictions rarely end a movement — followers often emerge more committed, not less."
+      },
+      {
+        "term": "Modal risk (fragility)",
+        "text": "A way of measuring danger not by how likely a bad outcome is, but by how easily it could have happened — how 'close' you came in nearby possible scenarios. Two choices with the same odds of disaster can carry very different risk if one only barely avoided it."
+      }
+    ]
+  }
+}
